@@ -24110,22 +24110,6 @@
       "qb_gl": 0
      },
      {
-      "n": "Ja'Marr Chase",
-      "s": "home",
-      "pos": "WR",
-      "sh": 15.5,
-      "td": 7,
-      "g": 10,
-      "c": 1,
-      "trials": 10,
-      "d1": 14,
-      "d4": 54,
-      "rz10": 3,
-      "rz5": 3,
-      "gtg": 4,
-      "qb_gl": 0
-     },
-     {
       "n": "Mike Gesicki",
       "s": "home",
       "pos": "TE",
@@ -24137,6 +24121,22 @@
       "d1": 5,
       "d4": 16,
       "rz10": 2,
+      "rz5": 3,
+      "gtg": 4,
+      "qb_gl": 0
+     },
+     {
+      "n": "Ja'Marr Chase",
+      "s": "home",
+      "pos": "WR",
+      "sh": 15.5,
+      "td": 7,
+      "g": 10,
+      "c": 1,
+      "trials": 10,
+      "d1": 14,
+      "d4": 54,
+      "rz10": 3,
       "rz5": 3,
       "gtg": 4,
       "qb_gl": 0
@@ -25403,7 +25403,7 @@
     "date": "2026-11-29",
     "time": "4:25 PM",
     "awayFirstTD": 18.0,
-    "line": "SEA -1.5, total 42.5",
+    "line": "SEA -1.5, total 41.5",
     "players": [
      {
       "n": "Jaxon Smith-Njigba",
@@ -28844,16 +28844,16 @@
        "p": 0.1458
       },
       {
-       "n": "Ja'Marr Chase",
+       "n": "Mike Gesicki",
        "s": "home",
-       "pos": "WR",
+       "pos": "TE",
        "sh": 15.5,
        "p": 0.387
       },
       {
-       "n": "Mike Gesicki",
+       "n": "Ja'Marr Chase",
        "s": "home",
-       "pos": "TE",
+       "pos": "WR",
        "sh": 15.5,
        "p": 0.387
       },
