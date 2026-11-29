@@ -7,28 +7,28 @@
   "DAL": 15,
   "DEN": 10,
   "GSW": 11,
-  "IND": 14,
-  "MIL": 14,
+  "IND": 15,
+  "MIL": 15,
   "MEM": 14,
   "CLE": 14,
   "MIN": 14,
-  "OKC": 13,
+  "OKC": 14,
   "WAS": 11,
-  "CHA": 12,
+  "CHA": 13,
   "DET": 11,
   "NOP": 16,
   "HOU": 10,
   "LAL": 14,
   "LAC": 10,
   "NYK": 11,
-  "ORL": 13,
+  "ORL": 14,
   "TOR": 14,
-  "PHI": 14,
+  "PHI": 15,
   "SAS": 12,
   "POR": 13,
   "SAC": 10,
   "PHX": 6,
-  "BKN": 11,
+  "BKN": 12,
   "UTA": 9
  },
  "c": {
@@ -90,13 +90,13 @@
    "pascal siakam": 3,
    "quenton jackson": 3,
    "andrew nembhard": 2,
-   "ivica zubac": 1
+   "ivica zubac": 2
   },
   "MIL": {
    "tyler herro": 3,
    "myles turner": 3,
    "jaime jaquez": 1,
-   "brayden burries": 3,
+   "brayden burries": 4,
    "ousmane dieng": 1,
    "kyle kuzma": 1,
    "jericho sims": 1,
@@ -130,7 +130,8 @@
    "isaiah hartenstein": 2,
    "kenrich williams": 2,
    "jared mccain": 3,
-   "aday mara": 2
+   "aday mara": 2,
+   "bennett stirtz": 1
   },
   "WAS": {
    "anthony davis": 4,
@@ -142,7 +143,7 @@
    "naz reid": 6,
    "dennis schroder": 1,
    "moussa diabate": 1,
-   "coby white": 2,
+   "coby white": 3,
    "grayson allen": 1,
    "grant williams": 1
   },
@@ -194,7 +195,8 @@
    "desmond bane": 3,
    "anthony black": 3,
    "alex morales": 1,
-   "tristan da silva": 1
+   "tristan da silva": 1,
+   "jalen suggs": 1
   },
   "TOR": {
    "scottie barnes": 6,
@@ -205,7 +207,7 @@
   },
   "PHI": {
    "vj edgecombe": 3,
-   "tyrese maxey": 3,
+   "tyrese maxey": 4,
    "joel embiid": 2,
    "lebron james": 4,
    "jaylen brown": 1,
@@ -240,7 +242,7 @@
   },
   "BKN": {
    "michael porter": 3,
-   "dayron sharpe": 3,
+   "dayron sharpe": 4,
    "nolan traore": 3,
    "julius randle": 2
   },
@@ -456,6 +458,11 @@
   "2026-11-27:MIA@NYK",
   "2026-11-27:MIL@DET",
   "2026-11-27:NOP@LAC",
-  "2026-11-27:PHI@IND"
+  "2026-11-27:PHI@IND",
+  "2026-11-28:BKN@CHA",
+  "2026-11-28:IND@CHI",
+  "2026-11-28:OKC@MIL",
+  "2026-11-28:ORL@WAS",
+  "2026-11-28:PHI@HOU"
  ]
 }
