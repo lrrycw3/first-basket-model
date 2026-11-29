@@ -1,34 +1,34 @@
 {
  "games": {
-  "ATL": 12,
-  "BOS": 13,
+  "ATL": 13,
+  "BOS": 14,
   "CHI": 9,
-  "MIA": 9,
-  "DAL": 14,
-  "DEN": 9,
-  "GSW": 10,
-  "IND": 13,
-  "MIL": 13,
-  "MEM": 13,
+  "MIA": 10,
+  "DAL": 15,
+  "DEN": 10,
+  "GSW": 11,
+  "IND": 14,
+  "MIL": 14,
+  "MEM": 14,
   "CLE": 14,
-  "MIN": 13,
+  "MIN": 14,
   "OKC": 13,
   "WAS": 11,
   "CHA": 12,
-  "DET": 10,
-  "NOP": 15,
+  "DET": 11,
+  "NOP": 16,
   "HOU": 10,
-  "LAL": 13,
-  "LAC": 9,
-  "NYK": 10,
+  "LAL": 14,
+  "LAC": 10,
+  "NYK": 11,
   "ORL": 13,
-  "TOR": 13,
-  "PHI": 13,
+  "TOR": 14,
+  "PHI": 14,
   "SAS": 12,
-  "POR": 12,
+  "POR": 13,
   "SAC": 10,
   "PHX": 6,
-  "BKN": 10,
+  "BKN": 11,
   "UTA": 9
  },
  "c": {
@@ -36,13 +36,13 @@
    "cj mccollum": 2,
    "dyson daniels": 3,
    "onyeka okongwu": 2,
-   "nickeil alexander-walker": 2,
+   "nickeil alexander-walker": 3,
    "kingston flemings": 2,
    "jalen johnson": 1
   },
   "BOS": {
    "paul george": 5,
-   "jayson tatum": 3,
+   "jayson tatum": 4,
    "baylor scheierman": 1,
    "sam hauser": 1,
    "derrick white": 1,
@@ -56,7 +56,7 @@
    "isaac okoro": 1
   },
   "MIA": {
-   "klay thompson": 3,
+   "klay thompson": 4,
    "bam adebayo": 4,
    "giannis antetokounmpo": 1,
    "myron gardner": 1
@@ -66,13 +66,13 @@
    "cooper flagg": 9,
    "daniel gafford": 1,
    "caleb martin": 1,
-   "zaccharie risacher": 1
+   "zaccharie risacher": 2
   },
   "DEN": {
    "nikola jokic": 5,
    "jamal murray": 2,
    "christian braun": 1,
-   "aaron gordon": 1
+   "aaron gordon": 2
   },
   "GSW": {
    "brandin podziemski": 4,
@@ -80,12 +80,13 @@
    "georges niang": 1,
    "will richard": 1,
    "al horford": 1,
-   "lj cryer": 1
+   "lj cryer": 1,
+   "yaxel lendeborg": 1
   },
   "IND": {
    "aaron nesmith": 1,
    "jay huff": 1,
-   "kelly oubre": 2,
+   "kelly oubre": 3,
    "pascal siakam": 3,
    "quenton jackson": 3,
    "andrew nembhard": 2,
@@ -98,13 +99,14 @@
    "brayden burries": 3,
    "ousmane dieng": 1,
    "kyle kuzma": 1,
-   "jericho sims": 1
+   "jericho sims": 1,
+   "ryan rollins": 1
   },
   "MEM": {
    "cedric coward": 3,
    "zach edey": 2,
    "cam spencer": 1,
-   "jaylen wells": 2,
+   "jaylen wells": 3,
    "cameron boozer": 4,
    "isaiah stewart": 1
   },
@@ -118,7 +120,7 @@
   },
   "MIN": {
    "jonathan kuminga": 4,
-   "jaden mcdaniels": 5,
+   "jaden mcdaniels": 6,
    "lamelo ball": 3,
    "ayo dosunmu": 1
   },
@@ -149,7 +151,7 @@
    "cade cunningham": 3,
    "duncan robinson": 2,
    "daniss jenkins": 2,
-   "kevin huerter": 1,
+   "kevin huerter": 2,
    "isaiah joe": 1
   },
   "NOP": {
@@ -158,7 +160,7 @@
    "herbert jones": 3,
    "trey murphy": 2,
    "jeremiah fears": 4,
-   "zion williamson": 1,
+   "zion williamson": 2,
    "saddiq bey": 1,
    "yves missi": 1
   },
@@ -170,19 +172,19 @@
   "LAL": {
    "matisse thybulle": 3,
    "luka doncic": 6,
-   "austin reaves": 3,
+   "austin reaves": 4,
    "ziaire williams": 1
   },
   "LAC": {
    "darius garland": 3,
    "rui hachimura": 2,
    "kobe sanders": 1,
-   "brook lopez": 2,
+   "brook lopez": 3,
    "max strus": 1
   },
   "NYK": {
    "jalen brunson": 6,
-   "karl-anthony towns": 2,
+   "karl-anthony towns": 3,
    "og anunoby": 2
   },
   "ORL": {
@@ -195,7 +197,7 @@
    "tristan da silva": 1
   },
   "TOR": {
-   "scottie barnes": 5,
+   "scottie barnes": 6,
    "jakobe walter": 4,
    "collin murray-boyles": 2,
    "rj barrett": 1,
@@ -206,7 +208,8 @@
    "tyrese maxey": 3,
    "joel embiid": 2,
    "lebron james": 4,
-   "jaylen brown": 1
+   "jaylen brown": 1,
+   "dominick barlow": 1
   },
   "SAS": {
    "deaaron fox": 3,
@@ -220,7 +223,8 @@
    "damian lillard": 2,
    "donovan clingan": 2,
    "deni avdija": 3,
-   "sidy cissoko": 1
+   "sidy cissoko": 1,
+   "jrue holiday": 1
   },
   "SAC": {
    "deandre hunter": 2,
@@ -238,7 +242,7 @@
    "michael porter": 3,
    "dayron sharpe": 3,
    "nolan traore": 3,
-   "julius randle": 1
+   "julius randle": 2
   },
   "UTA": {
    "jaxson hayes": 1,
@@ -441,6 +445,17 @@
   "2026-11-21:POR@NYK",
   "2026-11-24:BOS@WAS",
   "2026-11-24:DAL@DEN",
-  "2026-11-24:DET@ORL"
+  "2026-11-24:DET@ORL",
+  "2026-11-27:ATL@BOS",
+  "2026-11-27:BKN@TOR",
+  "2026-11-27:DAL@PHX",
+  "2026-11-27:DEN@UTA",
+  "2026-11-27:GSW@POR",
+  "2026-11-27:LAL@SAS",
+  "2026-11-27:MEM@MIN",
+  "2026-11-27:MIA@NYK",
+  "2026-11-27:MIL@DET",
+  "2026-11-27:NOP@LAC",
+  "2026-11-27:PHI@IND"
  ]
 }

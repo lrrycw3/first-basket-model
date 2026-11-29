@@ -1,38 +1,38 @@
 {
  "games": {
-  "ATL": 10,
+  "ATL": 11,
   "HOU": 9,
-  "GSW": 10,
+  "GSW": 11,
   "DEN": 10,
   "WAS": 9,
   "CHA": 9,
-  "DET": 10,
-  "NOP": 12,
-  "MIN": 11,
-  "LAL": 17,
-  "LAC": 6,
+  "DET": 11,
+  "NOP": 13,
+  "MIN": 12,
+  "LAL": 18,
+  "LAC": 7,
   "OKC": 11,
   "DAL": 14,
   "ORL": 13,
-  "TOR": 13,
-  "SAS": 10,
+  "TOR": 14,
+  "SAS": 11,
   "CLE": 12,
-  "MEM": 9,
-  "POR": 12,
+  "MEM": 10,
+  "POR": 13,
   "SAC": 12,
-  "BKN": 10,
-  "NYK": 8,
-  "PHI": 10,
-  "MIL": 11,
-  "BOS": 9,
+  "BKN": 11,
+  "NYK": 9,
+  "PHI": 11,
+  "MIL": 12,
+  "BOS": 10,
   "PHX": 7,
-  "IND": 8,
-  "MIA": 8,
+  "IND": 9,
+  "MIA": 9,
   "UTA": 2
  },
  "jumps": {
   "ATL": {
-   "onyeka okongwu": 10
+   "onyeka okongwu": 11
   },
   "HOU": {
    "alperen sengun": 8,
@@ -41,7 +41,7 @@
   "GSW": {
    "draymond green": 8,
    "al horford": 1,
-   "charles bassey": 1
+   "charles bassey": 2
   },
   "DEN": {
    "nikola jokic": 10
@@ -57,24 +57,24 @@
   "DET": {
    "paul reed": 4,
    "isaiah stewart": 2,
-   "john collins": 4
+   "john collins": 5
   },
   "NOP": {
    "deandre jordan": 2,
    "karlo matkovic": 6,
-   "yves missi": 4
+   "yves missi": 5
   },
   "MIN": {
-   "rudy gobert": 10,
+   "rudy gobert": 11,
    "joan beringer": 1
   },
   "LAL": {
-   "walker kessler": 10,
+   "walker kessler": 11,
    "jaxson hayes": 7
   },
   "LAC": {
    "isaiah jackson": 2,
-   "brook lopez": 3,
+   "brook lopez": 4,
    "john collins": 1
   },
   "OKC": {
@@ -88,12 +88,12 @@
    "wendell carter": 13
   },
   "TOR": {
-   "jakob poeltl": 8,
+   "jakob poeltl": 9,
    "trayce jackson-davis": 1,
    "collin murray-boyles": 4
   },
   "SAS": {
-   "victor wembanyama": 10
+   "victor wembanyama": 11
   },
   "CLE": {
    "jarrett allen": 9,
@@ -101,32 +101,32 @@
    "evan mobley": 2
   },
   "MEM": {
-   "zach edey": 9
+   "zach edey": 10
   },
   "POR": {
-   "donovan clingan": 12
+   "donovan clingan": 13
   },
   "SAC": {
    "domantas sabonis": 10,
    "dylan cardwell": 2
   },
   "BKN": {
-   "dayron sharpe": 10
+   "dayron sharpe": 11
   },
   "NYK": {
-   "karl-anthony towns": 7,
+   "karl-anthony towns": 8,
    "andre drummond": 1
   },
   "PHI": {
-   "joel embiid": 9,
+   "joel embiid": 10,
    "adem bona": 1
   },
   "MIL": {
-   "myles turner": 9,
+   "myles turner": 10,
    "jericho sims": 2
   },
   "BOS": {
-   "neemias queta": 8,
+   "neemias queta": 9,
    "luka garza": 1
   },
   "PHX": {
@@ -134,11 +134,11 @@
    "oso ighodaro": 5
   },
   "IND": {
-   "ivica zubac": 5,
+   "ivica zubac": 6,
    "jay huff": 3
   },
   "MIA": {
-   "bam adebayo": 7,
+   "bam adebayo": 8,
    "kelel ware": 1
   },
   "UTA": {
@@ -160,7 +160,7 @@
    "john collins": 2
   },
   "MIN": {
-   "rudy gobert": 7
+   "rudy gobert": 8
   },
   "LAL": {
    "walker kessler": 7
@@ -173,7 +173,7 @@
    "wendell carter": 7
   },
   "SAS": {
-   "victor wembanyama": 9
+   "victor wembanyama": 10
   },
   "CLE": {
    "jarrett allen": 7,
@@ -181,7 +181,7 @@
    "evan mobley": 2
   },
   "POR": {
-   "donovan clingan": 8
+   "donovan clingan": 9
   },
   "SAC": {
    "domantas sabonis": 3,
@@ -203,11 +203,11 @@
    "charles bassey": 1
   },
   "NYK": {
-   "karl-anthony towns": 3,
+   "karl-anthony towns": 4,
    "andre drummond": 1
   },
   "TOR": {
-   "jakob poeltl": 5,
+   "jakob poeltl": 6,
    "trayce jackson-davis": 1,
    "collin murray-boyles": 3
   },
@@ -223,23 +223,23 @@
    "oso ighodaro": 1
   },
   "LAC": {
-   "brook lopez": 2
+   "brook lopez": 3
   },
   "MEM": {
    "zach edey": 2
   },
   "MIL": {
-   "myles turner": 4,
+   "myles turner": 5,
    "jericho sims": 1
   },
   "IND": {
    "ivica zubac": 4
   },
   "BOS": {
-   "neemias queta": 4
+   "neemias queta": 5
   },
   "PHI": {
-   "joel embiid": 5,
+   "joel embiid": 6,
    "adem bona": 1
   },
   "MIA": {
@@ -439,6 +439,17 @@
   "2026-11-21:POR@NYK",
   "2026-11-24:BOS@WAS",
   "2026-11-24:DAL@DEN",
-  "2026-11-24:DET@ORL"
+  "2026-11-24:DET@ORL",
+  "2026-11-27:ATL@BOS",
+  "2026-11-27:BKN@TOR",
+  "2026-11-27:DAL@PHX",
+  "2026-11-27:DEN@UTA",
+  "2026-11-27:GSW@POR",
+  "2026-11-27:LAL@SAS",
+  "2026-11-27:MEM@MIN",
+  "2026-11-27:MIA@NYK",
+  "2026-11-27:MIL@DET",
+  "2026-11-27:NOP@LAC",
+  "2026-11-27:PHI@IND"
  ]
 }
