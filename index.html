@@ -52,6 +52,8 @@ tr.cut td{border-bottom:1px dashed #5a4a4d}
 @media (max-width:560px){.ptable th,.ptable td{font-size:12px;padding:8px 2px}.ptable .book{width:54px;padding:6px 4px;font-size:12px}.ptable .edge{font-size:11px}.ptable .pname{font-size:13px}}
 .edge{font-weight:700;white-space:nowrap;font-size:13px}
 .pos{color:var(--green)}.neg{color:var(--muted)}
+.pos.strong{background:rgba(63,185,80,.15);border:1px solid rgba(63,185,80,.5);border-radius:6px;padding:1px 6px}
+.pos.lean{color:#8fce9b;font-weight:400}
 .hidesm{}
 @media (max-width:560px){.hidesm{display:none}.mini{width:40px}td{font-size:13px}}
 .btn{background:#2a2426;border:1px solid #3a3033;color:var(--text);border-radius:10px;padding:8px 12px;font:600 13px inherit;font-family:inherit;cursor:pointer}
@@ -179,9 +181,14 @@ function gameCalc(g){
 const fair=p=>p<=0?'—':p>=1?'-∞':p>=.5?'-'+Math.round(100*p/(1-p)):'+'+Math.round(100*(1-p)/p);
 function implied(o){o=parseFloat(o);if(!isFinite(o)||o===0||Math.abs(o)<100)return null;return o>0?100/(o+100):-o/(-o+100);}
 function decimal(o){o=parseFloat(o);return o>0?1+o/100:1+100/-o;}
+const BET_EV_MIN=0.25; // strong edge = a bet; below this a positive EV is a lean, not a bet.
+// +25% is a stated default, not a fitted cutoff: Week 12's nine +EV first-TD
+// plays went 1-for-9 and the repo holds no earlier EV-vs-outcome history to fit on.
 function edgeHTML(p,o){const ip=implied(o);if(ip==null)return '<span class="neg">—</span>';
-  const ev=p*decimal(o)-1;const cls=ev>0?'pos':'neg';
-  return `<span class="${cls}">${ev>0?'+':''}${(ev*100).toFixed(1)}% EV</span>`;}
+  const ev=p*decimal(o)-1;
+  if(ev>=BET_EV_MIN)return `<span class="pos strong">+${(ev*100).toFixed(1)}% EV · BET</span>`;
+  if(ev>0)return `<span class="pos lean">+${(ev*100).toFixed(1)}% EV · lean</span>`;
+  return `<span class="neg">${(ev*100).toFixed(1)}% EV</span>`;}
 function allPlayers(){const out=[];S.games.forEach((g,gi)=>{const c=gameCalc(g);g.players.forEach(p=>{
   const team=p.s==='away'?g.away:g.home,opp=p.s==='away'?g.home:g.away;
   out.push({n:p.n,team,opp,vs:p.s==='away'?'@':'vs',p:c[p.s]*adjSh(team,p)/100,key:gi+'|'+p.n});});});
@@ -720,7 +727,7 @@ function renderHowNFL(){return `<div class="panel how">
  <h3>2b. Actual first-TD history</h3>
  <p>Each player&rsquo;s real first-TD record is mixed into his share, the same way first baskets are on the NBA side: <code>share = (20 &times; model share + times he scored his team&rsquo;s first TD) &divide; (20 + games he played)</code>. The player rows on the First TD tab show it as firsts/games played, e.g. <i>3/9 firsts</i> — the count before the slash is how many times he has scored his team&rsquo;s first touchdown this season. The Anytime TD tab shows total touchdowns instead: <i>6/8 TDs</i> means 6 touchdowns in 8 games played. History covers this season&rsquo;s games and updates when each week is scored.</p>
  <h3>3. Fair odds &amp; edge</h3>
- <p>Fair odds are the no-vig American price for the model probability. Type a book price and Edge shows expected value per $1: <code>EV = p &times; decimal odds &minus; 1</code>. Green = positive EV.</p>
+ <p>Fair odds are the no-vig American price for the model probability. Type a book price and Edge shows expected value per $1: <code>EV = p &times; decimal odds &minus; 1</code>. Green = positive EV. Only EV of +25% or more is marked BET — a strong edge. Smaller positive EV is a lean, not a bet: Week 12&rsquo;s nine +EV first-TD plays went 1-for-9, and there is no earlier EV history to fit a sharper cutoff on, so +25% is a conservative default, not a proven threshold.</p>
  <p>Edge is computed from the book odds you enter: convert them to decimal (positive odds: <code>1 + odds/100</code>; negative odds: <code>1 + 100/|odds|</code>), then <code>EV = p &times; decimal &minus; 1</code> with <code>p</code> = the model probability, shown as a % — and the fair odds shown are no-vig.</p>
  <h3>4. Track record</h3>
  <p>Each week&rsquo;s predictions are frozen when the slate is built and scored after the week&rsquo;s games finish. The Track record view inside the First TD tab shows the scored results once they are in.</p>
@@ -744,7 +751,7 @@ function renderHow(){if(sport==='nfl')return renderHowNFL();return `<div class="
  <h3>2b. Actual first-basket history</h3>
  <p>Each team's real first-basket record is mixed in: <code>share = (20 × model share + times he scored the team's first basket) ÷ (20 + games he started for that team)</code>. The trial count is the player's own starts, so he's only shrunk for games he actually started — a player with no starts on record is charged the team's tracked games, and a player who hasn't started a tracked game keeps his model share. Early on the stats model dominates; as the season goes on, real results take over. The game cards show it as firsts/starts, e.g. <i>3/3 firsts</i>. History starts with this season's games and adds every night's results the next day.</p>
  <h3>3. Fair odds & edge</h3>
- <p>Fair odds are the no-vig American price for the model probability. Type a book price and Edge shows expected value per $1: <code>EV = p × decimal odds − 1</code>. Green = positive EV.</p>
+ <p>Fair odds are the no-vig American price for the model probability. Type a book price and Edge shows expected value per $1: <code>EV = p × decimal odds − 1</code>. Green = positive EV. Only EV of +25% or more is marked BET — a strong edge. Smaller positive EV shows as a lean, not a bet. Same +25% default as the NFL side: Week 12&rsquo;s +EV list went 1-for-9 and there is no earlier EV history to fit a cutoff on, so it is a conservative default, not a proven threshold.</p>
  <h3>4. Double-double</h3>
  <p>From projected points, rebounds and assists. Points use a bell curve with real-game spread; rebounds and assists use exact Poisson counts (the chance a Poisson count with the projected mean reaches 10). P(DD) = chance at least two of the three reach 10, treating them as independent (slightly conservative for bigs whose stats move together).</p>
  <h3>5. Track record</h3>
