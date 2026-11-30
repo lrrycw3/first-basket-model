@@ -6,12 +6,14 @@ name: Fetch first-scorer odds lines
 #
 # Markets (per The Odds API's own markets list):
 #   NFL: player_1st_td       ("1st Touchdown Scorer")
+#   NFL: player_anytime_td   ("Anytime Touchdown Scorer", separate file
+#                              data/closing_odds_anytime.jsonl)
 #   NBA: player_first_basket ("First Basket Scorer")
-# Cost: 1 credit per event (1 market x regions=us); the /events call
-# is free, empty responses cost 0. Budget ~370/month: NFL ~16/week +
-# NBA ~10/night once a day — inside 500 ONLY because the script skips
-# any (date, game) already in closing_odds.jsonl. Do not add a second
-# daily pull without re-doing that math.
+# Cost: 1 credit per event per market (1 market x regions=us); the /events
+# call is free, empty responses cost 0. Budget ~440/month: NFL ~16/week x
+# 2 markets + NBA ~10/night once a day — inside 500 ONLY because the script
+# skips any (date, game) already in the file. Do not add a second daily pull
+# without re-doing that math.
 #
 # Setup (the ONE manual step): the repo owner creates a free key at
 # https://the-odds-api.com (Starter plan, no card, key arrives by
@@ -74,7 +76,7 @@ jobs:
         run: |
           git config user.name "first-basket-bot"
           git config user.email "first-basket-bot@users.noreply.github.com"
-          git add data/closing_odds.jsonl data/odds_nfl_*.json data/odds_nba_*.json
+          git add data/closing_odds.jsonl data/closing_odds_anytime.jsonl data/odds_nfl_*.json data/odds_nfl_anytime_*.json data/odds_nba_*.json
           if git diff --cached --quiet; then
             echo "No changes — nothing to commit."
           else
