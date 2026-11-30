@@ -323,7 +323,7 @@ def main():
             session, f"{BASE}/sports/{cfg['key']}/events",
             {"apiKey": api_key,
              "commenceTimeFrom": datetime.now(timezone.utc)
-             .isoformat().replace("+00:00", "Z")})
+             .isoformat(timespec="seconds").replace("+00:00", "Z")})
         if not events:
             print("probe: no upcoming NFL events listed")
             return 0
