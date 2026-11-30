@@ -1,0 +1,83 @@
+name: Fetch first-scorer odds lines
+
+# RESEARCH ONLY (item 10) — prepared, not landed. Pulls first-scorer
+# odds from The Odds API (free Starter tier, 500 credits/month) into
+# data/closing_odds.jsonl so the weekly paste goes away.
+#
+# Markets (per The Odds API's own markets list):
+#   NFL: player_1st_td       ("1st Touchdown Scorer")
+#   NBA: player_first_basket ("First Basket Scorer")
+# Cost: 1 credit per event (1 market x regions=us); the /events call
+# is free, empty responses cost 0. Budget ~370/month: NFL ~16/week +
+# NBA ~10/night once a day — inside 500 ONLY because the script skips
+# any (date, game) already in closing_odds.jsonl. Do not add a second
+# daily pull without re-doing that math.
+#
+# Setup (the ONE manual step): the repo owner creates a free key at
+# https://the-odds-api.com (Starter plan, no card, key arrives by
+# email) and adds it as a repo secret named ODDS_API_KEY
+# (Settings > Secrets and variables > Actions). Without the secret the
+# fetch step prints a warning and exits 0 — the slate builds never
+# break on a missing key. Verify FanDuel actually publishes these two
+# prop markets with one probe call after the key exists:
+#   ODDS_API_KEY=<key> python scripts/fetch_odds_lines.py --probe
+# (1 credit; the script falls back to DraftKings / any us book if
+# FanDuel lacks the market, and skips games no book covers.)
+#
+# Schedule: Tue 11:00 UTC (NFL best-effort, ahead of the weekly slate
+# build) + Fri 16:00 UTC (NFL real pull — books post Sunday first-TD
+# lines mid-week) + daily 20:30 UTC (NBA lines for tonight's games,
+# before the 19:00 ET tips). The script's --auto decides what runs
+# when; every run also fetches today's NBA games.
+#
+# NOTE on paths: this file is written for the live repo layout, where
+# scripts live at scripts/ and workflows at .github/workflows/ (same
+# as nightly.yml's `python scripts/update_results.py`). In the local
+# mirror the script sits at pipeline/scripts/fetch_odds_lines.py —
+# landing means copying it to scripts/ at the repo root.
+on:
+  schedule:
+    # 11:00 UTC Tuesday = 6:00am EST / 7:00am EDT. Ahead of the NFL
+    # weekly slate build (nfl-weekly.yml, same hour).
+    - cron: "0 11 * * 2"
+    # 16:00 UTC Friday = 11:00am EST / 12:00pm EDT. Sunday first-TD
+    # lines are posted by now; this is the pull that usually lands.
+    - cron: "0 16 * * 5"
+    # 20:30 UTC daily = 15:30 EST / 16:30 EDT. Same hour as the
+    # nightly early run: tonight's NBA first-basket lines, before tip.
+    - cron: "30 20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Fetch first-scorer lines
+        timeout-minutes: 10
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python scripts/fetch_odds_lines.py --sport auto
+
+      - name: Commit and push if the lines changed
+        run: |
+          git config user.name "first-basket-bot"
+          git config user.email "first-basket-bot@users.noreply.github.com"
+          git add data/closing_odds.jsonl data/odds_nfl_*.json data/odds_nba_*.json
+          if git diff --cached --quiet; then
+            echo "No changes — nothing to commit."
+          else
+            git commit -m "Odds lines: fetch first-scorer lines (The Odds API)"
+            git push
+          fi
