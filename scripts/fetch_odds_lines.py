@@ -6,9 +6,10 @@ the repo owner creates a free API key and adds it as the ODDS_API_KEY
 GitHub secret; the workflow fails soft (exit 0, warning) without it, so
 the slate builds never break on a missing key.
 
-Why this feed: The Odds API's own markets list carries exactly the two
-markets the blending needs —
+Why this feed: The Odds API's own markets list carries exactly the markets
+the blending needs —
   * NFL: player_1st_td  ("1st Touchdown Scorer (Yes/No)")
+  * NFL: player_anytime_td ("Anytime Touchdown Scorer (Yes/No)")
   * NBA: player_first_basket ("First Basket Scorer (Yes/No)")
 https://the-odds-api.com/sports-odds-data/betting-markets.html
 Free Starter tier: 500 credits/month, no card, "All betting markets".
@@ -21,21 +22,20 @@ Quota (official v4 docs, https://the-odds-api.com/liveapi/guides/v4/):
   * One call per event returns EVERY us bookmaker's market, so prefer
     FanDuel, fall back to DraftKings, then any book with the market —
     no extra calls, no extra credits.
-Budget on the free tier: NFL ~16 games/week (~70/month) + NBA ~10
-games/night, once a day (~300/month) = ~370/month, inside 500 — but
-only because the script fetches each (date, game) ONCE: rows already in
-closing_odds.jsonl are skipped, so re-runs and the nightly second run
-cost 0 credits. Do NOT add a second daily pull without re-doing this
+Budget on the free tier: NFL ~16 games/week x 2 markets (~140/month) +
+NBA ~10 games/night, once a day (~300/month) = ~440/month, inside 500
+— but only because the script fetches each (date, game) ONCE per market:
+rows already in the file are skipped, so re-runs and the nightly second
+run cost 0 credits. Do NOT add a second daily pull without re-doing this
 math; the $30/mo 20K-credit tier is the fallback if the budget breaks.
 
-NOT verified from docs alone (needs one live probe call after the key
-exists — see --probe): whether FanDuel itself publishes these two prop
-markets through the API. The docs say non-featured-market coverage is
-"limited to selected bookmakers" and to check the per-event markets
-endpoint. The fallback chain above covers a missing FanDuel market;
-if NO us book carries the market, the game is logged and skipped —
-never invented, never a dropped slate game (a missing line only means
-that game blends on model-only, exactly as today).
+Verified live Nov 29 (one probe call, after the key existed): FanDuel
+publishes player_1st_td AND player_anytime_td through the API. NOT
+verified yet: whether FanDuel publishes player_first_basket — the first
+live NBA pull is the test. The fallback chain above covers a missing
+FanDuel market; if NO us book carries the market, the game is logged and
+skipped — never invented, never a dropped slate game (a missing line only
+means that game blends on model-only, exactly as today).
 
 Mapping onto the repo's closing_odds.jsonl schema
 {"date","game","player","odds","method":"shin"}:
@@ -49,9 +49,12 @@ Mapping onto the repo's closing_odds.jsonl schema
   * method = "shin", matching the existing rows.
 Merge is by (date, game): existing rows for a refreshed (date, game)
 are replaced, all other rows untouched, so re-runs never duplicate.
-Also writes a snapshot JSON the devig.py CLI accepts directly
-({"GAME": {"Player": "+500", ...}}) so the blend can run without a
-paste: data/odds_nfl_YYYY-MM-DD.json / data/odds_nba_YYYY-MM-DD.json.
+First-TD lines land in data/closing_odds.jsonl; anytime lines land in
+data/closing_odds_anytime.jsonl (same schema, separate file so the
+first-TD ROI join never sees them). Also writes snapshot JSONs the
+devig.py CLI accepts directly ({"GAME": {"Player": "+500", ...}}) so
+the blend can run without a paste: data/odds_nfl_YYYY-MM-DD.json /
+data/odds_nfl_anytime_YYYY-MM-DD.json / data/odds_nba_YYYY-MM-DD.json.
 
 Blending rule (unchanged): market odds are de-vigged and BLENDED with
 model probs via pipeline/scripts/devig.py. This script supplies odds
@@ -71,7 +74,8 @@ BASE = "https://api.the-odds-api.com/v4"
 ET = ZoneInfo("America/New_York")
 
 SPORTS = {
-    "nfl": {"key": "americanfootball_nfl", "market": "player_1st_td"},
+    "nfl": {"key": "americanfootball_nfl", "market": "player_1st_td",
+            "market2": "player_anytime_td"},
     "nba": {"key": "basketball_nba", "market": "player_first_basket"},
 }
 
@@ -211,14 +215,16 @@ def merge_rows(existing, date, game, lines):
 
 
 def fetch_sport(session, api_key, sport, date_from, date_to, out_path,
-                already, dry_run=False):
+                already, dry_run=False, market_key=None):
     """Fetch one sport's lines for events commencing in [date_from, date_to).
 
-    `already` is a set of (date, game) keys present in closing_odds.jsonl
-    — those events are skipped entirely (0 credits). Returns
-    (rows_written, credits_spent, snapshot_dict).
+    `already` is a set of (date, game) keys present in out_path — those
+    events are skipped entirely (0 credits). `market_key` overrides the
+    sport's default market (NFL's second market is player_anytime_td).
+    Returns (rows_written, credits_spent, snapshot_dict).
     """
     cfg = SPORTS[sport]
+    mkt = market_key or cfg["market"]
     params = {"apiKey": api_key,
               "commenceTimeFrom": date_from.astimezone(timezone.utc)
               .isoformat().replace("+00:00", "Z"),
@@ -245,24 +251,24 @@ def fetch_sport(session, api_key, sport, date_from, date_to, out_path,
             print(f"  event {ev.get('id')}: {e} — skipped")
             continue
         if (date, key) in already:
-            print(f"  {key} {date}: already in closing_odds.jsonl, skipped "
-                  f"(0 credits)")
+            print(f"  {key} {date}: already in "
+                  f"{os.path.basename(out_path)}, skipped (0 credits)")
             continue
         if dry_run:
-            print(f"  {key} {date}: would fetch event {ev['id']} (dry run)")
+            print(f"  {key} {date}: would fetch event {ev['id']} [{mkt}] "
+                  f"(dry run)")
             continue
         odds, headers = fetch_json(
             session,
             f"{BASE}/sports/{cfg['key']}/events/{ev['id']}/odds",
             {"apiKey": api_key, "regions": "us",
-             "markets": cfg["market"], "oddsFormat": "american"})
+             "markets": mkt, "oddsFormat": "american"})
         spent = int(headers.get("x-requests-last", 0) or 0)
         credits += spent
         remaining = headers.get("x-requests-remaining")
-        book, lines = pick_bookmaker(odds.get("bookmakers", []),
-                                     cfg["market"])
+        book, lines = pick_bookmaker(odds.get("bookmakers", []), mkt)
         if not lines:
-            print(f"  {key} {date}: no us book carries {cfg['market']} "
+            print(f"  {key} {date}: no us book carries {mkt} "
                   f"(cost {spent}, remaining {remaining}) — skipped, "
                   f"game stays on the slate model-only")
             continue
@@ -292,6 +298,9 @@ def main():
     ap.add_argument("--out", default="data/closing_odds.jsonl",
                     help="closing_odds.jsonl path (default: "
                          "data/closing_odds.jsonl)")
+    ap.add_argument("--out2", default="data/closing_odds_anytime.jsonl",
+                    help="anytime-TD lines path (default: "
+                         "data/closing_odds_anytime.jsonl)")
     ap.add_argument("--snapshot-dir", default="data",
                     help="where to write the devig.py snapshot JSON")
     ap.add_argument("--probe", action="store_true",
@@ -311,8 +320,6 @@ def main():
 
     session = requests.Session()
     session.headers.update({"Accept-Encoding": "gzip"})
-    existing = load_existing(args.out)
-    already = {(r.get("date"), r.get("game")) for r in existing}
     now_et = datetime.now(ET)
     today_start = now_et.replace(hour=0, minute=0, second=0, microsecond=0)
     total_rows, total_credits = 0, 0
@@ -341,6 +348,8 @@ def main():
                 print(f"probe: fanduel markets: {keys}")
                 print("probe: player_1st_td present: "
                       f"{'player_1st_td' in keys}")
+                print("probe: player_anytime_td present: "
+                      f"{'player_anytime_td' in keys}")
         return 0
 
     sports = []
@@ -358,24 +367,35 @@ def main():
                   f"Tue/Fri run — NFL fetch skipped (0 credits)")
 
     for sport, d_from, d_to in sports:
-        try:
-            n_events, credits, snapshot = fetch_sport(
-                session, api_key, sport, d_from, d_to, args.out, already,
-                dry_run=args.dry_run)
-        except requests.RequestException as e:
-            # Fail soft: a feed outage must not break the slate build.
-            print(f"[{sport}] fetch failed ({e}) — continuing without "
-                  f"lines.")
-            continue
-        total_rows += n_events
-        total_credits += credits
-        if snapshot and not args.dry_run:
-            snap_path = os.path.join(
-                args.snapshot_dir,
-                f"odds_{sport}_{today_start.date().isoformat()}.json")
-            with open(snap_path, "w") as f:
-                json.dump(snapshot, f, indent=1, sort_keys=True)
-            print(f"[{sport}] snapshot for devig.py --odds: {snap_path}")
+        # One job per market: NFL fetches first-TD and anytime-TD into
+        # separate files (each with its own skip set, so one market's
+        # rows never block the other's).
+        jobs = [(SPORTS[sport]["market"], args.out, "")]
+        if sport == "nfl" and SPORTS["nfl"].get("market2"):
+            jobs.append((SPORTS["nfl"]["market2"], args.out2, "_anytime"))
+        for mkt, out_path, suffix in jobs:
+            already = {(r.get("date"), r.get("game"))
+                       for r in load_existing(out_path)}
+            try:
+                n_events, credits, snapshot = fetch_sport(
+                    session, api_key, sport, d_from, d_to, out_path,
+                    already, dry_run=args.dry_run, market_key=mkt)
+            except requests.RequestException as e:
+                # Fail soft: a feed outage must not break the slate build.
+                print(f"[{sport}:{mkt}] fetch failed ({e}) — continuing "
+                      f"without lines.")
+                continue
+            total_rows += n_events
+            total_credits += credits
+            if snapshot and not args.dry_run:
+                snap_path = os.path.join(
+                    args.snapshot_dir,
+                    f"odds_{sport}{suffix}_"
+                    f"{today_start.date().isoformat()}.json")
+                with open(snap_path, "w") as f:
+                    json.dump(snapshot, f, indent=1, sort_keys=True)
+                print(f"[{sport}:{mkt}] snapshot for devig.py --odds: "
+                      f"{snap_path}")
 
     print(f"done: {total_rows} game(s) refreshed, "
           f"~{total_credits} credit(s) spent")
