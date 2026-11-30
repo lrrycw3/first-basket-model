@@ -1,0 +1,1163 @@
+{
+ "games": {
+  "BOS": 5,
+  "MIA": 6,
+  "DEN": 5,
+  "IND": 6,
+  "MEM": 5,
+  "CLE": 10,
+  "WAS": 5,
+  "DET": 5,
+  "GSW": 6,
+  "HOU": 5,
+  "LAL": 6,
+  "NYK": 6,
+  "OKC": 5,
+  "ORL": 6,
+  "PHI": 8,
+  "SAS": 10,
+  "POR": 4,
+  "SAC": 6,
+  "CHA": 5,
+  "PHX": 3,
+  "BKN": 5,
+  "TOR": 7,
+  "ATL": 4,
+  "MIN": 5,
+  "UTA": 5,
+  "CHI": 1,
+  "NOP": 3,
+  "LAC": 5,
+  "MIL": 3,
+  "DAL": 2
+ },
+ "c": {
+  "BOS": {
+   "paul george": 2,
+   "jayson tatum": 1,
+   "derrick white": 1,
+   "jordan walsh": 1
+  },
+  "MIA": {
+   "klay thompson": 2,
+   "bam adebayo": 4
+  },
+  "DEN": {
+   "nikola jokic": 1,
+   "jamal murray": 2,
+   "christian braun": 1,
+   "aaron gordon": 1
+  },
+  "IND": {
+   "aaron nesmith": 1,
+   "pascal siakam": 2,
+   "andrew nembhard": 2,
+   "quenton jackson": 1
+  },
+  "MEM": {
+   "cedric coward": 2,
+   "zach edey": 1,
+   "jaylen wells": 1,
+   "cameron boozer": 1
+  },
+  "CLE": {
+   "jarrett allen": 2,
+   "peyton watson": 3,
+   "evan mobley": 2,
+   "sam merrill": 1,
+   "james harden": 1,
+   "meleek thomas": 1
+  },
+  "WAS": {
+   "anthony davis": 2,
+   "aj dybantsa": 1,
+   "trae young": 2
+  },
+  "DET": {
+   "john collins": 1,
+   "duncan robinson": 1,
+   "cade cunningham": 1,
+   "daniss jenkins": 1,
+   "kevin huerter": 1
+  },
+  "GSW": {
+   "draymond green": 1,
+   "brandin podziemski": 3,
+   "georges niang": 1,
+   "lj cryer": 1
+  },
+  "HOU": {
+   "fred vanvleet": 3,
+   "alperen sengun": 1,
+   "kevin durant": 1
+  },
+  "LAL": {
+   "matisse thybulle": 1,
+   "luka doncic": 3,
+   "ziaire williams": 1,
+   "austin reaves": 1
+  },
+  "NYK": {
+   "jalen brunson": 4,
+   "karl-anthony towns": 1,
+   "og anunoby": 1
+  },
+  "OKC": {
+   "ajay mitchell": 1,
+   "isaiah hartenstein": 1,
+   "shai gilgeous-alexander": 1,
+   "jared mccain": 2
+  },
+  "ORL": {
+   "wendell carter": 2,
+   "anthony black": 2,
+   "alex morales": 1,
+   "tristan da silva": 1
+  },
+  "PHI": {
+   "vj edgecombe": 2,
+   "joel embiid": 1,
+   "lebron james": 2,
+   "jaylen brown": 1,
+   "tyrese maxey": 2
+  },
+  "SAS": {
+   "deaaron fox": 3,
+   "devin vassell": 3,
+   "stephon castle": 3,
+   "victor wembanyama": 1
+  },
+  "POR": {
+   "toumani camara": 1,
+   "damian lillard": 1,
+   "deni avdija": 1,
+   "donovan clingan": 1
+  },
+  "SAC": {
+   "deandre hunter": 2,
+   "zach lavine": 1,
+   "precious achiuwa": 2,
+   "domantas sabonis": 1
+  },
+  "CHA": {
+   "dennis schroder": 1,
+   "naz reid": 1,
+   "coby white": 1,
+   "grayson allen": 1,
+   "grant williams": 1
+  },
+  "PHX": {
+   "dillon brooks": 3
+  },
+  "BKN": {
+   "michael porter": 2,
+   "dayron sharpe": 2,
+   "nolan traore": 1
+  },
+  "TOR": {
+   "scottie barnes": 3,
+   "jakobe walter": 3,
+   "rj barrett": 1
+  },
+  "ATL": {
+   "onyeka okongwu": 1,
+   "nickeil alexander-walker": 1,
+   "kingston flemings": 2
+  },
+  "MIN": {
+   "jonathan kuminga": 3,
+   "jaden mcdaniels": 2
+  },
+  "UTA": {
+   "jaxson hayes": 1,
+   "lauri markkanen": 1,
+   "ace bailey": 2,
+   "josh okogie": 1
+  },
+  "CHI": {
+   "josh giddey": 1
+  },
+  "NOP": {
+   "trey murphy": 1,
+   "dejounte murray": 1,
+   "zion williamson": 1
+  },
+  "LAC": {
+   "kobe sanders": 1,
+   "rui hachimura": 1,
+   "darius garland": 2,
+   "brook lopez": 1
+  },
+  "MIL": {
+   "brayden burries": 2,
+   "kyle kuzma": 1
+  },
+  "DAL": {
+   "cooper flagg": 2
+  }
+ },
+ "seen": [
+  "2026-10-26:ATL@HOU",
+  "2026-10-26:CHI@BOS",
+  "2026-10-26:DAL@MIA",
+  "2026-10-26:GSW@DEN",
+  "2026-10-26:IND@MIL",
+  "2026-10-26:MEM@UTA",
+  "2026-10-26:MIN@CLE",
+  "2026-10-26:PHX@OKC",
+  "2026-10-26:WAS@CHA",
+  "2026-10-28:CHA@DET",
+  "2026-10-28:DEN@NOP",
+  "2026-10-28:GSW@MIN",
+  "2026-10-28:HOU@MIL",
+  "2026-10-28:LAL@LAC",
+  "2026-10-28:MIA@ATL",
+  "2026-10-28:NYK@CHI",
+  "2026-10-28:OKC@DAL",
+  "2026-10-28:ORL@TOR",
+  "2026-10-28:PHI@IND",
+  "2026-10-28:SAS@UTA",
+  "2026-10-28:WAS@CLE",
+  "2026-10-29:CLE@ATL",
+  "2026-10-29:MEM@POR",
+  "2026-10-29:SAC@NOP",
+  "2026-10-30:CHA@WAS",
+  "2026-10-30:CHI@BOS",
+  "2026-10-30:DEN@PHX",
+  "2026-10-30:DET@BKN",
+  "2026-10-30:HOU@DAL",
+  "2026-10-30:IND@MIA",
+  "2026-10-30:LAC@MIN",
+  "2026-10-30:LAL@GSW",
+  "2026-10-30:NYK@PHI",
+  "2026-10-30:ORL@TOR",
+  "2026-10-31:ATL@NOP",
+  "2026-10-31:CLE@MIL",
+  "2026-10-31:MIN@SAS",
+  "2026-10-31:OKC@HOU",
+  "2026-10-31:PHI@CHA",
+  "2026-10-31:POR@UTA",
+  "2026-10-31:SAC@MEM",
+  "2026-11-01:BOS@ORL",
+  "2026-11-01:BKN@IND",
+  "2026-11-01:LAC@GSW",
+  "2026-11-01:TOR@LAL",
+  "2026-11-02:ATL@IND",
+  "2026-11-02:BOS@HOU",
+  "2026-11-02:BKN@NYK",
+  "2026-11-02:CHI@PHI",
+  "2026-11-02:DET@CHA",
+  "2026-11-02:MIA@LAL",
+  "2026-11-02:MIL@MIN",
+  "2026-11-02:NOP@MEM",
+  "2026-11-02:OKC@CLE",
+  "2026-11-02:PHX@GSW",
+  "2026-11-02:POR@DEN",
+  "2026-11-02:SAC@DAL",
+  "2026-11-02:TOR@LAC",
+  "2026-11-02:UTA@SAS",
+  "2026-11-02:WAS@ORL",
+  "2026-11-04:ATL@WAS",
+  "2026-11-04:CHA@BKN",
+  "2026-11-04:CHI@NYK",
+  "2026-11-04:CLE@OKC",
+  "2026-11-04:DAL@SAS",
+  "2026-11-04:IND@MEM",
+  "2026-11-04:LAL@SAC",
+  "2026-11-04:MIA@LAC",
+  "2026-11-04:MIL@BOS",
+  "2026-11-04:MIN@HOU",
+  "2026-11-04:PHI@DET",
+  "2026-11-04:POR@PHX",
+  "2026-11-04:TOR@DEN",
+  "2026-11-04:UTA@NOP",
+  "2026-11-05:MIA@GSW",
+  "2026-11-05:ORL@PHX",
+  "2026-11-06:BOS@CHA",
+  "2026-11-06:MIN@NOP",
+  "2026-11-06:OKC@MEM",
+  "2026-11-06:PHI@CLE",
+  "2026-11-06:POR@LAL",
+  "2026-11-06:SAS@SAC",
+  "2026-11-06:TOR@MIL",
+  "2026-11-06:UTA@DAL",
+  "2026-11-06:WAS@ATL",
+  "2026-11-07:BKN@ATL",
+  "2026-11-07:DEN@IND",
+  "2026-11-07:HOU@PHX",
+  "2026-11-07:NYK@CLE",
+  "2026-11-07:ORL@GSW",
+  "2026-11-07:SAS@POR",
+  "2026-11-07:WAS@OKC",
+  "2026-11-08:BOS@MIL",
+  "2026-11-08:BKN@DAL",
+  "2026-11-08:LAL@DET",
+  "2026-11-08:MIA@SAC",
+  "2026-11-08:NOP@LAC",
+  "2026-11-08:PHI@CHI",
+  "2026-11-08:UTA@MIN",
+  "2026-11-09:CLE@CHA",
+  "2026-11-09:DEN@HOU",
+  "2026-11-09:IND@DAL",
+  "2026-11-09:LAL@ATL",
+  "2026-11-09:MEM@TOR",
+  "2026-11-09:NOP@GSW",
+  "2026-11-09:SAS@PHX",
+  "2026-11-09:WAS@DET",
+  "2026-11-10:BOS@PHI",
+  "2026-11-10:LAC@PHX",
+  "2026-11-10:MIA@UTA",
+  "2026-11-10:MIL@NYK",
+  "2026-11-10:OKC@POR",
+  "2026-11-10:ORL@SAC",
+  "2026-11-11:BOS@TOR",
+  "2026-11-11:BKN@NOP",
+  "2026-11-11:CLE@NYK",
+  "2026-11-11:DEN@MEM",
+  "2026-11-11:GSW@HOU",
+  "2026-11-11:LAL@MIL",
+  "2026-11-11:OKC@POR",
+  "2026-11-11:ORL@UTA",
+  "2026-11-11:SAS@CHI",
+  "2026-11-11:WAS@IND",
+  "2026-11-12:CHA@PHX",
+  "2026-11-12:DAL@MIN",
+  "2026-11-12:DET@WAS",
+  "2026-11-12:TOR@PHI",
+  "2026-11-13:ATL@CHI",
+  "2026-11-13:CLE@MIA",
+  "2026-11-13:GSW@SAS",
+  "2026-11-13:MEM@NOP",
+  "2026-11-13:MIL@ORL",
+  "2026-11-13:NYK@IND",
+  "2026-11-13:OKC@LAC",
+  "2026-11-13:POR@SAC",
+  "2026-11-13:UTA@HOU",
+  "2026-11-14:BKN@MEM",
+  "2026-11-14:CHI@MIN",
+  "2026-11-14:DAL@CLE",
+  "2026-11-14:DEN@NOP",
+  "2026-11-14:DET@MIA",
+  "2026-11-15:ATL@MIL",
+  "2026-11-15:CHA@LAC",
+  "2026-11-15:DAL@BOS",
+  "2026-11-15:HOU@WAS",
+  "2026-11-15:IND@PHI",
+  "2026-11-15:LAL@PHX",
+  "2026-11-15:NYK@TOR",
+  "2026-11-15:OKC@SAC",
+  "2026-11-15:SAS@UTA",
+  "2026-11-16:CHI@CLE",
+  "2026-11-16:GSW@NOP",
+  "2026-11-16:HOU@MIA",
+  "2026-11-16:MEM@WAS",
+  "2026-11-16:ORL@BOS",
+  "2026-11-16:PHI@BKN",
+  "2026-11-16:PHX@DEN",
+  "2026-11-16:POR@MIN",
+  "2026-11-17:CHA@LAL",
+  "2026-11-17:DET@SAS",
+  "2026-11-17:NYK@TOR",
+  "2026-11-17:POR@MIN",
+  "2026-11-17:UTA@LAC",
+  "2026-11-18:ATL@OKC",
+  "2026-11-18:BOS@DEN",
+  "2026-11-18:CHI@BKN",
+  "2026-11-18:DET@NOP",
+  "2026-11-18:GSW@DAL",
+  "2026-11-18:HOU@IND",
+  "2026-11-18:MEM@CLE",
+  "2026-11-18:MIL@MIA",
+  "2026-11-18:PHI@ORL",
+  "2026-11-18:PHX@SAC",
+  "2026-11-18:UTA@LAL",
+  "2026-11-18:WAS@TOR"
+ ],
+ "events": [
+  {
+   "d": "2026-10-26",
+   "t": "BOS",
+   "p": "paul george"
+  },
+  {
+   "d": "2026-10-26",
+   "t": "MIA",
+   "p": "klay thompson"
+  },
+  {
+   "d": "2026-10-26",
+   "t": "DEN",
+   "p": "nikola jokic"
+  },
+  {
+   "d": "2026-10-26",
+   "t": "IND",
+   "p": "aaron nesmith"
+  },
+  {
+   "d": "2026-10-26",
+   "t": "MEM",
+   "p": "cedric coward"
+  },
+  {
+   "d": "2026-10-26",
+   "t": "CLE",
+   "p": "jarrett allen"
+  },
+  {
+   "d": "2026-10-26",
+   "t": "WAS",
+   "p": "anthony davis"
+  },
+  {
+   "d": "2026-10-28",
+   "t": "DET",
+   "p": "john collins"
+  },
+  {
+   "d": "2026-10-28",
+   "t": "DEN",
+   "p": "jamal murray"
+  },
+  {
+   "d": "2026-10-28",
+   "t": "GSW",
+   "p": "draymond green"
+  },
+  {
+   "d": "2026-10-28",
+   "t": "HOU",
+   "p": "fred vanvleet"
+  },
+  {
+   "d": "2026-10-28",
+   "t": "LAL",
+   "p": "matisse thybulle"
+  },
+  {
+   "d": "2026-10-28",
+   "t": "MIA",
+   "p": "bam adebayo"
+  },
+  {
+   "d": "2026-10-28",
+   "t": "NYK",
+   "p": "jalen brunson"
+  },
+  {
+   "d": "2026-10-28",
+   "t": "OKC",
+   "p": "ajay mitchell"
+  },
+  {
+   "d": "2026-10-28",
+   "t": "ORL",
+   "p": "wendell carter"
+  },
+  {
+   "d": "2026-10-28",
+   "t": "PHI",
+   "p": "vj edgecombe"
+  },
+  {
+   "d": "2026-10-28",
+   "t": "SAS",
+   "p": "deaaron fox"
+  },
+  {
+   "d": "2026-10-28",
+   "t": "CLE",
+   "p": "peyton watson"
+  },
+  {
+   "d": "2026-10-29",
+   "t": "CLE",
+   "p": "peyton watson"
+  },
+  {
+   "d": "2026-10-29",
+   "t": "POR",
+   "p": "toumani camara"
+  },
+  {
+   "d": "2026-10-29",
+   "t": "SAC",
+   "p": "deandre hunter"
+  },
+  {
+   "d": "2026-10-30",
+   "t": "CHA",
+   "p": "dennis schroder"
+  },
+  {
+   "d": "2026-10-30",
+   "t": "BOS",
+   "p": "jayson tatum"
+  },
+  {
+   "d": "2026-10-30",
+   "t": "PHX",
+   "p": "dillon brooks"
+  },
+  {
+   "d": "2026-10-30",
+   "t": "BKN",
+   "p": "michael porter"
+  },
+  {
+   "d": "2026-10-30",
+   "t": "HOU",
+   "p": "fred vanvleet"
+  },
+  {
+   "d": "2026-10-30",
+   "t": "MIA",
+   "p": "bam adebayo"
+  },
+  {
+   "d": "2026-10-30",
+   "t": "GSW",
+   "p": "brandin podziemski"
+  },
+  {
+   "d": "2026-10-30",
+   "t": "NYK",
+   "p": "karl-anthony towns"
+  },
+  {
+   "d": "2026-10-30",
+   "t": "TOR",
+   "p": "scottie barnes"
+  },
+  {
+   "d": "2026-10-31",
+   "t": "ATL",
+   "p": "onyeka okongwu"
+  },
+  {
+   "d": "2026-10-31",
+   "t": "CLE",
+   "p": "peyton watson"
+  },
+  {
+   "d": "2026-10-31",
+   "t": "MIN",
+   "p": "jonathan kuminga"
+  },
+  {
+   "d": "2026-10-31",
+   "t": "OKC",
+   "p": "isaiah hartenstein"
+  },
+  {
+   "d": "2026-10-31",
+   "t": "PHI",
+   "p": "vj edgecombe"
+  },
+  {
+   "d": "2026-10-31",
+   "t": "UTA",
+   "p": "jaxson hayes"
+  },
+  {
+   "d": "2026-10-31",
+   "t": "SAC",
+   "p": "deandre hunter"
+  },
+  {
+   "d": "2026-11-01",
+   "t": "ORL",
+   "p": "wendell carter"
+  },
+  {
+   "d": "2026-11-01",
+   "t": "BKN",
+   "p": "dayron sharpe"
+  },
+  {
+   "d": "2026-11-01",
+   "t": "GSW",
+   "p": "georges niang"
+  },
+  {
+   "d": "2026-11-01",
+   "t": "TOR",
+   "p": "jakobe walter"
+  },
+  {
+   "d": "2026-11-02",
+   "t": "ATL",
+   "p": "nickeil alexander-walker"
+  },
+  {
+   "d": "2026-11-02",
+   "t": "HOU",
+   "p": "fred vanvleet"
+  },
+  {
+   "d": "2026-11-02",
+   "t": "NYK",
+   "p": "og anunoby"
+  },
+  {
+   "d": "2026-11-02",
+   "t": "CHI",
+   "p": "josh giddey"
+  },
+  {
+   "d": "2026-11-02",
+   "t": "DET",
+   "p": "duncan robinson"
+  },
+  {
+   "d": "2026-11-02",
+   "t": "MIN",
+   "p": "jonathan kuminga"
+  },
+  {
+   "d": "2026-11-02",
+   "t": "NOP",
+   "p": "trey murphy"
+  },
+  {
+   "d": "2026-11-02",
+   "t": "CLE",
+   "p": "evan mobley"
+  },
+  {
+   "d": "2026-11-02",
+   "t": "DEN",
+   "p": "jamal murray"
+  },
+  {
+   "d": "2026-11-02",
+   "t": "SAC",
+   "p": "zach lavine"
+  },
+  {
+   "d": "2026-11-02",
+   "t": "LAC",
+   "p": "kobe sanders"
+  },
+  {
+   "d": "2026-11-02",
+   "t": "SAS",
+   "p": "devin vassell"
+  },
+  {
+   "d": "2026-11-02",
+   "t": "WAS",
+   "p": "aj dybantsa"
+  },
+  {
+   "d": "2026-11-04",
+   "t": "ATL",
+   "p": "kingston flemings"
+  },
+  {
+   "d": "2026-11-04",
+   "t": "CHA",
+   "p": "naz reid"
+  },
+  {
+   "d": "2026-11-04",
+   "t": "NYK",
+   "p": "jalen brunson"
+  },
+  {
+   "d": "2026-11-04",
+   "t": "CLE",
+   "p": "evan mobley"
+  },
+  {
+   "d": "2026-11-04",
+   "t": "SAS",
+   "p": "stephon castle"
+  },
+  {
+   "d": "2026-11-04",
+   "t": "IND",
+   "p": "pascal siakam"
+  },
+  {
+   "d": "2026-11-04",
+   "t": "SAC",
+   "p": "precious achiuwa"
+  },
+  {
+   "d": "2026-11-04",
+   "t": "MIA",
+   "p": "klay thompson"
+  },
+  {
+   "d": "2026-11-04",
+   "t": "MIL",
+   "p": "brayden burries"
+  },
+  {
+   "d": "2026-11-04",
+   "t": "MIN",
+   "p": "jaden mcdaniels"
+  },
+  {
+   "d": "2026-11-04",
+   "t": "PHI",
+   "p": "joel embiid"
+  },
+  {
+   "d": "2026-11-04",
+   "t": "POR",
+   "p": "damian lillard"
+  },
+  {
+   "d": "2026-11-04",
+   "t": "TOR",
+   "p": "jakobe walter"
+  },
+  {
+   "d": "2026-11-04",
+   "t": "UTA",
+   "p": "lauri markkanen"
+  },
+  {
+   "d": "2026-11-05",
+   "t": "PHX",
+   "p": "dillon brooks"
+  },
+  {
+   "d": "2026-11-06",
+   "t": "CHA",
+   "p": "coby white"
+  },
+  {
+   "d": "2026-11-06",
+   "t": "NOP",
+   "p": "dejounte murray"
+  },
+  {
+   "d": "2026-11-06",
+   "t": "MEM",
+   "p": "zach edey"
+  },
+  {
+   "d": "2026-11-06",
+   "t": "CLE",
+   "p": "sam merrill"
+  },
+  {
+   "d": "2026-11-06",
+   "t": "LAL",
+   "p": "luka doncic"
+  },
+  {
+   "d": "2026-11-06",
+   "t": "SAS",
+   "p": "deaaron fox"
+  },
+  {
+   "d": "2026-11-06",
+   "t": "TOR",
+   "p": "rj barrett"
+  },
+  {
+   "d": "2026-11-06",
+   "t": "DAL",
+   "p": "cooper flagg"
+  },
+  {
+   "d": "2026-11-07",
+   "t": "ATL",
+   "p": "kingston flemings"
+  },
+  {
+   "d": "2026-11-07",
+   "t": "IND",
+   "p": "andrew nembhard"
+  },
+  {
+   "d": "2026-11-07",
+   "t": "HOU",
+   "p": "alperen sengun"
+  },
+  {
+   "d": "2026-11-07",
+   "t": "NYK",
+   "p": "jalen brunson"
+  },
+  {
+   "d": "2026-11-07",
+   "t": "ORL",
+   "p": "anthony black"
+  },
+  {
+   "d": "2026-11-07",
+   "t": "SAS",
+   "p": "victor wembanyama"
+  },
+  {
+   "d": "2026-11-07",
+   "t": "OKC",
+   "p": "shai gilgeous-alexander"
+  },
+  {
+   "d": "2026-11-08",
+   "t": "BOS",
+   "p": "derrick white"
+  },
+  {
+   "d": "2026-11-08",
+   "t": "BKN",
+   "p": "michael porter"
+  },
+  {
+   "d": "2026-11-08",
+   "t": "DET",
+   "p": "cade cunningham"
+  },
+  {
+   "d": "2026-11-08",
+   "t": "MIA",
+   "p": "bam adebayo"
+  },
+  {
+   "d": "2026-11-08",
+   "t": "PHI",
+   "p": "lebron james"
+  },
+  {
+   "d": "2026-11-08",
+   "t": "UTA",
+   "p": "ace bailey"
+  },
+  {
+   "d": "2026-11-09",
+   "t": "CLE",
+   "p": "jarrett allen"
+  },
+  {
+   "d": "2026-11-09",
+   "t": "HOU",
+   "p": "kevin durant"
+  },
+  {
+   "d": "2026-11-09",
+   "t": "DAL",
+   "p": "cooper flagg"
+  },
+  {
+   "d": "2026-11-09",
+   "t": "LAL",
+   "p": "ziaire williams"
+  },
+  {
+   "d": "2026-11-09",
+   "t": "MEM",
+   "p": "jaylen wells"
+  },
+  {
+   "d": "2026-11-09",
+   "t": "GSW",
+   "p": "brandin podziemski"
+  },
+  {
+   "d": "2026-11-09",
+   "t": "SAS",
+   "p": "stephon castle"
+  },
+  {
+   "d": "2026-11-10",
+   "t": "BOS",
+   "p": "jordan walsh"
+  },
+  {
+   "d": "2026-11-10",
+   "t": "LAC",
+   "p": "rui hachimura"
+  },
+  {
+   "d": "2026-11-10",
+   "t": "UTA",
+   "p": "ace bailey"
+  },
+  {
+   "d": "2026-11-10",
+   "t": "MIL",
+   "p": "brayden burries"
+  },
+  {
+   "d": "2026-11-10",
+   "t": "POR",
+   "p": "deni avdija"
+  },
+  {
+   "d": "2026-11-10",
+   "t": "SAC",
+   "p": "precious achiuwa"
+  },
+  {
+   "d": "2026-11-11",
+   "t": "TOR",
+   "p": "jakobe walter"
+  },
+  {
+   "d": "2026-11-11",
+   "t": "NOP",
+   "p": "zion williamson"
+  },
+  {
+   "d": "2026-11-11",
+   "t": "NYK",
+   "p": "jalen brunson"
+  },
+  {
+   "d": "2026-11-11",
+   "t": "DEN",
+   "p": "christian braun"
+  },
+  {
+   "d": "2026-11-11",
+   "t": "LAL",
+   "p": "austin reaves"
+  },
+  {
+   "d": "2026-11-11",
+   "t": "OKC",
+   "p": "jared mccain"
+  },
+  {
+   "d": "2026-11-11",
+   "t": "ORL",
+   "p": "alex morales"
+  },
+  {
+   "d": "2026-11-11",
+   "t": "SAS",
+   "p": "deaaron fox"
+  },
+  {
+   "d": "2026-11-11",
+   "t": "IND",
+   "p": "pascal siakam"
+  },
+  {
+   "d": "2026-11-12",
+   "t": "CHA",
+   "p": "grayson allen"
+  },
+  {
+   "d": "2026-11-12",
+   "t": "MIN",
+   "p": "jonathan kuminga"
+  },
+  {
+   "d": "2026-11-12",
+   "t": "DET",
+   "p": "daniss jenkins"
+  },
+  {
+   "d": "2026-11-12",
+   "t": "PHI",
+   "p": "jaylen brown"
+  },
+  {
+   "d": "2026-11-13",
+   "t": "CLE",
+   "p": "james harden"
+  },
+  {
+   "d": "2026-11-13",
+   "t": "SAS",
+   "p": "stephon castle"
+  },
+  {
+   "d": "2026-11-13",
+   "t": "MEM",
+   "p": "cedric coward"
+  },
+  {
+   "d": "2026-11-13",
+   "t": "ORL",
+   "p": "tristan da silva"
+  },
+  {
+   "d": "2026-11-13",
+   "t": "IND",
+   "p": "andrew nembhard"
+  },
+  {
+   "d": "2026-11-13",
+   "t": "LAC",
+   "p": "darius garland"
+  },
+  {
+   "d": "2026-11-13",
+   "t": "SAC",
+   "p": "domantas sabonis"
+  },
+  {
+   "d": "2026-11-13",
+   "t": "UTA",
+   "p": "josh okogie"
+  },
+  {
+   "d": "2026-11-14",
+   "t": "BKN",
+   "p": "dayron sharpe"
+  },
+  {
+   "d": "2026-11-14",
+   "t": "CLE",
+   "p": "meleek thomas"
+  },
+  {
+   "d": "2026-11-15",
+   "t": "MIL",
+   "p": "kyle kuzma"
+  },
+  {
+   "d": "2026-11-15",
+   "t": "LAC",
+   "p": "darius garland"
+  },
+  {
+   "d": "2026-11-15",
+   "t": "BOS",
+   "p": "paul george"
+  },
+  {
+   "d": "2026-11-15",
+   "t": "WAS",
+   "p": "trae young"
+  },
+  {
+   "d": "2026-11-15",
+   "t": "PHI",
+   "p": "tyrese maxey"
+  },
+  {
+   "d": "2026-11-15",
+   "t": "LAL",
+   "p": "luka doncic"
+  },
+  {
+   "d": "2026-11-15",
+   "t": "TOR",
+   "p": "scottie barnes"
+  },
+  {
+   "d": "2026-11-15",
+   "t": "OKC",
+   "p": "jared mccain"
+  },
+  {
+   "d": "2026-11-15",
+   "t": "SAS",
+   "p": "devin vassell"
+  },
+  {
+   "d": "2026-11-16",
+   "t": "GSW",
+   "p": "lj cryer"
+  },
+  {
+   "d": "2026-11-16",
+   "t": "WAS",
+   "p": "trae young"
+  },
+  {
+   "d": "2026-11-16",
+   "t": "ORL",
+   "p": "anthony black"
+  },
+  {
+   "d": "2026-11-16",
+   "t": "PHI",
+   "p": "tyrese maxey"
+  },
+  {
+   "d": "2026-11-16",
+   "t": "MIN",
+   "p": "jaden mcdaniels"
+  },
+  {
+   "d": "2026-11-17",
+   "t": "CHA",
+   "p": "grant williams"
+  },
+  {
+   "d": "2026-11-17",
+   "t": "SAS",
+   "p": "devin vassell"
+  },
+  {
+   "d": "2026-11-17",
+   "t": "TOR",
+   "p": "scottie barnes"
+  },
+  {
+   "d": "2026-11-17",
+   "t": "POR",
+   "p": "donovan clingan"
+  },
+  {
+   "d": "2026-11-17",
+   "t": "LAC",
+   "p": "brook lopez"
+  },
+  {
+   "d": "2026-11-18",
+   "t": "DEN",
+   "p": "aaron gordon"
+  },
+  {
+   "d": "2026-11-18",
+   "t": "BKN",
+   "p": "nolan traore"
+  },
+  {
+   "d": "2026-11-18",
+   "t": "DET",
+   "p": "kevin huerter"
+  },
+  {
+   "d": "2026-11-18",
+   "t": "GSW",
+   "p": "brandin podziemski"
+  },
+  {
+   "d": "2026-11-18",
+   "t": "IND",
+   "p": "quenton jackson"
+  },
+  {
+   "d": "2026-11-18",
+   "t": "MEM",
+   "p": "cameron boozer"
+  },
+  {
+   "d": "2026-11-18",
+   "t": "MIA",
+   "p": "bam adebayo"
+  },
+  {
+   "d": "2026-11-18",
+   "t": "PHI",
+   "p": "lebron james"
+  },
+  {
+   "d": "2026-11-18",
+   "t": "PHX",
+   "p": "dillon brooks"
+  },
+  {
+   "d": "2026-11-18",
+   "t": "LAL",
+   "p": "luka doncic"
+  },
+  {
+   "d": "2026-11-18",
+   "t": "WAS",
+   "p": "anthony davis"
+  }
+ ]
+}
