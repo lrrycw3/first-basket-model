@@ -8,10 +8,8 @@ to implied probabilities), never a site's model probabilities:
     model prob (ours) + market odds (FanDuel, user-supplied)
         -> Shin de-vig -> 5% model / 95% market blend -> edge flag
 
-There is no free first-basket / first-TD odds feed and no free
-closing-odds archive, so the odds come from a JSON file the user
-supplies (paste FanDuel first-basket odds) — see the CLI below. The
-CLI appends the supplied odds to data/closing_odds.jsonl so the
+ A free feed exists: The Odds API (the-odds-api.com) Starter tier covers NFL player_1st_td and NBA player_first_basket; see scripts/fetch_odds_lines.py.
+The CLI appends the supplied odds to data/closing_odds.jsonl so the
 evaluation harness (#6) can score CLV later.
 
 De-vig methods (Wunderlich & Memmel; Shin 1993):
