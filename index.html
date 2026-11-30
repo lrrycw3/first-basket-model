@@ -618,7 +618,7 @@ const ATDMATH=`<p class="hint" style="margin:0 0 10px">A player&rsquo;s chance o
 function renderATDEmpty(){return `<div class="panel"><div class="ptitle">Anytime TD</div><p class="loadmsg">Anytime TD slate posts with this week&rsquo;s NFL data.</p></div>`;}
 function renderATD(){
   const all=atdAll();const ps=atdShowAll?all:all.slice(0,25);const max=all[0]?all[0].p:1;
-  return `<div class="panel"><div class="ptitle">Week ${esc(atdWeek())} anytime TD — all players, ranked</div>${ATDMATH}<table>
+  return `<div class="panel"><div class="ptitle">Week ${esc(atdWeek())} anytime TD — all players, ranked</div>${ATDMATH}${ODDS_PREFILLED?`<p class="hint">Book odds prefilled from FanDuel (odds feed) — type over any price to change it.</p>`:''}<table>
   <tr><th>#</th><th>Player</th><th>Prob.</th><th class="hidesm"></th><th>Fair</th><th>Book</th><th>Edge</th></tr>
   ${ps.map((x,i)=>`<tr class="${i<3?'top':''} ${i===2?'cut':''}"><td class="rk">${i+1}</td>
    <td><div class="pname">${esc(x.n)}</div>${atdMeta(x)}</td>
@@ -636,7 +636,7 @@ function renderATDByGame(){
     ${list.map(x=>`<tr><td><div class="pname">${esc(x.n)}</div>${atdMeta(x)}</td><td class="prob">${(x.p*100).toFixed(1)}%</td><td>${fair(x.p)}</td>${atdBookCell(x)}</tr>`).join('')}
     </table></div>`;
   });
-  return `<div class="panel"><div class="ptitle">Week ${esc(atdWeek())} anytime TD — by game</div>${ATDMATH}${secs||'<p class="hint">No games this week.</p>'}</div>`;
+  return `<div class="panel"><div class="ptitle">Week ${esc(atdWeek())} anytime TD — by game</div>${ATDMATH}${ODDS_PREFILLED?`<p class="hint">Book odds prefilled from FanDuel (odds feed) — type over any price to change it.</p>`:''}${secs||'<p class="hint">No games this week.</p>'}</div>`;
 }
 function renderATDTrack(){
   const empty=`<div class="panel"><div class="ptitle">Track record — Anytime TD</div><p class="loadmsg">Anytime TD results tracking starts with the next scored week.</p></div>`;
@@ -859,14 +859,49 @@ function prefillBookLines(text){
   });
   return n;
 }
+function fetchTextTry(urls){
+  return new Promise(function(resolve){
+    let i=0;
+    (function attempt(){
+      if(i>=urls.length){resolve(null);return;}
+      fetch(urls[i++],{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.text();})
+        .then(t=>resolve(t)).catch(()=>setTimeout(attempt,400));
+    })();
+  });
+}
+function anytimeUrls(){
+  const v=new Date().getTime();
+  return [
+    'https://lrrycw3.github.io/first-basket-model/data/closing_odds_anytime.jsonl?v='+v,
+    'https://raw.githubusercontent.com/lrrycw3/first-basket-model/main/data/closing_odds_anytime.jsonl?v='+v,
+    'https://cdn.jsdelivr.net/gh/lrrycw3/first-basket-model@main/data/closing_odds_anytime.jsonl?v='+v
+  ];
+}
+function prefillAnytimeLines(text){
+  if(!ATDS||!ATDS.book)return 0;
+  let n=0;
+  String(text||'').split('\n').forEach(l=>{
+    let r=null;try{r=JSON.parse(l);}catch(e){return;}
+    if(!r||!r.game||!r.player||!r.odds)return;
+    const parts=String(r.game).split('@');if(parts.length!==2)return;
+    const away=parts[0],home=parts[1],odds=String(r.odds);
+    if(NFL&&NFL.anytime&&Array.isArray(NFL.anytime.games)){
+      const g=NFL.anytime.games.find(g=>g.away===away&&g.home===home&&String(g.date)===String(r.date));
+      if(g){
+        const p=(g.players||[]).find(p=>nk(p.n)===nk(r.player));
+        if(p){const team=p.s==='away'?g.away:g.home;const key=(atdWeek()||'')+'|'+team+'|'+p.n;if(!ATDS.book[key]){ATDS.book[key]=odds;n++;}}
+      }
+    }
+  });
+  return n;
+}
 function loadOddsLines(){
-  const urls=oddsUrls();let i=0;
-  (function attempt(){
-    if(i>=urls.length)return;
-    fetch(urls[i++],{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.text();})
-      .then(t=>{const n=prefillBookLines(t);if(n>0){ODDS_PREFILLED=n;if(!(document.activeElement&&document.activeElement.classList&&document.activeElement.classList.contains('book')))render();}})
-      .catch(()=>setTimeout(attempt,400));
-  })();
+  Promise.all([fetchTextTry(oddsUrls()),fetchTextTry(anytimeUrls())]).then(function(ts){
+    let n=0;
+    if(ts[0])n+=prefillBookLines(ts[0]);
+    if(ts[1])n+=prefillAnytimeLines(ts[1]);
+    if(n>0){ODDS_PREFILLED+=n;if(!(document.activeElement&&document.activeElement.classList&&document.activeElement.classList.contains('book')))render();}
+  });
 }
 function useLive(d){
   postasb=d.postasb;fblog=d.fblog;slate=d.slate;track=d.track;
