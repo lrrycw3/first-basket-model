@@ -976,13 +976,16 @@ def _pbp_first_fg_putbacks(events):
 
 def fetch_bref_pbp_putbacks(root, day, away, home):
     """BRef PBP for one game -> {"putbacks": {side: bool},
-    "first_fga": {side: short_name}, "jumpball": {...}} for each side's
-    first FG / first FG attempt, plus the opening jump ball. Best-effort:
-    any failure returns {} with a WARNING (the caller logs the entry at
-    full weight and skips the first-shot record for that game). The
-    first-FGA record feeds the first-shot table (improvement #1); the
-    jump-ball record feeds the jump-ball table (improvement #3); both
-    are short names ("L. Doncic") resolved later against the player
+    "first_fga": {side: short_name}, "very_first": {"side", "short"},
+    "jumpball": {...}} for each side's first FG / first FG attempt,
+    plus the game's very first FG attempt and the opening jump ball.
+    Best-effort: any failure returns {} with a WARNING (the caller logs
+    the entry at full weight and skips the first-shot record for that
+    game). The first-FGA record feeds the first-shot table
+    (improvement #1); the very-first record feeds the very-first table
+    (item 6, Nov 2026); the jump-ball record feeds the jump-ball table
+    (improvement #3) and the tap-to table (item 7, Nov 2026); all are
+    short names ("L. Doncic") resolved later against the player
     universe."""
     url = bref_pbp_url(day, home)
     try:
@@ -996,6 +999,7 @@ def fetch_bref_pbp_putbacks(root, day, away, home):
         events = _pbp_events(html)
         return {"putbacks": _pbp_first_fg_putbacks(events),
                 "first_fga": _pbp_first_fga(events),
+                "very_first": _pbp_very_first_fga(events),
                 "jumpball": _pbp_jumpball(html)}
     except Exception as e:
         print(f"WARNING: putback check unparsable for {away}@{home} {day}: {e}",
@@ -1023,6 +1027,10 @@ def fetch_bref_pbp_putbacks(root, day, away, home):
 # ---------------------------------------------------------------------------
 FS_K = 10   # shrinkage games for the first-shot rate (prior = model share)
 FS_W = 0.5  # weight on the (shrunk) first-shot rate vs the model share
+FS_HALF_LIFE_DAYS = 14  # recency half-life for the first-shot rate
+# (item 8, Nov 2026): a first-FGA from this many days ago counts half.
+# See apply_first_shot for the backtest note — 14 days is a prior,
+# not a fitted value.
 # Defaults to fit later from the accumulated table (harness #6): FS_K /
 # FS_W are neutral starting values, not fitted constants.
 
@@ -1049,6 +1057,26 @@ def _pbp_first_fga(events):
     return first
 
 
+def _pbp_very_first_fga(events):
+    """The VERY FIRST field-goal attempt of the game -> {"side": side,
+    "short": short_name}, or None when the page records no FG attempt.
+    Same free-throw exclusion as _pbp_first_fga. Note this is the
+    game's first shot, not necessarily the tip-winner's scripted play:
+    when the tip-winner's opening possession dies without a shot
+    (turnover, or a shooting foul that sends him to the line first —
+    measured 25 of 140 games, Nov 2026), the very-first FGA belongs to
+    the other team, and for that team it is also its per-side first
+    FGA. So the very-first table is a subset of the first-shot table
+    (one side per game), not an independent count."""
+    for side, text in events:
+        if "free throw" in text:
+            continue
+        m = _FGA_RE.match(text)
+        if m:
+            return {"side": side, "short": m.group(1).strip()}
+    return None
+
+
 def resolve_short_name(short, universe):
     """PBP short name ("L. Doncic") -> display name from the universe
     ({nk: display}). Matches on last name + first initial; returns None
@@ -1072,15 +1100,19 @@ def resolve_short_name(short, universe):
 
 
 def load_firstshot(root):
-    """Read data/firstshot.json (missing file -> empty table)."""
+    """Read data/firstshot.json (missing file -> empty table). Tables
+    written before Nov 2026 carry no "events" key; they load with an
+    empty events list and apply_first_shot falls back to the aggregate
+    counts (recency needs dated events)."""
     path = os.path.join(root, "data", "firstshot.json")
-    table = {"games": {}, "c": {}, "seen": []}
+    table = {"games": {}, "c": {}, "seen": [], "events": []}
     if os.path.exists(path):
         with open(path) as f:
             table = json.load(f)
         table.setdefault("games", {})
         table.setdefault("c", {})
         table.setdefault("seen", [])
+        table.setdefault("events", [])
     return table, path
 
 
@@ -1094,14 +1126,46 @@ def save_firstshot(path, table):
     os.replace(tmp, path)
 
 
+def fs_game_has_events(table, day_iso, team):
+    """True when the table's dated events already cover (day_iso, team)
+    — the check the backfill uses to decide whether a game still needs
+    its event records (a team plays at most once per day, so
+    (date, team) identifies the game)."""
+    return any(e.get("d") == day_iso and e.get("t") == team
+               for e in (table.get("events") or []))
+
+
+def _fill_missing_fs_events(table, day_iso, away, home, first_fga,
+                            universe):
+    """One-time migration (item 8): a game counted before dated events
+    existed gets its event records filled in from the same first-FGA
+    parse. No-ops once the game is covered; unresolvable names are
+    skipped, never guessed."""
+    for side, short in (first_fga or {}).items():
+        team = away if side == "away" else home
+        if fs_game_has_events(table, day_iso, team):
+            continue
+        disp = resolve_short_name(short, universe)
+        if disp is None:
+            continue
+        table.setdefault("events", []).append(
+            {"d": day_iso, "t": team, "p": nk(disp)})
+
+
 def accumulate_firstshot(table, day_iso, away, home, first_fga, universe):
     """Add one game's first-FGA records to the table. first_fga is
     {side: short_name} from _pbp_first_fga. Returns (added, skipped):
     added = sides successfully attributed, skipped = sides whose short
     name could not be resolved (WARNING printed). A game already in
-    table["seen"] adds nothing (idempotent re-runs)."""
+    table["seen"] adds nothing to the counts (idempotent re-runs), but
+    still gets any missing dated event records filled in (item 8
+    migration). Each attributed side also appends one dated event
+    {"d", "t", "p"} used by the recency weighting in
+    apply_first_shot."""
     key = f"{day_iso}:{away}@{home}"
     if key in table["seen"]:
+        _fill_missing_fs_events(table, day_iso, away, home, first_fga,
+                                universe)
         return 0, 0
     table["seen"].append(key)
     added, skipped = 0, 0
@@ -1117,11 +1181,13 @@ def accumulate_firstshot(table, day_iso, away, home, first_fga, universe):
         table["games"][team] = table["games"].get(team, 0) + 1
         c = table["c"].setdefault(team, {})
         c[nk(disp)] = c.get(nk(disp), 0) + 1
+        table.setdefault("events", []).append(
+            {"d": day_iso, "t": team, "p": nk(disp)})
         added += 1
     return added, skipped
 
 
-def apply_first_shot(shares, fs_table, team):
+def apply_first_shot(shares, fs_table, team, as_of=None):
     """Blend one team's model shares with the (shrunk) first-shot rate.
     shares: {name: share_percent} for the 5 starters. The first-shot
     rate for a player is (att + FS_K * model_share) / (games + FS_K) —
@@ -1129,9 +1195,171 @@ def apply_first_shot(shares, fs_table, team):
     passes through unchanged. The blend is (1 - FS_W) * model + FS_W *
     shrunk rate, renormalized to the original share sum: first-shot
     reallocates share among starters and never moves the bench share.
-    Returns {name: share_percent rounded to 1 decimal}."""
+    Returns {name: share_percent rounded to 1 decimal}.
+
+    Recency (item 8, Nov 2026): when as_of (an ISO date) is given and
+    the table carries dated events, att/games are exponential-decay
+    weighted counts with half-life FS_HALF_LIFE_DAYS instead of the
+    season-long aggregates — a game from half_life days ago counts
+    half, so a role change (new starter, star returning) moves the
+    rate within ~a week instead of being diluted by a month of old
+    games. As the season grows the effective sample caps at about
+    half_life / ln 2 (~20 games at 14 days). Without as_of or without
+    events the season-long aggregates are used, exactly as before.
+    Backtest (44 calibration games, Nov 6-13): half-lives 7-30d all
+    land within noise of the aggregate (dLL -0.0003 to -0.0043/game,
+    every 95% CI straddles 0), so 14 days is a prior, not a fit — the
+    window is too short to identify a half-life, and the grid's drift
+    toward shorter half-lives is mostly the FS blend itself getting
+    weaker (FS_W=0 scores -0.021/game vs FS_W=0.5 on the same 41
+    games), not a recency signal. 14 days is the middle of the grid:
+    neutral on the backtest, fast enough to catch a role change."""
     games = (fs_table.get("games") or {}).get(team, 0)
     c = (fs_table.get("c") or {}).get(team, {})
+    decayed = _fs_decayed_counts(fs_table, team, as_of) \
+        if as_of is not None else None
+    total_m = sum(shares.values()) / 100.0
+    if total_m <= 0:
+        return dict(shares)
+    out = {}
+    for name, sh in shares.items():
+        m = sh / 100.0
+        if decayed is not None:
+            att_map, games_eff = decayed
+            att = att_map.get(nk(name), 0.0)
+            f_hat = (att + FS_K * m) / (games_eff + FS_K)
+        else:
+            att = c.get(nk(name), 0)
+            f_hat = (att + FS_K * m) / (games + FS_K)
+        out[name] = (1 - FS_W) * m + FS_W * f_hat
+    s = sum(out.values())
+    if s > 0:
+        scale = total_m / s
+        out = {n: v * scale for n, v in out.items()}
+    return {n: round(v * 100, 1) for n, v in out.items()}
+
+
+def _fs_decayed_counts(fs_table, team, as_of):
+    """(att, games) for one team with exponential-decay weights as of
+    an ISO date, from the table's dated events. att is {nk_name:
+    weighted takes}; games is the total weight (effective games).
+    Returns None when the table carries no dated events (the caller
+    then uses the season-long aggregates). Events dated after as_of
+    are excluded — the count is walk-forward by construction."""
+    events = fs_table.get("events") or []
+    if not events:
+        return None
+    try:
+        ref = date.fromisoformat(as_of)
+    except (ValueError, TypeError):
+        return None
+    att, games = {}, 0.0
+    for e in events:
+        if e.get("t") != team:
+            continue
+        try:
+            age = (ref - date.fromisoformat(e["d"])).days
+        except (ValueError, KeyError, TypeError):
+            continue
+        if age < 0:
+            continue
+        w = 0.5 ** (age / FS_HALF_LIFE_DAYS)
+        att[e["p"]] = att.get(e["p"], 0.0) + w
+        games += w
+    return att, games
+
+
+# ---------------------------------------------------------------------------
+# Very-first-FGA table (item 6, Nov 2026). The existing first-shot table
+# tracks who takes his team's first shot; this second, sharper table
+# tracks who took the VERY FIRST field-goal attempt of the game — the
+# scripted opening play — built from the same BRef PBP pages. It is a
+# subset of the first-shot table (one side per game: the team that shot
+# first), so it is blended in as a second stage on top of the
+# first-shot-blended shares, shrunk toward those shares. Stored in
+# data/veryfirst.json, same shape as data/firstshot.json ({"games":
+# {team: games where that team took the very first FGA}, "c": {team:
+# {nk_name: takes}}, "seen": [...], "events": [{"d", "t", "p"}]}).
+# The opening play IS more concentrated than the per-side first shot
+# (top player takes 47% of his team's very-first FGAs vs 37% of its
+# per-side first FGAs, 175 games Oct 26-Nov 18 2026), but the backtest
+# on the 44-game calibration log says blending it in does not help
+# predict the SCORER — the opener misses 57% of the time and someone
+# else scores first — so the weight is small: VF_W=0.10 is neutral
+# (dLL +0.0003/game, 95% CI [-0.007, +0.007], 18 better / 23 worse
+# over 41 scored games) and larger weights drift worse (VF_W=0.25:
+# +0.0016; VF_W=0.5: +0.007). The table stays live and accumulating so
+# the weight can be re-fit when the log is bigger.
+# ---------------------------------------------------------------------------
+VF_K = 10    # shrinkage games for the very-first rate (prior = FS share)
+VF_W = 0.10  # weight on the (shrunk) very-first rate vs the FS share
+
+
+def load_veryfirst(root):
+    """Read data/veryfirst.json (missing file -> empty table)."""
+    path = os.path.join(root, "data", "veryfirst.json")
+    table = {"games": {}, "c": {}, "seen": [], "events": []}
+    if os.path.exists(path):
+        with open(path) as f:
+            table = json.load(f)
+        table.setdefault("games", {})
+        table.setdefault("c", {})
+        table.setdefault("seen", [])
+        table.setdefault("events", [])
+    return table, path
+
+
+def save_veryfirst(path, table):
+    """Atomic write of the very-first-FGA table."""
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = path + ".tmp"
+    with open(tmp, "w") as f:
+        json.dump(table, f, indent=1)
+        f.write("\n")
+    os.replace(tmp, path)
+
+
+def accumulate_veryfirst(table, day_iso, away, home, very_first, universe):
+    """Add one game's very-first-FGA record to the table. very_first is
+    {"side": side, "short": short_name} from _pbp_very_first_fga (or
+    None when the page recorded no FG attempt). Returns (added,
+    skipped): added is 1 when the take was attributed, skipped is 1
+    when the short name could not be resolved (WARNING printed) or
+    there was no very-first attempt. A game already in table["seen"]
+    adds nothing (idempotent re-runs). Only the team that took the
+    game's first shot gets a game counted."""
+    key = f"{day_iso}:{away}@{home}"
+    if key in table["seen"]:
+        return 0, 0
+    table["seen"].append(key)
+    if not very_first:
+        return 0, 1
+    team = away if very_first["side"] == "away" else home
+    disp = resolve_short_name(very_first["short"], universe)
+    if disp is None:
+        print(f"WARNING: very-first: cannot resolve "
+              f"{very_first['short']!r} ({team}, {day_iso}); game skipped",
+              file=sys.stderr)
+        return 0, 1
+    table["games"][team] = table["games"].get(team, 0) + 1
+    c = table["c"].setdefault(team, {})
+    c[nk(disp)] = c.get(nk(disp), 0) + 1
+    table.setdefault("events", []).append(
+        {"d": day_iso, "t": team, "p": nk(disp)})
+    return 1, 0
+
+
+def apply_very_first(shares, vf_table, team):
+    """Blend one team's (already first-shot-blended) shares with the
+    (shrunk) very-first-FGA rate. The very-first rate for a player is
+    (takes + VF_K * input_share) / (games + VF_K) — shrunk toward his
+    input share, so with no very-first data the input passes through
+    unchanged. The blend is (1 - VF_W) * input + VF_W * shrunk rate,
+    renormalized to the original share sum: very-first reallocates
+    share among starters and never moves the bench share. Returns
+    {name: share_percent rounded to 1 decimal}."""
+    games = (vf_table.get("games") or {}).get(team, 0)
+    c = (vf_table.get("c") or {}).get(team, {})
     total_m = sum(shares.values()) / 100.0
     if total_m <= 0:
         return dict(shares)
@@ -1139,8 +1367,8 @@ def apply_first_shot(shares, fs_table, team):
     for name, sh in shares.items():
         m = sh / 100.0
         att = c.get(nk(name), 0)
-        f_hat = (att + FS_K * m) / (games + FS_K)
-        out[name] = (1 - FS_W) * m + FS_W * f_hat
+        f_hat = (att + VF_K * m) / (games + VF_K)
+        out[name] = (1 - VF_W) * m + VF_W * f_hat
     s = sum(out.values())
     if s > 0:
         scale = total_m / s
@@ -1281,6 +1509,143 @@ def jumptip_record(table, name, team):
         return None
     wins = (table.get("wins") or {}).get(team, {}).get(nk(name), 0)
     return wins, att
+
+
+# ---------------------------------------------------------------------------
+# Tip tap-to table (item 7, Nov 2026). The jump-ball row DOES record
+# where the won tip goes: "(X gains possession)" names the player who
+# first controls the ball — the tap recipient. This table records that
+# gainer per tip-win, keyed by the gainer's team (resolved through the
+# roster map, like the jump-ball table). Stored in data/tiptap.json,
+# same shape as data/jumptip.json ({"games": {team: tip wins},
+# "c": {team: {nk_name: gains}}, "seen": [...], "events": [...]}).
+# The table is live and accumulating, but the weight is ZERO: the
+# backtest rejects the factor. The recipient is usually a guard (he is
+# one of the two jumpers in only 7% of 147 parsed jump balls), he
+# takes the first shot himself only 19% of the time, and he scores the
+# first FG at BELOW his model share (8.1% vs a 19.9% mean share over
+# 37 calibration-log games; 14.4% over all 175 games). Tilting the
+# tip-winner's first-shot shares toward the tap distribution hurts
+# log-loss at every tested setting (TAP_K=2/5/10 x TAP_W=0.5/1.0:
+# dLL +0.002 to +0.045/game, 15 better / 26 worse in every row) and
+# tilting AWAY hurts too (TAP_W=-0.5: +0.023). So TAP_W=0.0: the
+# tilt is a no-op and the shares pass through unchanged. The machinery
+# stays in place (table + tilt function + nightly wiring) so the
+# weight can be re-fit from the accumulating table when the log is
+# bigger — a one-constant change.
+# ---------------------------------------------------------------------------
+TAP_K = 10   # shrinkage pseudo-games for the tap rate (prior = share)
+TAP_W = 0.0  # weight on the tap-to distribution (0.0 = rejected, see above)
+
+
+def load_tiptap(root):
+    """Read data/tiptap.json (missing file -> empty table)."""
+    path = os.path.join(root, "data", "tiptap.json")
+    table = {"games": {}, "c": {}, "seen": [], "events": []}
+    if os.path.exists(path):
+        with open(path) as f:
+            table = json.load(f)
+        table.setdefault("games", {})
+        table.setdefault("c", {})
+        table.setdefault("seen", [])
+        table.setdefault("events", [])
+    return table, path
+
+
+def save_tiptap(path, table):
+    """Atomic write of the tip tap-to table."""
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = path + ".tmp"
+    with open(tmp, "w") as f:
+        json.dump(table, f, indent=1)
+        f.write("\n")
+    os.replace(tmp, path)
+
+
+def accumulate_tiptap(table, day_iso, away, home, jumpball, team_of):
+    """Add one game's tap-to record to the table. jumpball is the dict
+    from _pbp_jumpball; team_of is {nk: team} covering both teams'
+    players. The gainer's team is the tip-winning team, so that team
+    gets +1 tip win and the gainer gets +1 gain. Returns (added,
+    skipped): added is 1 on a recorded gain, skipped is 1 when the
+    jump ball is missing, the gainer cannot be resolved to exactly
+    one player, or the gainer's team is neither side (WARNING
+    printed). A game already in table["seen"] adds nothing
+    (idempotent re-runs). Unlike accumulate_jumptip, only the winner
+    needs to resolve — an ambiguous jumper does not block the tap
+    record."""
+    key = f"{day_iso}:{away}@{home}"
+    if key in table["seen"]:
+        return 0, 0
+    table["seen"].append(key)
+    if not jumpball:
+        return 0, 1
+    r = _resolve_nk_team(jumpball["winner"], team_of)
+    if r is None:
+        print(f"WARNING: tap-to: cannot resolve "
+              f"{jumpball['winner']!r} ({away}@{home}, {day_iso}); "
+              f"game skipped", file=sys.stderr)
+        return 0, 1
+    w_key, w_team = r
+    if w_team not in (away, home):
+        print(f"WARNING: tap-to: gainer's team {w_team} is neither side "
+              f"for {away}@{home} on {day_iso}; game skipped",
+              file=sys.stderr)
+        return 0, 1
+    table["games"][w_team] = table["games"].get(w_team, 0) + 1
+    c = table["c"].setdefault(w_team, {})
+    c[w_key] = c.get(w_key, 0) + 1
+    table.setdefault("events", []).append(
+        {"d": day_iso, "t": w_team, "p": w_key})
+    return 1, 0
+
+
+def tap_distribution(tap_table, shares, team):
+    """Shrunk tap-to rates {name: fraction} for one team: (gains +
+    TAP_K * model_share) / (tip_wins + TAP_K), shrunk toward the
+    player's (already FS/VF-blended) share. Returns None when the team
+    has no recorded tip wins yet (the caller then leaves the shares
+    unchanged)."""
+    games = (tap_table.get("games") or {}).get(team, 0)
+    if not games:
+        return None
+    c = (tap_table.get("c") or {}).get(team, {})
+    out = {}
+    for name, sh in shares.items():
+        m = sh / 100.0
+        out[name] = (c.get(nk(name), 0) + TAP_K * m) / (games + TAP_K)
+    return out
+
+
+def apply_tiptap(shares, tap_table, team, tip_win_prob):
+    """Tilt one team's shares toward who gains the tip. The tap only
+    matters on the tip-win path, so the tilt is scaled by the team's
+    tip-win probability: blended = share + tip_win_prob * TAP_W *
+    (tap_rate - share), renormalized to the original share sum (the
+    tilt reallocates share among starters and never moves the bench
+    share). tip_win_prob is the team's tip-win probability as a
+    fraction (awayTip/100 for the away team). A floor of 0.1 share
+    points keeps a large negative tilt from ever producing a negative
+    or zero probability. Returns {name: share_percent rounded to 1
+    decimal}. With TAP_W=0.0 this returns the input unchanged."""
+    if TAP_W == 0.0:
+        return dict(shares)
+    tap = tap_distribution(tap_table, shares, team)
+    if tap is None:
+        return dict(shares)
+    total_m = sum(shares.values()) / 100.0
+    if total_m <= 0:
+        return dict(shares)
+    out = {}
+    for name, sh in shares.items():
+        m = sh / 100.0
+        out[name] = max(m + tip_win_prob * TAP_W * (tap[name] - m),
+                        0.001)
+    s = sum(out.values())
+    if s > 0:
+        scale = total_m / s
+        out = {n: v * scale for n, v in out.items()}
+    return {n: round(v * 100, 1) for n, v in out.items()}
 
 
 # ---------------------------------------------------------------------------
@@ -2308,6 +2673,8 @@ def main():
     cal_recs, cal_path = load_calibration(root)
     fs_table, fs_path = load_firstshot(root)
     jb_table, jb_path = load_jumptip(root)
+    vf_table, vf_path = load_veryfirst(root)
+    tap_table, tap_path = load_tiptap(root)
     heights = load_jumper_heights(root)
     dd_cop = load_dd_copula(root)
     if dd_cop is not None:
@@ -2343,6 +2710,7 @@ def main():
             matchups[m] = (aw, hm)
     first_page = True
     fs_raw = []  # (day_iso, away, home, side, short_name) first-FGA records
+    vf_raw = []  # (day_iso, away, home, very-first dict) very-first records
     jb_raw = []  # (day_iso, away, home, jumpball-dict) jump-ball records
     for m, (aw, hm) in sorted(matchups.items()):
         if not first_page:
@@ -2354,6 +2722,9 @@ def main():
         flags = pb.get("putbacks", {})
         for side, short in (pb.get("first_fga") or {}).items():
             fs_raw.append((yesterday.isoformat(), aw, hm, side, short))
+        if pb.get("very_first"):
+            vf_raw.append((yesterday.isoformat(), aw, hm,
+                           pb["very_first"]))
         if pb.get("jumpball"):
             jb_raw.append((yesterday.isoformat(), aw, hm,
                            pb["jumpball"]))
@@ -2525,6 +2896,30 @@ def main():
     if jb_added or jb_skipped:
         notes.append(f"jump-ball: +{jb_added} jump-ball records for "
                      f"{yesterday} ({jb_skipped} unresolvable)")
+    # Very-first-FGA accumulation (item 6): yesterday's very-first
+    # attempts, resolved now that the universe exists. Idempotent via
+    # "seen", like the first-shot table.
+    vf_added = vf_skipped = 0
+    for day_iso, aw, hm, very_first in sorted(vf_raw):
+        a, s = accumulate_veryfirst(vf_table, day_iso, aw, hm, very_first,
+                                    universe)
+        vf_added += a
+        vf_skipped += s
+    if vf_added or vf_skipped:
+        notes.append(f"very-first: +{vf_added} very-first-FGA records "
+                     f"for {yesterday} ({vf_skipped} unresolvable)")
+    # Tip tap-to accumulation (item 7): yesterday's jump balls again,
+    # this time recording only the possession-gainer. Uses the same
+    # team_of map as the jump-ball accumulation. Idempotent via "seen".
+    tap_added = tap_skipped = 0
+    for day_iso, aw, hm, jumpball in sorted(jb_raw):
+        a, s = accumulate_tiptap(tap_table, day_iso, aw, hm, jumpball,
+                                 team_of)
+        tap_added += a
+        tap_skipped += s
+    if tap_added or tap_skipped:
+        notes.append(f"tap-to: +{tap_added} tap-to records for "
+                     f"{yesterday} ({tap_skipped} unresolvable)")
 
     hist = build_history(fblog)
     gmap = fblog.get("g") or {}
@@ -2595,8 +2990,15 @@ def main():
             # First-shot tendency (improvement #1): reallocate the model
             # shares toward who actually takes his team's first shot.
             # With no first-shot data the shares pass through unchanged.
+            # as_of=today makes the rate recency-weighted (item 8).
             shares = apply_first_shot(
-                shares, fs_table, away if side == "away" else home)
+                shares, fs_table, away if side == "away" else home,
+                as_of=today.isoformat())
+            # Very-first FGA (item 6): a second, smaller reallocation
+            # toward who takes the game's very first shot. With no
+            # very-first data the shares pass through unchanged.
+            shares = apply_very_first(
+                shares, vf_table, away if side == "away" else home)
             for s in starters[side]:
                 tag = f" ({s['tag']})" if s.get("tag") else ""
                 players_out.append({"n": s["name"] + tag, "s": side,
@@ -2663,6 +3065,24 @@ def main():
             f"tip {jumpers['away']} {recs['away']} ({tip_src['away']}) vs "
             f"{jumpers['home']} {recs['home']} ({tip_src['home']}) -> "
             f"awayTip {away_tip}{height_note}")
+        # Tip tap-to (item 7): tilt each side's shares toward who gains
+        # the tip, scaled by that side's tip-win probability. TAP_W is
+        # 0.0 (backtest-rejected), so this is a no-op today — the tilt
+        # function returns the shares unchanged — but the pass stays
+        # wired so a future re-fit is a one-constant change. Names in
+        # players_out carry injury tags; the tilt works on plain names.
+        for side in ("away", "home"):
+            team = away if side == "away" else home
+            tip_p = (away_tip / 100.0 if side == "away"
+                     else 1 - away_tip / 100.0)
+            side_shares = {
+                re.sub(r"\s*\([A-Z]+\)$", "", p["n"]): p["sh"]
+                for p in players_out if p["s"] == side}
+            tilted = apply_tiptap(side_shares, tap_table, team, tip_p)
+            for p in players_out:
+                if p["s"] == side:
+                    p["sh"] = tilted[
+                        re.sub(r"\s*\([A-Z]+\)$", "", p["n"])]
         game = {
             "away": away, "home": home, "awayTip": away_tip,
             "awayRate": away_rate, "homeRate": home_rate,
@@ -2789,13 +3209,21 @@ def main():
             plist.append([pname, team, round(prob, 4)])
             fs_c = (fs_table.get("c") or {}).get(team, {})
             fs_g = (fs_table.get("games") or {}).get(team, 0)
+            vf_c = (vf_table.get("c") or {}).get(team, {})
+            vf_g = (vf_table.get("games") or {}).get(team, 0)
+            tap_c = (tap_table.get("c") or {}).get(team, {})
+            tap_g = (tap_table.get("games") or {}).get(team, 0)
             starters_cal.append({"n": pname, "team": team,
                                  "sh": round(p["sh"] / 100.0, 4),
                                  "adj": round(adj[p["n"]], 4),
                                  "y": detail[p["n"]]["y"],
                                  "g": detail[p["n"]]["g"],
                                  "fs_att": fs_c.get(nk(pname), 0),
-                                 "fs_g": fs_g})
+                                 "fs_g": fs_g,
+                                 "vf_att": vf_c.get(nk(pname), 0),
+                                 "vf_g": vf_g,
+                                 "tap_gains": tap_c.get(nk(pname), 0),
+                                 "tap_g": tap_g})
         plist.sort(key=lambda x: -x[2])
         # Platt calibration (improvement #2): reshape the frozen track
         # probabilities with the fitted map, if one is configured. The
@@ -2905,6 +3333,12 @@ def main():
         save_jumptip(jb_path, jb_table)
         print(f"wrote {jb_path} "
               f"({sum(jb_table.get('games', {}).values())} team-games)")
+        save_veryfirst(vf_path, vf_table)
+        print(f"wrote {vf_path} "
+              f"({sum(vf_table.get('games', {}).values())} team-games)")
+        save_tiptap(tap_path, tap_table)
+        print(f"wrote {tap_path} "
+              f"({sum(tap_table.get('games', {}).values())} tip wins)")
     print(f"run {today.isoformat()}: {len(games_out)} games, "
           f"{len(track_games)} track games")
     for n in notes:
