@@ -344,7 +344,7 @@ function renderTDTrack(){
 }
 function renderRank(){
   const all=allPlayers();const ps=showAll?all:all.slice(0,25);const max=all[0]?all[0].p:1;
-  return `<div class="panel"><div class="ptitle">All players, ranked</div><table>
+  return `<div class="panel"><div class="ptitle">All players, ranked</div>${ODDS_PREFILLED?`<p class="hint">Book odds prefilled from FanDuel (odds feed) — type over any price to change it.</p>`:''}<table>
   <tr><th>#</th><th>Player</th><th>Prob.</th><th class="hidesm"></th><th>Fair</th><th>Book</th><th>Edge</th></tr>
   ${ps.map((x,i)=>`<tr class="${i<3?'top':''} ${i===2?'cut':''}"><td class="rk">${i+1}</td>
    <td><div class="pname">${esc(x.n)}</div>${badge(x.team)}<span class="opp">${x.vs} ${x.opp}</span></td>
@@ -575,7 +575,7 @@ function tdBookCell(x){return `<td><input class="book" inputmode="numeric" place
 function renderTDEmpty(){return `<div class="panel"><div class="ptitle">First TD</div><p class="loadmsg">First TD slate for Week 10 is being built — check back before Sunday kickoff.</p></div>`;}
 function renderTD(){
   const all=tdAll();const ps=tdShowAll?all:all.slice(0,25);const max=all[0]?all[0].p:1;
-  return `<div class="panel"><div class="ptitle">Week ${esc(NFL.week)} first TD — all players, ranked</div><table>
+  return `<div class="panel"><div class="ptitle">Week ${esc(NFL.week)} first TD — all players, ranked</div>${ODDS_PREFILLED?`<p class="hint">Book odds prefilled from FanDuel (odds feed) — type over any price to change it.</p>`:''}<table>
   <tr><th>#</th><th>Player</th><th>Prob.</th><th class="hidesm"></th><th>Fair</th><th>Book</th><th>Edge</th></tr>
   ${ps.map((x,i)=>`<tr class="${i<3?'top':''} ${i===2?'cut':''}"><td class="rk">${i+1}</td>
    <td><div class="pname">${esc(x.n)}</div>${tdMeta(x)}</td>
@@ -598,7 +598,7 @@ function renderTDByGame(){
     ${list.map(x=>`<tr><td><div class="pname">${esc(x.n)}</div>${tdMeta(x)}</td><td class="prob">${(x.p*100).toFixed(1)}%</td><td>${fair(x.p)}</td>${tdBookCell(x)}</tr>`).join('')}
     </table></div>`;
   });
-  return `<div class="panel"><div class="ptitle">Week ${esc(NFL.week)} first TD — by game</div>${secs||'<p class="hint">No games this week.</p>'}</div>`;
+  return `<div class="panel"><div class="ptitle">Week ${esc(NFL.week)} first TD — by game</div>${ODDS_PREFILLED?`<p class="hint">Book odds prefilled from FanDuel (odds feed) — type over any price to change it.</p>`:''}${secs||'<p class="hint">No games this week.</p>'}</div>`;
 }
 // ---------- NFL anytime TD ----------
 function atdData(){return NFL&&NFL.anytime?NFL.anytime:null;}
@@ -820,6 +820,54 @@ function startApp(){
   buildHist();loadState();loadTD();loadATD();loadProps();
   render();
 }
+// ---------- Fetched book lines (data/closing_odds.jsonl) ----------
+// Prefill the Book inputs from the odds feed (FanDuel via The Odds API)
+// so prices + EV show without typing. A price you typed yourself always
+// wins: prefill only touches empty inputs, and prefilled values stay in
+// memory only (never saved), so a fresh fetch replaces them next load.
+let ODDS_PREFILLED=0;
+function oddsUrls(){
+  const v=new Date().getTime();
+  return [
+    'https://lrrycw3.github.io/first-basket-model/data/closing_odds.jsonl?v='+v,
+    'https://raw.githubusercontent.com/lrrycw3/first-basket-model/main/data/closing_odds.jsonl?v='+v,
+    'https://cdn.jsdelivr.net/gh/lrrycw3/first-basket-model@main/data/closing_odds.jsonl?v='+v
+  ];
+}
+function prefillBookLines(text){
+  if(!S||!S.book||!TDS||!TDS.book)return 0;
+  let n=0;
+  String(text||'').split('\n').forEach(l=>{
+    let r=null;try{r=JSON.parse(l);}catch(e){return;}
+    if(!r||!r.game||!r.player||!r.odds)return;
+    const parts=String(r.game).split('@');if(parts.length!==2)return;
+    const away=parts[0],home=parts[1],odds=String(r.odds);
+    if(SLATE&&Array.isArray(SLATE.games)&&String(r.date)===String(SLATE.date)){
+      const gi=SLATE.games.findIndex(g=>g.away===away&&g.home===home);
+      if(gi>=0){
+        const p=(SLATE.games[gi].players||[]).find(p=>nk(p.n)===nk(r.player));
+        if(p){const key=gi+'|'+p.n;if(!S.book[key]){S.book[key]=odds;n++;}}
+      }
+    }
+    if(NFL&&Array.isArray(NFL.games)){
+      const g=NFL.games.find(g=>g.away===away&&g.home===home&&String(g.date)===String(r.date));
+      if(g){
+        const p=(g.players||[]).find(p=>nk(p.n)===nk(r.player));
+        if(p){const team=p.s==='away'?g.away:g.home;const key=(NFL.week||'')+'|'+team+'|'+p.n;if(!TDS.book[key]){TDS.book[key]=odds;n++;}}
+      }
+    }
+  });
+  return n;
+}
+function loadOddsLines(){
+  const urls=oddsUrls();let i=0;
+  (function attempt(){
+    if(i>=urls.length)return;
+    fetch(urls[i++],{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.text();})
+      .then(t=>{const n=prefillBookLines(t);if(n>0){ODDS_PREFILLED=n;if(!(document.activeElement&&document.activeElement.classList&&document.activeElement.classList.contains('book')))render();}})
+      .catch(()=>setTimeout(attempt,400));
+  })();
+}
 function useLive(d){
   postasb=d.postasb;fblog=d.fblog;slate=d.slate;track=d.track;
   NFL=d.nfl||null;
@@ -828,6 +876,7 @@ function useLive(d){
   const asof=(d._meta&&d._meta.as_of)||SLATE.date;
   const el=document.getElementById('asof');if(el)el.textContent='Data as of '+fmtDate(asof);
   startApp();
+  loadOddsLines();
 }
 function useFallback(){
   try{
