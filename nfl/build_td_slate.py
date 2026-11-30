@@ -24,24 +24,38 @@ Formulas (same shape as the basketball model):
     td_team == posteam: includes offensive fumble recoveries in the
     end zone, excludes every return TD).
   - Poff = share of completed games whose very first TD was offensive.
-  - Per-game team prob (log5-style, same as basketball tips):
-        awayFirstTD = 100*rA*(1-rH) / (rA*(1-rH) + rH*(1-rA))
-    This is P(away scores first | the first TD is offensive).
+  - Per-game team prob (improvement #2, Nov 29): the raw-rate log5
+    probability (same shape as basketball tips) blended with a
+    matchup race built from raw stats -- each team's offensive TDs
+    per drive against the opponent's defensive TDs allowed per
+    drive, times a red-zone-efficiency factor (team RZ TD rate x
+    opponent RZ TD allowed rate, full strength at rz_exp=1.0) -- and,
+    when a line is available, a small weight on the spread-implied
+    probability. The raw rate is a minority weight (MATCHUP_W_RAW),
+    not the driver: on 11 games it put IND at 72% to score first in
+    Week 12, while the matchup race had them ~even.
     Then the fitted home-field shift is applied:
         P_home = logistic(logit(P_home_log5) + HOME_LOGIT)
   - Player model share:  modelShare = 0.5*tdShare + 0.5*usageShare
         tdShare = player offensive TDs / team offensive TDs
-        usageShare = 0.5*rzShare + 0.5*early4Share
-        rzShare = player red-zone touches / team red-zone touches
-        (red-zone touch = rush attempt or pass target with yardline<=20)
-        early4Share = player touches on his team's first 4 drives /
-        team touches on first 4 drives, shrunk toward his rzShare
-        with a 20-touch pseudo-count (EARLY_K): scripted early-drive
-        usage is the missing middle link (only 25.9% of first TDs come
-        on the opening possession; 67.2% by drive 4), and a player
-        whose usage concentrates on the first 4 drives carries more
-        first-TD equity than his full-game numbers suggest. Drive-1
-        touches are stored per player ("d1") as a diagnostic.
+        usageShare = W_RZ*rzShare + W_D4*early4Share + W_D1*d1Share
+        rzShare = player share of his team's red-zone VALUE (see
+        below), blended with the flat touch share by RZ_ALPHA
+        (improvement #4: a touch inside the 5 converts at ~40%,
+        at 11-20 at ~9%, so the value-weighted split is the inside-
+        the-5 split weighted by measured conversion)
+        early4Share = team touches on first 4 drives, shrunk toward
+        rzShare; d1Share = the same for the team's scripted first
+        drive only (improvement #3), shrunk toward rzShare the same
+        way. Weights fitted by rolling backtest, weeks 3-10.
+        (red-zone touch = rush attempt or pass target with
+        yardline<=20)
+        Drive-1 touches are stored per player ("d1") as a diagnostic.
+  - Opponent adjustment (improvement #5): a player's modelShare is
+    multiplied by what the OPPOSING defense allows to his position
+    group (RB/WR/TE/QB TDs allowed, shrunk toward the league split
+    and clamped), then shares are renormalized within the team so
+    they still sum to 1. DEF_GAMMA = 0 disables it.
   - History blend (same K=20 as basketball):
         adjSh = 100*(20*modelShare/100 + c) / (20 + trials)
         c = games this season the player scored the game's first
@@ -109,6 +123,63 @@ EARLY_K = 20          # pseudo-count (touches) shrinking a player's
 # games (60.3%). Applied to the log5 home probability below.
 HOME_LOGIT = 0.467
 SKILL_POS = {"QB", "RB", "WR", "TE"}
+
+# Matchup-based team first-TD rate (improvement #2, Nov 29). The raw
+# rate is a minority weight (MATCHUP_W_RAW), not the driver: on 11
+# games it put IND at 72% to score first in Week 12, while the
+# matchup race had IND ~even (their 8/10 first-TD count outran a
+# 0.165 TD/drive offense). Rolling backtest, weeks 3-10 (116 games,
+# data-fresh-20261115): old team log-loss 0.6715, hit 57.8%; new
+# 0.6494, hit 66.4% at w_raw=0.3, rz_exp=1.0 (paired +0.022 +- 0.025
+# SE -- directionally better, not proven; wins 5 of 8 weeks).
+# rz_exp=1.0 is the full red-zone factor (no damping): the grid kept
+# improving to 1.5, but 1.0->1.5 is 0.002 and chasing it would be
+# fitting noise. W_LINE is NOT backtested: ESPN strips odds from
+# completed games, so no historical spread sample exists to fit it --
+# the mapping below is the standard spread -> win-prob form (normal
+# CDF, sigma 13.5 pts) shrunk toward 0.5, at a small weight. Verify
+# it once lines are logged at build time for ~50+ games, then fit
+# W_LINE / LINE_SHRINK.
+MATCHUP_W_RAW = 0.3
+MATCHUP_RZ_EXP = 1.0
+MATCHUP_K_ATT = 20    # pseudo-drive shrinkage for TDs per drive
+MATCHUP_K_RZ = 5      # pseudo-trip shrinkage for RZ conversion
+W_LINE = 0.15
+SPREAD_SIGMA = 13.5
+LINE_SHRINK = 0.6
+# Drive-1 usage (improvement #3): usageShare = W_RZ*rzShare +
+# W_D4*early4Share + W_D1*d1Share. Rolling backtest weeks 3-10:
+# player log-loss 2.0823 at W_D1=0 -> 2.0648 at 0.33 -> 2.0641 at
+# 0.40 -> 2.0936 at 0.50; paired +0.018 +- 0.013 SE at 0.33.
+# Small but consistent and monotone to 0.40; 0.33 is the middle of
+# the plateau, not the grid maximum.
+W_RZ = 0.335
+W_D4 = 0.335
+W_D1 = 0.33
+# Inside-the-5 split (improvement #4): rzShare = RZ_ALPHA *
+# value-weighted share + (1 - RZ_ALPHA) * flat touch share.
+# RZ_ALPHA = 1 is the value-weighted split as shipped Nov 19
+# (a touch inside the 5 is worth ~4.4x a touch at 11-20). The
+# backtest cannot distinguish alpha 0 / 0.5 / 1.0 (player log-loss
+# 2.0735 / 2.1029 / 2.0823, paired SEs ~0.05) -- the split stays
+# at 1.0 on the measured conversion rates, not on a backtest win.
+# Refit alpha jointly with the team prob once more weeks land.
+RZ_ALPHA = 1.0
+# Opponent defensive TD splits by position (improvement #5):
+# multiplier = (defense's allowed share to the position / league
+# share) ** DEF_GAMMA, clamped. DEF_GAMMA = 0 disables it. The
+# backtest REJECTS the split at every tested strength (player
+# log-loss 2.0823 at gamma 0 -> 2.0947 at 0.25 -> 2.1137 at 0.5
+# -> 2.1220 at 1.0; paired -0.012 +- 0.016 at 0.25), so the
+# machinery ships with weight 0: re-enable with one constant
+# change if a bigger sample ever supports it. DEF_K_POS is the
+# pseudo-TD shrinkage toward the league split (a defense has only
+# 10-34 allowed TDs in a season, so the raw split is mostly noise
+# without it).
+DEF_GAMMA = 0.0
+DEF_K_POS = 8
+DEF_MULT_LO = 0.6
+DEF_MULT_HI = 1.6
 
 # nflverse team codes -> ESPN abbreviations (only the ones that differ)
 ESPN_ABBR = {"LA": "LAR", "WAS": "WSH"}
@@ -197,6 +268,190 @@ def team_td_rates(stats, games_played):
            / (games_played[team] + 5)
            for team in games_played}
     return lam_league, lam
+
+
+def compute_team_matchup(pbp, completed_ids):
+    """Per-team matchup inputs for the team first-TD rate (improvement
+    #2), from the same PBP the player stats use. Drives are distinct
+    (game, drive) numbers with posteam/defteam == team (the same
+    convention compute_player_stats uses for first-drive detection);
+    red-zone trips are distinct drives with a play at yardline <= 20,
+    kneel-downs and 2-pt tries excluded, matching the touch
+    definition. Returns {team: {drives, off_tds, def_drives, def_tds,
+    rz_trips, rz_tds, rz_trips_faced, rz_tds_allowed}}."""
+    drives = defaultdict(set)
+    def_drives = defaultdict(set)
+    off_tds = Counter()
+    def_tds = Counter()
+    rz_trips = defaultdict(set)
+    rz_trips_faced = defaultdict(set)
+    rz_tds = Counter()
+    rz_tds_allowed = Counter()
+    for r in pbp:
+        gid = r["game_id"]
+        if gid not in completed_ids:
+            continue
+        team = r.get("posteam")
+        dteam = r.get("defteam")
+        try:
+            dnum = int(float(r.get("drive"))) if r.get("drive") else None
+        except ValueError:
+            dnum = None
+        if team and dnum is not None:
+            drives[team].add((gid, dnum))
+        if dteam and dnum is not None:
+            def_drives[dteam].add((gid, dnum))
+        try:
+            yl = float(r.get("yardline_100")) if r.get("yardline_100") else None
+        except ValueError:
+            yl = None
+        kneel = r.get("qb_kneel") in ("1", "1.0")
+        two_pt = r.get("two_point_attempt") in ("1", "1.0")
+        is_off_td = (r.get("touchdown") in ("1", "1.0")
+                     and r.get("td_team")
+                     and r.get("td_team") == team)
+        if is_off_td:
+            off_tds[team] += 1
+            if dteam:
+                def_tds[dteam] += 1
+        if yl is not None and yl <= 20 and not kneel and not two_pt:
+            if team and dnum is not None:
+                rz_trips[team].add((gid, dnum))
+            if dteam and dnum is not None:
+                rz_trips_faced[dteam].add((gid, dnum))
+            if is_off_td:
+                rz_tds[team] += 1
+                if dteam:
+                    rz_tds_allowed[dteam] += 1
+    teams = set(drives) | set(def_drives)
+    return {t: {"drives": len(drives.get(t, ())),
+                "off_tds": off_tds.get(t, 0),
+                "def_drives": len(def_drives.get(t, ())),
+                "def_tds": def_tds.get(t, 0),
+                "rz_trips": len(rz_trips.get(t, ())),
+                "rz_tds": rz_tds.get(t, 0),
+                "rz_trips_faced": len(rz_trips_faced.get(t, ())),
+                "rz_tds_allowed": rz_tds_allowed.get(t, 0)}
+            for t in teams}
+
+
+def matchup_team_prob(away, home, m, rz_exp=None):
+    """Head-to-head P(away scores the first offensive TD) from matchup
+    strength (improvement #2). Each side's scoring rate is an
+    exponential-race lambda: its offensive TDs per drive (shrunk
+    toward the league rate) times the opponent's defensive TDs
+    allowed per drive relative to league, times a red-zone factor
+    (own RZ TD rate x opponent RZ TD allowed rate, each relative to
+    league, raised to rz_exp -- 0.5 damps it because TDs per drive
+    already embed red-zone efficiency). P(away first) =
+    lam_A / (lam_A + lam_H). A team with no completed games is exactly
+    league-average on every input. Returns 0.5 with no data at all.
+    rz_exp defaults to MATCHUP_RZ_EXP (resolved at call time, so a
+    backtest can monkeypatch it)."""
+    if rz_exp is None:
+        rz_exp = MATCHUP_RZ_EXP
+    tot_off = sum(v["off_tds"] for v in m.values())
+    tot_dr = sum(v["drives"] for v in m.values())
+    lg = tot_off / tot_dr if tot_dr else 0.0
+    tot_rz_td = sum(v["rz_tds"] for v in m.values())
+    tot_rz_tr = sum(v["rz_trips"] for v in m.values())
+    lg_rz = tot_rz_td / tot_rz_tr if tot_rz_tr else 0.0
+    if not lg or not lg_rz:
+        return 0.5
+
+    def _lam(off_team, def_team):
+        o = m.get(off_team) or {}
+        d = m.get(def_team) or {}
+        att = ((o.get("off_tds", 0) + MATCHUP_K_ATT * lg)
+               / (o.get("drives", 0) + MATCHUP_K_ATT))
+        defa = ((d.get("def_tds", 0) + MATCHUP_K_ATT * lg)
+                / (d.get("def_drives", 0) + MATCHUP_K_ATT))
+        rz = ((o.get("rz_tds", 0) + MATCHUP_K_RZ * lg_rz)
+              / (o.get("rz_trips", 0) + MATCHUP_K_RZ))
+        rzdef = ((d.get("rz_tds_allowed", 0) + MATCHUP_K_RZ * lg_rz)
+                 / (d.get("rz_trips_faced", 0) + MATCHUP_K_RZ))
+        return (att * (defa / lg)
+                * (rz / lg_rz * rzdef / lg_rz) ** rz_exp)
+
+    lam_a = _lam(away, home)
+    lam_h = _lam(home, away)
+    if lam_a + lam_h <= 0:
+        return 0.5
+    return lam_a / (lam_a + lam_h)
+
+
+def parse_spread(line, away, home):
+    """Home-team spread from a slate line string, or None.
+
+    Lines read "CIN -3, total 52.5" (details name the favorite) or
+    "spread -3, total 52.5" (already home-perspective: negative =
+    home favorite, per fetch_lines). The favorite form is converted
+    to home perspective: -3 when the home team is the favorite,
+    +3 when the away team is. Returns a float or None when the line
+    carries no spread."""
+    if not line:
+        return None
+    m = re.search(r"spread\s+(-?\d+(?:\.\d+)?)", str(line))
+    if m:
+        return float(m.group(1))
+    m = re.search(r"\b([A-Z]{2,3})\s+(-?\d+(?:\.\d+)?)", str(line))
+    if not m:
+        return None
+    # details names the favorite and already carries the sign
+    # ("CIN -3" = CIN favored by 3): home spread is the number
+    # itself when the favorite is home, its negation when away.
+    fav, pts = m.group(1), float(m.group(2))
+    if fav == home:
+        return pts
+    if fav == away:
+        return -pts
+    return None
+
+
+def line_first_td_prob(home_spread):
+    """Spread-implied P(home scores the first offensive TD).
+
+    Standard spread -> win-prob mapping (normal CDF, sigma
+    SPREAD_SIGMA points) shrunk toward 0.5 by LINE_SHRINK: the
+    first-TD scorer and the game winner are related but not the same
+    event, so the market's win edge is damped. NOT backtested (see
+    the W_LINE comment): a -3 home favorite maps to 0.553, a -7 to
+    0.619, a +3 home dog to 0.447."""
+    win_p = 0.5 * (1 + math.erf(
+        (-home_spread / SPREAD_SIGMA) / math.sqrt(2)))
+    return 0.5 + LINE_SHRINK * (win_p - 0.5)
+
+
+def team_first_td_prob(away, home, r_away, r_home, matchup=None,
+                       line=None, w_raw=None):
+    """P(away scores the first offensive TD), as a percent rounded to
+    0.1 (improvement #2). Blends the raw-rate log5 probability
+    (weight w_raw) with the matchup race (weight 1 - w_raw); when a
+    line is available, blends in the spread-implied probability at
+    W_LINE. The fitted home-field logit shift (HOME_LOGIT) applies
+    last, exactly as before, so a matchup-only call with w_raw = 1
+    and no line reproduces the old number. The total in the line
+    string is deliberately unused: it carries no "who scores first"
+    information beyond what TDs per drive already capture.
+    w_raw defaults to MATCHUP_W_RAW (resolved at call time)."""
+    if w_raw is None:
+        w_raw = MATCHUP_W_RAW
+    denom = r_away * (1 - r_home) + r_home * (1 - r_away)
+    raw = (r_away * (1 - r_home) / denom) if denom else 0.5
+    p = raw
+    if matchup is not None:
+        p = w_raw * raw + (1 - w_raw) * matchup_team_prob(away, home,
+                                                          matchup)
+    if line is not None:
+        hs = parse_spread(line, away, home)
+        if hs is not None:
+            p = ((1 - W_LINE) * p
+                 + W_LINE * (1 - line_first_td_prob(hs)))
+    p = min(max(p, 0.001), 0.999)
+    home_p = 1 - p
+    home_p = 1 / (1 + math.exp(
+        -(math.log(home_p / (1 - home_p)) + HOME_LOGIT)))
+    return round(100 * (1 - home_p), 1)
 
 
 def anytime_prob(lam_team, sh):
@@ -441,7 +696,7 @@ def first_td_facts(pbp_rows, completed_ids):
 def positions_by_team(by_team):
     """{(team, nk(short)): position} from load_players' by_team — the
     map compute_player_stats needs for the QB goal-line split
-    (improvement #5). by_team keys are (nk(short), team)."""
+    (improvement #4). by_team keys are (nk(short), team)."""
     return {(team, short): pos
             for (short, team), (_name, pos, _first) in by_team.items()}
 
@@ -470,7 +725,7 @@ def compute_player_stats(pbp, completed_ids, facts, positions=None):
     so QBs are covered. Revisit only with a GP source that counts
     snaps, not stat lines.
 
-    Red-zone split (improvement #5): a red-zone touch is worth its
+    Red-zone split (improvement #4): a red-zone touch is worth its
     measured TD-conversion rate, not one flat count — on 2026 PBP
     (137 completed games) a touch at 11-20 converts at 9.1%, at 6-10
     at 19.8%, at 1-5 at 40.4%. rz_value sums those values per player
@@ -489,13 +744,19 @@ def compute_player_stats(pbp, completed_ids, facts, positions=None):
     team_rz = Counter()
     played = defaultdict(set)  # (team, short) -> game_ids played
     first_td_count = Counter()  # (team, short) -> games scoring first off TD
-    # Value-weighted red-zone counters (improvement #5).
+    # Value-weighted red-zone counters (improvement #4).
     rz_value = Counter()      # (team, short) -> sum of zone values
     team_rz_value = Counter()
     rz10_touches = Counter()  # (team, short) -> touches at 6-10
     rz5_touches = Counter()   # (team, short) -> touches at 1-5
     gtg_touches = Counter()   # (team, short) -> goal-to-go touches
     qb_gl_rush = Counter()    # (team, short) -> QB rushes inside the 5
+    # Opponent defensive TD splits (improvement #5): offensive TDs a
+    # defense allows, by the SCORER's position group. A pass TD credits
+    # the receiver's position, a rush TD the rusher's; positions comes
+    # from the same map as the QB goal-line split above.
+    def_td_by_pos = Counter()  # (defteam, pos) -> off TDs allowed
+    team_def_td = Counter()    # defteam -> off TDs allowed
     # Early-drive usage (improvement #1): touches on a team's FIRST drive
     # and first FOUR drives of each game. drive is the game-level drive
     # number; a team's drives are the drives with posteam == team, so a
@@ -567,9 +828,13 @@ def compute_player_stats(pbp, completed_ids, facts, positions=None):
         if r.get("rush_touchdown") in ("1", "1.0") and rusher:
             off_tds[(team, rusher)] += 1
             team_off_tds[team] += 1
+            _add_def_td(def_td_by_pos, team_def_td, r, team, rusher,
+                        positions)
         elif r.get("pass_touchdown") in ("1", "1.0") and receiver:
             off_tds[(team, receiver)] += 1
             team_off_tds[team] += 1
+            _add_def_td(def_td_by_pos, team_def_td, r, team, receiver,
+                        positions)
         # red-zone touches (yardline_100 <= 20). Kneel-downs and 2-pt
         # conversion attempts are not TD-scoring touches: excluded.
         try:
@@ -604,11 +869,31 @@ def compute_player_stats(pbp, completed_ids, facts, positions=None):
         "rz_value": rz_value, "team_rz_value": team_rz_value,
         "rz10_touches": rz10_touches, "rz5_touches": rz5_touches,
         "gtg_touches": gtg_touches, "qb_gl_rush": qb_gl_rush,
+        "def_td_by_pos": def_td_by_pos, "team_def_td": team_def_td,
     }
 
 
+def _add_def_td(def_td_by_pos, team_def_td, row, off_team, scorer,
+                positions):
+    """Count one offensive TD against the defense, by scorer position
+    (improvement #4). Fumble-recovery TDs never reach here (they are
+    neither rush nor pass TDs), matching the off-TD counter above.
+    positions is None (or the scorer unresolvable) -> not counted:
+    a TD with no known position cannot enter a by-position split."""
+    if positions is None:
+        return
+    dteam = row.get("defteam")
+    if not dteam:
+        return
+    pos = positions.get((off_team, nk(scorer)))
+    if pos not in SKILL_POS:
+        return
+    def_td_by_pos[(dteam, pos)] += 1
+    team_def_td[dteam] += 1
+
+
 # Measured 2026 TD-conversion rates per red-zone distance (137
-# completed games, nflverse PBP; improvement #5). A touch inside the 5
+# completed games, nflverse PBP; improvement #4). A touch inside the 5
 # is worth ~4.4x a touch at 11-20; the flat red-zone count treated
 # them as equal.
 RZ_VALUE = {20: 0.091, 10: 0.198, 5: 0.404}
@@ -618,7 +903,7 @@ QB_GL_VALUE = 0.493  # QB rush inside the 5 (vs 0.396 non-QB)
 def _add_rz_value(rz_value, team_rz_value, rz10_touches, rz5_touches,
                   gtg_touches, qb_gl_rush, team, short, pt, yl, row,
                   positions):
-    """Value-weight one red-zone touch (improvement #5). zone is the
+    """Value-weight one red-zone touch (improvement #4). zone is the
     distance bucket (20 = 11-20, 10 = 6-10, 5 = 1-5); a QB rushing
     inside the 5 carries QB_GL_VALUE instead of RZ_VALUE[5]."""
     if yl <= 5:
@@ -640,18 +925,60 @@ def _add_rz_value(rz_value, team_rz_value, rz10_touches, rz5_touches,
     team_rz_value[team] += value
 
 
+def def_position_multipliers(def_td_by_pos, team_def_td,
+                             gamma=None):
+    """Per-defense TD-allowed multipliers by scorer position
+    (improvement #5). For each defense, the share of its allowed
+    offensive TDs that went to each position group (RB/WR/TE/QB),
+    shrunk toward the league split with a DEF_K_POS-TD pseudo-count
+    -- a defense allows only 10-34 TDs in a season, so the raw split
+    is mostly noise -- divided by the league share and raised to
+    gamma, then clamped to [DEF_MULT_LO, DEF_MULT_HI]. gamma = 0
+    returns 1.0 everywhere (off). gamma defaults to DEF_GAMMA
+    (resolved at call time, so a backtest can monkeypatch it). Teams
+    with no allowed-TD data get 1.0s. Returns {team: {pos: mult}}."""
+    if gamma is None:
+        gamma = DEF_GAMMA
+    lg = Counter()
+    for (_t, pos), c in (def_td_by_pos or {}).items():
+        lg[pos] += c
+    total_lg = sum(lg.values())
+    if not total_lg:
+        return {}
+    lg_share = {p: lg.get(p, 0) / total_lg for p in SKILL_POS}
+    out = {}
+    for team, total in (team_def_td or {}).items():
+        mults = {}
+        for pos in SKILL_POS:
+            share = ((def_td_by_pos.get((team, pos), 0)
+                      + DEF_K_POS * lg_share[pos])
+                     / (total + DEF_K_POS))
+            m = ((share / lg_share[pos]) ** gamma
+                 if lg_share[pos] else 1.0)
+            mults[pos] = min(DEF_MULT_HI, max(DEF_MULT_LO, m))
+        out[team] = mults
+    return out
+
+
 def rank_team_players(team, side, stats, by_team, by_short,
-                      out_status, q_status, gameday=""):
+                      out_status, q_status, gameday="", def_mult=None):
     """Rank one team's skill players by blended first-TD share.
 
     Same formula as the slate build: modelShare = 0.5*TD share +
-    0.5*usage share, where usage is 0.5*red-zone share (VALUE-weighted
-    by distance, improvement #5) + 0.5*early-drive share; history
-    blend K=20. Returns (players, warnings, unresolved): the top 5
-    after dropping Out players, with " (Q)" appended for
-    Questionable/Doubtful. This is the single implementation used by
-    both build() and --refresh, so a refresh can promote the next man
-    up with exactly the ranking the build would have produced.
+    0.5*usage share, where usage is W_RZ*red-zone share (VALUE-weighted
+    by distance, improvement #4, blended with the flat touch share by
+    RZ_ALPHA) + W_D4*first-4-drive share + W_D1*drive-1 share
+    (improvement #3); both early-drive shares are shrunk toward the
+    red-zone share with an EARLY_K-touch pseudo-count. When def_mult
+    is given (the OPPOSING defense's per-position multipliers,
+    improvement #5), each modelShare is multiplied by its position's
+    multiplier and the shares are renormalized within the team so
+    they still sum to 1; history blend K=20. Returns (players,
+    warnings, unresolved): the top 5 after dropping Out players, with
+    " (Q)" appended for Questionable/Doubtful. This is the single
+    implementation used by both build() and --refresh, so a refresh
+    can promote the next man up with exactly the ranking the build
+    would have produced.
     """
     off_tds = stats["off_tds"]
     rz_touches = stats["rz_touches"]
@@ -663,7 +990,7 @@ def rank_team_players(team, side, stats, by_team, by_short,
     d4_touches = stats.get("d4_touches") or Counter()
     team_d1 = stats.get("team_d1") or Counter()
     team_d4 = stats.get("team_d4") or Counter()
-    # Value-weighted red-zone counters (improvement #5); fall back to
+    # Value-weighted red-zone counters (improvement #4); fall back to
     # the flat counts when a stats dict predates them (old tests).
     rz_value = stats.get("rz_value") or Counter()
     team_rz_value = stats.get("team_rz_value") or Counter()
@@ -688,44 +1015,66 @@ def rank_team_players(team, side, stats, by_team, by_short,
         tds = off_tds.get((team, short), 0)
         rz = rz_touches.get((team, short), 0)
         td_share = tds / team_off_tds[team] if team_off_tds[team] else 0
-        # Red-zone share is VALUE-weighted (improvement #5): a touch
-        # inside the 5 is worth ~4.4x a touch at 11-20 (measured
-        # conversion rates), so rz_share is the player's share of his
-        # team's red-zone VALUE, not of the flat touch count.
+        # Red-zone share (improvement #4): RZ_ALPHA blends the
+        # value-weighted share (a touch inside the 5 is worth ~4.4x
+        # a touch at 11-20, measured conversion rates) with the flat
+        # touch share. Without value counters the two coincide.
+        flat_share = rz / team_rz[team] if team_rz[team] else 0
         if team_rz_value.get(team):
-            rz_share = (rz_value.get((team, short), 0.0)
-                        / team_rz_value[team])
+            value_share = (rz_value.get((team, short), 0.0)
+                           / team_rz_value[team])
         else:
-            rz_share = rz / team_rz[team] if team_rz[team] else 0
-        # Early-drive share (improvement #1): the player's share of his
-        # team's first-4-drive touches, shrunk toward his red-zone
-        # share with an EARLY_K-touch pseudo-count (a player with few
-        # early touches is not assumed to have none). usageShare blends
-        # red-zone and early-drive usage 50/50; the top-level 0.5/0.5
-        # split with tdShare is unchanged.
+            value_share = flat_share
+        rz_share = RZ_ALPHA * value_share + (1 - RZ_ALPHA) * flat_share
+        # Early-drive shares (improvements #1, #3): the player's share
+        # of his team's first-4-drive touches and of his team's
+        # first-drive touches, each shrunk toward his red-zone share
+        # with an EARLY_K-touch pseudo-count (a player with few early
+        # touches is not assumed to have none). usageShare blends
+        # red-zone, first-4-drive, and drive-1 usage; the top-level
+        # 0.5/0.5 split with tdShare is unchanged.
         d4 = d4_touches.get((team, short), 0)
         team_d4_n = team_d4.get(team, 0)
         early4_share = ((d4 + EARLY_K * rz_share) / (team_d4_n + EARLY_K)
                         if team_d4_n else rz_share)
-        usage_share = 0.5 * rz_share + 0.5 * early4_share
+        d1 = d1_touches.get((team, short), 0)
+        team_d1_n = team_d1.get(team, 0)
+        d1_share = ((d1 + EARLY_K * rz_share) / (team_d1_n + EARLY_K)
+                    if team_d1_n else rz_share)
+        usage_share = (W_RZ * rz_share + W_D4 * early4_share
+                       + W_D1 * d1_share)
         model_share = 0.5 * td_share + 0.5 * usage_share
         trials = len(played.get((team, short), set()))
         c = first_td_count.get((team, short), 0)
-        adj = 100 * (K_BLEND * model_share + c) / (K_BLEND + trials) \
-            if (K_BLEND + trials) else 0
         cands.append({
             "n": name, "s": side, "pos": pos,
-            "sh": round(adj, 1), "td": int(tds),
+            "model_share": model_share,
+            "td": int(tds),
             "g": int(trials), "c": int(c),
             "trials": int(trials),
-            "d1": int(d1_touches.get((team, short), 0)),
+            "d1": int(d1),
             "d4": int(d4),
             "rz10": int(rz10_touches.get((team, short), 0)),
             "rz5": int(rz5_touches.get((team, short), 0)),
             "gtg": int(gtg_touches.get((team, short), 0)),
             "qb_gl": int(qb_gl_rush.get((team, short), 0)),
         })
-    cands.sort(key=lambda c: -c["sh"])
+    # Opponent adjustment (improvement #5): multiply each modelShare
+    # by the opposing defense's multiplier for the player's position,
+    # then renormalize within the team so the shares still sum to 1
+    # (team prob x share stays a proper distribution).
+    if def_mult:
+        for c in cands:
+            c["model_share"] *= def_mult.get(c["pos"], 1.0)
+        total = sum(c["model_share"] for c in cands)
+        if total > 0:
+            for c in cands:
+                c["model_share"] /= total
+    for c in cands:
+        adj = 100 * (K_BLEND * c.pop("model_share") + c["c"]) \
+            / (K_BLEND + c["trials"]) if (K_BLEND + c["trials"]) else 0
+        c["sh"] = round(adj, 1)
+    cands.sort(key=lambda c: (-c["sh"], c["n"]))
     players, kept = [], 0
     for c in cands:
         if kept >= 5:
@@ -784,6 +1133,11 @@ def build(season, week, data_dir, today=None):
     by_team, by_short = load_players(data_dir)
     stats = compute_player_stats(pbp, completed_ids, facts,
                                  positions_by_team(by_team))
+    # Matchup inputs (improvement #2) and per-defense position
+    # multipliers (improvement #5), both from the same PBP.
+    matchup = compute_team_matchup(pbp, completed_ids)
+    def_mults = def_position_multipliers(stats["def_td_by_pos"],
+                                         stats["team_def_td"])
 
     out_status, q_status = load_injuries(data_dir, season, week)
     unresolved = []  # (team, short) that could not be resolved to a player
@@ -799,20 +1153,16 @@ def build(season, week, data_dir, today=None):
     warnings = []
     for g in sorted(targets, key=lambda x: (x["gameday"], x["gametime"] or "")):
         away, home = g["away_team"], g["home_team"]
-        rA, rH = team_rate(away), team_rate(home)
-        away_first = round(
-            100 * rA * (1 - rH) / (rA * (1 - rH) + rH * (1 - rA)), 1)
-        # Fitted home-field shift (see HOME_LOGIT): move the log5 home
-        # probability up the logit scale by HOME_LOGIT, then convert back.
-        home_p = (100 - away_first) / 100
-        home_p = 1 / (1 + math.exp(
-            -(math.log(home_p / (1 - home_p)) + HOME_LOGIT)))
-        away_first = round(100 * (1 - home_p), 1)
+        away_first = team_first_td_prob(
+            away, home, team_rate(away), team_rate(home),
+            matchup=matchup, line=lines.get((away, home)))
         players = []
         for team, side in ((away, "away"), (home, "home")):
+            opp = home if side == "away" else away
             side_players, w, u = rank_team_players(
                 team, side, stats, by_team, by_short,
-                out_status, q_status, gameday=g["gameday"])
+                out_status, q_status, gameday=g["gameday"],
+                def_mult=def_mults.get(opp))
             warnings.extend(w)
             for item in u:
                 if item not in unresolved:
@@ -837,21 +1187,26 @@ def build(season, week, data_dir, today=None):
         "season": season,
         "as_of": today.isoformat(),
         "poff": poff,
-        # Explicit D/ST bucket (improvement #5): the share of first TDs
-        # that are NOT offensive. The value is the FITTED poff from
-        # 2026 PBP (poff ~0.98, so dst_share ~0.02) — NOT the ~5%
+        # Explicit D/ST bucket: the share of first TDs that are NOT
+        # offensive. The value is the FITTED poff from 2026 PBP
+        # (poff ~0.98, so dst_share ~0.02) — NOT the ~5%
         # league-average figure in the research notes: on 137 completed
         # 2026 games only 1 first TD was a return (0 defensive), so
         # overriding the fit with 5% would invent non-offensive TDs
         # the data does not show. Named explicitly so the page can
         # display it without recomputing.
         "dst_share": round(1 - poff, 4),
-        "note": (f"Week {week} First TD — team first-TD rates from 2026 "
-                 f"nflverse PBP (shrinkage r=(c+5)/(n+10)), log5 team prob "
-                 f"plus fitted home-field shift (+{HOME_LOGIT} logit), "
-                 f"player shares 0.5*TD share + 0.5*usage share "
-                 f"(usage = 0.5*red-zone share + 0.5*first-4-drive share, "
-                 f"shrunk toward red-zone share, K={EARLY_K} touches), "
+        "note": (f"Week {week} First TD — team first-TD prob blends the "
+                 f"raw-rate log5 (weight {MATCHUP_W_RAW}) with a matchup "
+                 f"race from offensive TDs/drive x opponent defensive "
+                 f"TDs allowed/drive x red-zone efficiency "
+                 f"(rz_exp={MATCHUP_RZ_EXP}), plus {W_LINE} weight on "
+                 f"the spread-implied prob when a line is available, "
+                 f"then the fitted home-field shift (+{HOME_LOGIT} "
+                 f"logit). Player shares 0.5*TD share + 0.5*usage share "
+                 f"(usage = {W_RZ}*red-zone value share "
+                 f"+ {W_D4}*first-4-drive share + {W_D1}*drive-1 share, "
+                 f"opponent position multipliers gamma={DEF_GAMMA}), "
                  f"history blend K=20. Lines: ESPN/DraftKings. "
                  f"Poff (first TD offensive) = {poff}."),
         "games": out_games,
@@ -990,6 +1345,15 @@ def refresh_slate(data, season, data_dir, today=None):
     by_team, by_short = load_players(data_dir)
     stats = compute_player_stats(pbp, completed_ids, facts,
                                  positions_by_team(by_team))
+    # Same opponent multipliers as the build, so a refresh recomputes
+    # exactly the ranking the build would have produced from these
+    # stats (shares still never re-price by construction -- the inputs
+    # are the same completed games). Team probabilities are NOT
+    # recomputed here: the line component of team_first_td_prob is
+    # frozen at build time, and the displayed line may move without
+    # the team prob moving.
+    def_mults = def_position_multipliers(stats["def_td_by_pos"],
+                                         stats["team_def_td"])
     out_status, q_status = load_injuries(data_dir, season, week, force=True)
 
     # lam for the anytime mirror (same inputs as the build).
@@ -1043,9 +1407,11 @@ def refresh_slate(data, season, data_dir, today=None):
         for team, side in ((away, "away"), (home, "home")):
             stored = [p for p in game.get("players", [])
                       if p.get("s") == side]
+            opp = home if side == "away" else away
             fresh, w, u = rank_team_players(
                 team, side, stats, by_team, by_short,
-                out_status, q_status, gameday=row["gameday"])
+                out_status, q_status, gameday=row["gameday"],
+                def_mult=def_mults.get(opp))
             warnings.extend(w)
             for item in u:
                 warnings.append(f"UNRESOLVED (skipped): {item}")
