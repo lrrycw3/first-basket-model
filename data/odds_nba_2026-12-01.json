@@ -1,0 +1,85 @@
+{
+ "ATL@MIA": {
+  "Bam Adebayo": "+500",
+  "Davion Mitchell": "+800",
+  "Dyson Daniels": "+1200",
+  "Giannis Antetokounmpo": "+410",
+  "Jalen Johnson": "+800",
+  "Kingston Flemings": "+1200",
+  "Klay Thompson": "+800",
+  "Nickeil Alexander-Walker": "+750",
+  "Onyeka Okongwu": "+950",
+  "Pelle Larsson": "+950"
+ },
+ "IND@CLE": {
+  "Aaron Nesmith": "+1500",
+  "Andrew Nembhard": "+1000",
+  "Donovan Mitchell": "+500",
+  "Ivica Zubac": "+900",
+  "James Harden": "+800",
+  "Jarrett Allen": "+430",
+  "Jaylon Tyson": "+950",
+  "Pascal Siakam": "+700",
+  "Peyton Watson": "+800",
+  "Tyrese Haliburton": "+850"
+ },
+ "MEM@PHI": {
+  "Cedric Coward": "+750",
+  "Dominick Barlow": "+1000",
+  "Jaylen Wells": "+1000",
+  "Joel Embiid": "+500",
+  "Kris Murray": "+1400",
+  "LeBron James": "+650",
+  "Ty Jerome": "+550",
+  "Tyrese Maxey": "+460",
+  "VJ Edgecombe": "+850"
+ },
+ "MIN@POR": {
+  "Ayo Dosunmu": "+700",
+  "Deni Avdija": "+550",
+  "Donovan Clingan": "+800",
+  "Ja Morant": "+650",
+  "Jaden McDaniels": "+700",
+  "Jonathan Kuminga": "+800",
+  "Rudy Gobert": "+850",
+  "Sidy Cissoko": "+1000",
+  "Terrence Shannon Jr.": "+850",
+  "Toumani Camara": "+950"
+ },
+ "NYK@CHI": {
+  "Buddy Hield": "+1000",
+  "Isaac Okoro": "+1300",
+  "Jalen Brunson": "+430",
+  "Jalen Smith": "+700",
+  "Josh Giddey": "+900",
+  "Josh Hart": "+1000",
+  "Karl-Anthony Towns": "+600",
+  "Matas Buzelis": "+800",
+  "Mikal Bridges": "+700",
+  "OG Anunoby": "+750"
+ },
+ "TOR@HOU": {
+  "Allen Graves": "+900",
+  "Alperen Sengun": "+500",
+  "Amen Thompson": "+900",
+  "Immanuel Quickley": "+650",
+  "Ja'Kobe Walter": "+750",
+  "Jabari Smith Jr": "+1000",
+  "Jakob Poeltl": "+800",
+  "Kevin Durant": "+750",
+  "Scottie Barnes": "+600",
+  "Tari Eason": "+1100"
+ },
+ "UTA@GSW": {
+  "Ace Bailey": "+650",
+  "Brandin Podziemski": "+600",
+  "Charles Bassey": "+850",
+  "Darryn Peterson": "+650",
+  "De'Anthony Melton": "+1000",
+  "Draymond Green": "+1100",
+  "Josh Green": "+1300",
+  "Jusuf Nurkic": "+650",
+  "Keyonte George": "+550",
+  "Yaxel Lendeborg": "+700"
+ }
+}
