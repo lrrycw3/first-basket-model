@@ -5,7 +5,7 @@
   "built_at": "2026-11-05T21:00:00-05:00",
   "note": "Initial data.json. postasb/fblog/slate/track carried over from the page. fblog.g starts empty for all teams (fallback = team games handles existing history); the pipeline writes explicit g entries for slate starters nightly, 0 for first-timers. Pipeline refreshes slate/track/fblog nightly.",
   "g_increment_date": "2026-12-01",
-  "updated": "2026-12-01T04:33:29-05:00",
+  "updated": "2026-12-01T06:10:18-05:00",
   "as_of": "2026-12-01"
  },
  "postasb": {
@@ -6930,7 +6930,7 @@
  },
  "slate": {
   "date": "2026-12-01",
-  "note": "6 games \u00b7 post-All-Star '25-26 + '26-27 blend, first-basket history, first-shot tendency, Covers lines, tip records",
+  "note": "8 games \u00b7 post-All-Star '25-26 + '26-27 blend, first-basket history, first-shot tendency, Covers lines, tip records",
   "games": [
    {
     "away": "ATL",
@@ -7003,7 +7003,7 @@
     "awayRate": 44.3,
     "homeRate": 45.7,
     "tipNote": "Ivica Zubac vs Jarrett Allen",
-    "line": "CLE -3.5, total 237.5",
+    "line": "CLE -3.5, total 238.5",
     "time": "19:00",
     "players": [
      {
@@ -7189,6 +7189,70 @@
     "homeRec": "16-5"
    },
    {
+    "away": "MIN",
+    "home": "POR",
+    "awayTip": 44.1,
+    "awayRate": 44.3,
+    "homeRate": 45.7,
+    "tipNote": "Rudy Gobert vs Donovan Clingan",
+    "line": "POR -3.5, total 219.5",
+    "time": "23:00",
+    "players": [
+     {
+      "n": "Ayo Dosunmu",
+      "s": "away",
+      "sh": 20.9
+     },
+     {
+      "n": "Terrence Shannon Jr",
+      "s": "away",
+      "sh": 12.3
+     },
+     {
+      "n": "Jaden McDaniels",
+      "s": "away",
+      "sh": 28.4
+     },
+     {
+      "n": "Jonathan Kuminga",
+      "s": "away",
+      "sh": 21.5
+     },
+     {
+      "n": "Rudy Gobert",
+      "s": "away",
+      "sh": 12.9
+     },
+     {
+      "n": "Ja Morant",
+      "s": "home",
+      "sh": 21.5
+     },
+     {
+      "n": "Sidy Cissoko",
+      "s": "home",
+      "sh": 10.3
+     },
+     {
+      "n": "Toumani Camara",
+      "s": "home",
+      "sh": 17.2
+     },
+     {
+      "n": "Deni Avdija (Q)",
+      "s": "home",
+      "sh": 26.9
+     },
+     {
+      "n": "Donovan Clingan",
+      "s": "home",
+      "sh": 20.1
+     }
+    ],
+    "awayRec": "15-6",
+    "homeRec": "14-6"
+   },
+   {
     "away": "NYK",
     "home": "CHI",
     "awayTip": 73.2,
@@ -7251,6 +7315,70 @@
     ],
     "awayRec": "12-8",
     "homeRec": "7-12"
+   },
+   {
+    "away": "TOR",
+    "home": "HOU",
+    "awayTip": 69.0,
+    "awayRate": 43.7,
+    "homeRate": 46.3,
+    "tipNote": "Jakob Poeltl vs Alperen Sengun",
+    "line": "HOU -6.5, total 217.5",
+    "time": "20:30",
+    "players": [
+     {
+      "n": "Immanuel Quickley",
+      "s": "away",
+      "sh": 18.8
+     },
+     {
+      "n": "Ja'Kobe Walter",
+      "s": "away",
+      "sh": 19.2
+     },
+     {
+      "n": "Scottie Barnes",
+      "s": "away",
+      "sh": 31.8
+     },
+     {
+      "n": "Allen Graves (Q)",
+      "s": "away",
+      "sh": 9.0
+     },
+     {
+      "n": "Jakob Poeltl",
+      "s": "away",
+      "sh": 17.2
+     },
+     {
+      "n": "Fred VanVleet (Q)",
+      "s": "home",
+      "sh": 19.4
+     },
+     {
+      "n": "Amen Thompson",
+      "s": "home",
+      "sh": 17.0
+     },
+     {
+      "n": "Kevin Durant",
+      "s": "home",
+      "sh": 24.4
+     },
+     {
+      "n": "Jabari Smith Jr.",
+      "s": "home",
+      "sh": 14.6
+     },
+     {
+      "n": "Alperen Sengun",
+      "s": "home",
+      "sh": 20.7
+     }
+    ],
+    "awayRec": "8-11",
+    "homeRec": "16-5"
    },
    {
     "away": "UTA",
@@ -7352,6 +7480,17 @@
     "p_cop": 0.6598
    },
    {
+    "n": "Donovan Clingan",
+    "t": "POR",
+    "pts": 12.1,
+    "reb": 11.1,
+    "ast": 2.5,
+    "matchup_n": 6,
+    "matchup_reb": 10.8,
+    "matchup_ast": 2.8,
+    "p_cop": 0.4551
+   },
+   {
     "n": "Tyrese Haliburton",
     "t": "IND",
     "pts": 21.8,
@@ -7385,6 +7524,17 @@
     "p_cop": 0.4703
    },
    {
+    "n": "Alperen Sengun",
+    "t": "HOU",
+    "pts": 21.1,
+    "reb": 8.9,
+    "ast": 6.6,
+    "matchup_n": 2,
+    "matchup_reb": 10.0,
+    "matchup_ast": 6.5,
+    "p_cop": 0.4476
+   },
+   {
     "n": "Jusuf Nurki\u0107",
     "t": "UTA",
     "pts": 10.5,
@@ -7405,6 +7555,17 @@
     "matchup_reb": 10.0,
     "matchup_ast": 8.0,
     "p_cop": 0.3986
+   },
+   {
+    "n": "Rudy Gobert",
+    "t": "MIN",
+    "pts": 9.3,
+    "reb": 11.1,
+    "ast": 1.8,
+    "matchup_n": 6,
+    "matchup_reb": 11.2,
+    "matchup_ast": 1.8,
+    "p_cop": 0.3164
    },
    {
     "n": "Jarrett Allen",
@@ -7454,12 +7615,45 @@
     "n": "Onyeka Okongwu",
     "t": "ATL",
     "pts": 13.4,
-    "reb": 7.2,
-    "ast": 2.9,
-    "matchup_n": 1,
-    "matchup_reb": 4.0,
-    "matchup_ast": 4.0,
-    "p_cop": 0.1682
+    "reb": 7.8,
+    "ast": 2.7,
+    "matchup_n": 0,
+    "matchup_reb": null,
+    "matchup_ast": null,
+    "p_cop": 0.2176
+   },
+   {
+    "n": "Deni Avdija (Q)",
+    "t": "POR",
+    "pts": 23.0,
+    "reb": 6.4,
+    "ast": 6.3,
+    "matchup_n": 0,
+    "matchup_reb": null,
+    "matchup_ast": null,
+    "p_cop": 0.2196
+   },
+   {
+    "n": "Amen Thompson",
+    "t": "HOU",
+    "pts": 18.0,
+    "reb": 7.4,
+    "ast": 4.1,
+    "matchup_n": 0,
+    "matchup_reb": null,
+    "matchup_ast": null,
+    "p_cop": 0.2164
+   },
+   {
+    "n": "Ja Morant",
+    "t": "POR",
+    "pts": 18.7,
+    "reb": 3.0,
+    "ast": 7.4,
+    "matchup_n": 0,
+    "matchup_reb": null,
+    "matchup_ast": null,
+    "p_cop": 0.2051
    },
    {
     "n": "Yaxel Lendeborg",
@@ -7517,81 +7711,15 @@
     "p_cop": 0.1595
    },
    {
-    "n": "Cedric Coward",
-    "t": "MEM",
-    "pts": 15.2,
-    "reb": 6.7,
-    "ast": 2.8,
-    "matchup_n": 0,
-    "matchup_reb": null,
-    "matchup_ast": null,
-    "p_cop": 0.1398
-   },
-   {
-    "n": "Darius Garland",
-    "t": "LAC",
-    "pts": 20.0,
-    "reb": 2.2,
-    "ast": 6.5,
-    "matchup_n": 0,
-    "matchup_reb": null,
-    "matchup_ast": null,
-    "p_cop": 0.1269
-   },
-   {
-    "n": "Jalen Smith",
-    "t": "CHI",
-    "pts": 12.1,
-    "reb": 6.9,
-    "ast": 1.7,
-    "matchup_n": 0,
-    "matchup_reb": null,
-    "matchup_ast": null,
-    "p_cop": 0.1348
-   },
-   {
-    "n": "Miles Bridges",
-    "t": "PHX",
-    "pts": 14.1,
-    "reb": 6.6,
-    "ast": 3.0,
-    "matchup_n": 0,
-    "matchup_reb": null,
-    "matchup_ast": null,
-    "p_cop": 0.1284
-   },
-   {
-    "n": "VJ Edgecombe",
-    "t": "PHI",
-    "pts": 15.6,
+    "n": "Scottie Barnes",
+    "t": "TOR",
+    "pts": 20.9,
     "reb": 6.2,
-    "ast": 4.5,
+    "ast": 5.8,
     "matchup_n": 0,
     "matchup_reb": null,
     "matchup_ast": null,
-    "p_cop": 0.1204
-   },
-   {
-    "n": "Pascal Siakam",
-    "t": "IND",
-    "pts": 23.1,
-    "reb": 6.1,
-    "ast": 3.5,
-    "matchup_n": 0,
-    "matchup_reb": null,
-    "matchup_ast": null,
-    "p_cop": 0.1106
-   },
-   {
-    "n": "Josh Hart (Q)",
-    "t": "NYK",
-    "pts": 9.3,
-    "reb": 6.9,
-    "ast": 4.4,
-    "matchup_n": 0,
-    "matchup_reb": null,
-    "matchup_ast": null,
-    "p_cop": 0.109
+    "p_cop": 0.1752
    }
   ]
  },
@@ -25612,52 +25740,52 @@
        [
         "Bam Adebayo",
         "MIA",
-        0.1484
+        0.1461
        ],
        [
         "Giannis Antetokounmpo",
         "MIA",
-        0.13
+        0.128
        ],
        [
         "Nickeil Alexander-Walker",
         "ATL",
-        0.1132
+        0.1114
        ],
        [
         "Jalen Johnson",
         "ATL",
-        0.1121
+        0.1103
        ],
        [
         "Klay Thompson",
         "MIA",
-        0.0915
+        0.0901
        ],
        [
         "Dyson Daniels",
         "ATL",
-        0.0906
+        0.0892
        ],
        [
         "Davion Mitchell",
         "MIA",
-        0.0791
+        0.0779
        ],
        [
         "Onyeka Okongwu",
         "ATL",
-        0.0741
+        0.073
        ],
        [
         "Pelle Larsson",
         "MIA",
-        0.0618
+        0.0608
        ],
        [
         "Kingston Flemings",
         "ATL",
-        0.0582
+        0.0573
        ]
       ],
       "act": null
@@ -25669,52 +25797,52 @@
        [
         "Jarrett Allen",
         "CLE",
-        0.1267
+        0.1248
        ],
        [
         "Donovan Mitchell",
         "CLE",
-        0.1211
+        0.1192
        ],
        [
         "Pascal Siakam",
         "IND",
-        0.12
+        0.1181
        ],
        [
         "James Harden",
         "CLE",
-        0.1186
+        0.1168
        ],
        [
         "Andrew Nembhard",
         "IND",
-        0.0972
+        0.0956
        ],
        [
         "Peyton Watson",
         "CLE",
-        0.0895
+        0.0881
        ],
        [
         "Ivica Zubac",
         "IND",
-        0.0739
+        0.0727
        ],
        [
         "Tyrese Haliburton",
         "IND",
-        0.0721
+        0.0711
        ],
        [
         "Aaron Nesmith",
         "IND",
-        0.0659
+        0.0648
        ],
        [
         "Jaylon Tyson",
         "CLE",
-        0.048
+        0.0473
        ]
       ],
       "act": null
@@ -25726,52 +25854,52 @@
        [
         "Darius Garland",
         "LAC",
-        0.144
+        0.1417
        ],
        [
         "Devin Booker",
         "PHX",
-        0.1307
+        0.1286
        ],
        [
         "Rui Hachimura",
         "LAC",
-        0.1092
+        0.1075
        ],
        [
         "Dillon Brooks",
         "PHX",
-        0.0991
+        0.0975
        ],
        [
         "Jalen Green",
         "PHX",
-        0.0987
+        0.0971
        ],
        [
         "Brook Lopez",
         "LAC",
-        0.096
+        0.0945
        ],
        [
         "Miles Bridges",
         "PHX",
-        0.0895
+        0.088
        ],
        [
         "Brandon Ingram",
         "LAC",
-        0.0802
+        0.079
        ],
        [
         "Derrick Jones Jr.",
         "LAC",
-        0.0649
+        0.0639
        ],
        [
         "Oso Ighodaro",
         "PHX",
-        0.0563
+        0.0554
        ]
       ],
       "act": null
@@ -25783,52 +25911,109 @@
        [
         "Tyrese Maxey",
         "PHI",
-        0.1622
+        0.1597
        ],
        [
         "Ty Jerome",
         "MEM",
-        0.124
+        0.122
        ],
        [
         "LeBron James",
         "PHI",
-        0.1184
+        0.1165
        ],
        [
         "Cedric Coward",
         "MEM",
-        0.116
+        0.1141
        ],
        [
         "Jaylen Wells",
         "MEM",
-        0.1011
+        0.0994
        ],
        [
         "VJ Edgecombe",
         "PHI",
-        0.0922
+        0.0908
        ],
        [
         "Joel Embiid",
         "PHI",
-        0.0858
+        0.0844
        ],
        [
         "Lawson Lovering",
         "MEM",
-        0.0503
+        0.0495
        ],
        [
         "Kentavious Caldwell-Pope",
         "PHI",
-        0.0348
+        0.0343
        ],
        [
         "Kris Murray",
         "MEM",
-        0.034
+        0.0335
+       ]
+      ],
+      "act": null
+     },
+     {
+      "g": "MIN@POR",
+      "pa": 0.4728,
+      "p": [
+       [
+        "Deni Avdija",
+        "POR",
+        0.1437
+       ],
+       [
+        "Jaden McDaniels",
+        "MIN",
+        0.1376
+       ],
+       [
+        "Ja Morant",
+        "POR",
+        0.0968
+       ],
+       [
+        "Ayo Dosunmu",
+        "MIN",
+        0.0964
+       ],
+       [
+        "Donovan Clingan",
+        "POR",
+        0.091
+       ],
+       [
+        "Jonathan Kuminga",
+        "MIN",
+        0.0855
+       ],
+       [
+        "Toumani Camara",
+        "POR",
+        0.0832
+       ],
+       [
+        "Rudy Gobert",
+        "MIN",
+        0.0641
+       ],
+       [
+        "Sidy Cissoko",
+        "POR",
+        0.0507
+       ],
+       [
+        "Terrence Shannon Jr",
+        "MIN",
+        0.0428
        ]
       ],
       "act": null
@@ -25840,17 +26025,17 @@
        [
         "Jalen Brunson",
         "NYK",
-        0.1923
+        0.1893
        ],
        [
         "Karl-Anthony Towns",
         "NYK",
-        0.1237
+        0.1218
        ],
        [
         "OG Anunoby",
         "NYK",
-        0.1131
+        0.1113
        ],
        [
         "Josh Giddey",
@@ -25860,32 +26045,89 @@
        [
         "Jalen Smith",
         "CHI",
-        0.091
+        0.0895
        ],
        [
         "Matas Buzelis",
         "CHI",
-        0.0792
+        0.0779
        ],
        [
         "Mikal Bridges",
         "NYK",
-        0.0667
+        0.0657
        ],
        [
         "Isaac Okoro",
         "CHI",
-        0.0583
+        0.0574
        ],
        [
         "Buddy Hield",
         "CHI",
-        0.056
+        0.0551
        ],
        [
         "Josh Hart",
         "NYK",
-        0.0534
+        0.0525
+       ]
+      ],
+      "act": null
+     },
+     {
+      "g": "TOR@HOU",
+      "pa": 0.5365,
+      "p": [
+       [
+        "Scottie Barnes",
+        "TOR",
+        0.1779
+       ],
+       [
+        "Kevin Durant",
+        "HOU",
+        0.1192
+       ],
+       [
+        "Ja'Kobe Walter",
+        "TOR",
+        0.1073
+       ],
+       [
+        "Amen Thompson",
+        "HOU",
+        0.0956
+       ],
+       [
+        "Fred VanVleet",
+        "HOU",
+        0.0934
+       ],
+       [
+        "Alperen Sengun",
+        "HOU",
+        0.0909
+       ],
+       [
+        "Jakob Poeltl",
+        "TOR",
+        0.0903
+       ],
+       [
+        "Immanuel Quickley",
+        "TOR",
+        0.0886
+       ],
+       [
+        "Jabari Smith Jr.",
+        "HOU",
+        0.0684
+       ],
+       [
+        "Allen Graves",
+        "TOR",
+        0.0355
        ]
       ],
       "act": null
@@ -25897,52 +26139,52 @@
        [
         "Keyonte George",
         "UTA",
-        0.1377
+        0.1356
        ],
        [
         "Brandin Podziemski",
         "GSW",
-        0.1318
+        0.1299
        ],
        [
         "Ace Bailey",
         "UTA",
-        0.1289
+        0.1268
        ],
        [
         "Darryn Peterson",
         "UTA",
-        0.1071
+        0.1054
        ],
        [
         "Yaxel Lendeborg",
         "GSW",
-        0.0888
+        0.0875
        ],
        [
         "De'Anthony Melton",
         "GSW",
-        0.0699
+        0.0688
        ],
        [
         "Jusuf Nurki\u0107",
         "UTA",
-        0.0653
+        0.0643
        ],
        [
         "Charles Bassey",
         "GSW",
-        0.0596
+        0.0588
        ],
        [
         "Draymond Green",
         "GSW",
-        0.0469
+        0.0462
        ],
        [
         "Josh Green",
         "UTA",
-        0.0412
+        0.0406
        ]
       ],
       "act": null
@@ -25980,6 +26222,16 @@
       "act": null
      },
      {
+      "n": "Donovan Clingan",
+      "t": "POR",
+      "p": 0.4594,
+      "p_cop": 0.4551,
+      "pts": 12.1,
+      "reb": 11.1,
+      "ast": 2.5,
+      "act": null
+     },
+     {
       "n": "Tyrese Haliburton",
       "t": "IND",
       "p": 0.4562,
@@ -26010,6 +26262,16 @@
       "act": null
      },
      {
+      "n": "Alperen Sengun",
+      "t": "HOU",
+      "p": 0.448,
+      "p_cop": 0.4476,
+      "pts": 21.1,
+      "reb": 8.9,
+      "ast": 6.6,
+      "act": null
+     },
+     {
       "n": "Jusuf Nurki\u0107",
       "t": "UTA",
       "p": 0.286,
@@ -26027,6 +26289,16 @@
       "pts": 23.7,
       "reb": 8.9,
       "ast": 4.7,
+      "act": null
+     },
+     {
+      "n": "Rudy Gobert",
+      "t": "MIN",
+      "p": 0.3235,
+      "p_cop": 0.3164,
+      "pts": 9.3,
+      "reb": 11.1,
+      "ast": 1.8,
       "act": null
      },
      {
@@ -26072,11 +26344,41 @@
      {
       "n": "Onyeka Okongwu",
       "t": "ATL",
-      "p": 0.1435,
-      "p_cop": 0.1682,
+      "p": 0.1948,
+      "p_cop": 0.2176,
       "pts": 13.4,
-      "reb": 7.2,
-      "ast": 2.9,
+      "reb": 7.8,
+      "ast": 2.7,
+      "act": null
+     },
+     {
+      "n": "Deni Avdija",
+      "t": "POR",
+      "p": 0.1974,
+      "p_cop": 0.2196,
+      "pts": 23.0,
+      "reb": 6.4,
+      "ast": 6.3,
+      "act": null
+     },
+     {
+      "n": "Amen Thompson",
+      "t": "HOU",
+      "p": 0.195,
+      "p_cop": 0.2164,
+      "pts": 18.0,
+      "reb": 7.4,
+      "ast": 4.1,
+      "act": null
+     },
+     {
+      "n": "Ja Morant",
+      "t": "POR",
+      "p": 0.1915,
+      "p_cop": 0.2051,
+      "pts": 18.7,
+      "reb": 3.0,
+      "ast": 7.4,
       "act": null
      },
      {
@@ -26130,73 +26432,13 @@
       "act": null
      },
      {
-      "n": "Cedric Coward",
-      "t": "MEM",
-      "p": 0.1155,
-      "p_cop": 0.1398,
-      "pts": 15.2,
-      "reb": 6.7,
-      "ast": 2.8,
-      "act": null
-     },
-     {
-      "n": "Darius Garland",
-      "t": "LAC",
-      "p": 0.1125,
-      "p_cop": 0.1269,
-      "pts": 20.0,
-      "reb": 2.2,
-      "ast": 6.5,
-      "act": null
-     },
-     {
-      "n": "Jalen Smith",
-      "t": "CHI",
-      "p": 0.1093,
-      "p_cop": 0.1348,
-      "pts": 12.1,
-      "reb": 6.9,
-      "ast": 1.7,
-      "act": null
-     },
-     {
-      "n": "Miles Bridges",
-      "t": "PHX",
-      "p": 0.1033,
-      "p_cop": 0.1284,
-      "pts": 14.1,
-      "reb": 6.6,
-      "ast": 3.0,
-      "act": null
-     },
-     {
-      "n": "VJ Edgecombe",
-      "t": "PHI",
-      "p": 0.0948,
-      "p_cop": 0.1204,
-      "pts": 15.6,
+      "n": "Scottie Barnes",
+      "t": "TOR",
+      "p": 0.1509,
+      "p_cop": 0.1752,
+      "pts": 20.9,
       "reb": 6.2,
-      "ast": 4.5,
-      "act": null
-     },
-     {
-      "n": "Pascal Siakam",
-      "t": "IND",
-      "p": 0.0889,
-      "p_cop": 0.1106,
-      "pts": 23.1,
-      "reb": 6.1,
-      "ast": 3.5,
-      "act": null
-     },
-     {
-      "n": "Josh Hart",
-      "t": "NYK",
-      "p": 0.0843,
-      "p_cop": 0.109,
-      "pts": 9.3,
-      "reb": 6.9,
-      "ast": 4.4,
+      "ast": 5.8,
       "act": null
      }
     ],
@@ -26298,6 +26540,22 @@
       "act": null
      },
      {
+      "n": "Kevin Durant",
+      "t": "HOU",
+      "mkt": "pts",
+      "line": 23.5,
+      "p": 0.4863,
+      "act": null
+     },
+     {
+      "n": "Kevin Durant",
+      "t": "HOU",
+      "mkt": "fg3",
+      "line": 1.5,
+      "p": 0.4751,
+      "act": null
+     },
+     {
       "n": "Pascal Siakam",
       "t": "IND",
       "mkt": "pts",
@@ -26311,6 +26569,22 @@
       "mkt": "fg3",
       "line": 1.5,
       "p": 0.4751,
+      "act": null
+     },
+     {
+      "n": "Deni Avdija",
+      "t": "POR",
+      "mkt": "pts",
+      "line": 23.5,
+      "p": 0.4781,
+      "act": null
+     },
+     {
+      "n": "Deni Avdija",
+      "t": "POR",
+      "mkt": "fg3",
+      "line": 2.5,
+      "p": 0.3773,
       "act": null
      },
      {
@@ -26378,6 +26652,22 @@
       "act": null
      },
      {
+      "n": "Alperen Sengun",
+      "t": "HOU",
+      "mkt": "pts",
+      "line": 22.5,
+      "p": 0.4945,
+      "act": null
+     },
+     {
+      "n": "Alperen Sengun",
+      "t": "HOU",
+      "mkt": "fg3",
+      "line": 1.5,
+      "p": 0.2836,
+      "act": null
+     },
+     {
       "n": "Bam Adebayo",
       "t": "MIA",
       "mkt": "pts",
@@ -26407,6 +26697,22 @@
       "mkt": "fg3",
       "line": 2.5,
       "p": 0.3233,
+      "act": null
+     },
+     {
+      "n": "Scottie Barnes",
+      "t": "TOR",
+      "mkt": "pts",
+      "line": 20.5,
+      "p": 0.5208,
+      "act": null
+     },
+     {
+      "n": "Scottie Barnes",
+      "t": "TOR",
+      "mkt": "fg3",
+      "line": 1.5,
+      "p": 0.301,
       "act": null
      },
      {
@@ -26474,6 +26780,22 @@
       "act": null
      },
      {
+      "n": "Ja Morant",
+      "t": "POR",
+      "mkt": "pts",
+      "line": 18.5,
+      "p": 0.5106,
+      "act": null
+     },
+     {
+      "n": "Ja Morant",
+      "t": "POR",
+      "mkt": "fg3",
+      "line": 1.5,
+      "p": 0.4751,
+      "act": null
+     },
+     {
       "n": "Brandon Ingram",
       "t": "LAC",
       "mkt": "pts",
@@ -26506,6 +26828,22 @@
       "act": null
      },
      {
+      "n": "Amen Thompson",
+      "t": "HOU",
+      "mkt": "pts",
+      "line": 18.5,
+      "p": 0.4725,
+      "act": null
+     },
+     {
+      "n": "Amen Thompson",
+      "t": "HOU",
+      "mkt": "fg3",
+      "line": 0.5,
+      "p": 0.3297,
+      "act": null
+     },
+     {
       "n": "Matas Buzelis",
       "t": "CHI",
       "mkt": "pts",
@@ -26522,6 +26860,22 @@
       "act": null
      },
      {
+      "n": "Ayo Dosunmu",
+      "t": "MIN",
+      "mkt": "pts",
+      "line": 17.5,
+      "p": 0.48,
+      "act": null
+     },
+     {
+      "n": "Ayo Dosunmu",
+      "t": "MIN",
+      "mkt": "fg3",
+      "line": 2.5,
+      "p": 0.4303,
+      "act": null
+     },
+     {
       "n": "Brandin Podziemski",
       "t": "GSW",
       "mkt": "pts",
@@ -26532,6 +26886,38 @@
      {
       "n": "Brandin Podziemski",
       "t": "GSW",
+      "mkt": "fg3",
+      "line": 2.5,
+      "p": 0.5064,
+      "act": null
+     },
+     {
+      "n": "Jaden McDaniels",
+      "t": "MIN",
+      "mkt": "pts",
+      "line": 16.5,
+      "p": 0.5095,
+      "act": null
+     },
+     {
+      "n": "Jaden McDaniels",
+      "t": "MIN",
+      "mkt": "fg3",
+      "line": 1.5,
+      "p": 0.4751,
+      "act": null
+     },
+     {
+      "n": "Immanuel Quickley",
+      "t": "TOR",
+      "mkt": "pts",
+      "line": 16.5,
+      "p": 0.4939,
+      "act": null
+     },
+     {
+      "n": "Immanuel Quickley",
+      "t": "TOR",
       "mkt": "fg3",
       "line": 2.5,
       "p": 0.5064,
@@ -26567,6 +26953,22 @@
       "mkt": "fg3",
       "line": 1.5,
       "p": 0.5372,
+      "act": null
+     },
+     {
+      "n": "Jabari Smith Jr.",
+      "t": "HOU",
+      "mkt": "pts",
+      "line": 16.5,
+      "p": 0.4807,
+      "act": null
+     },
+     {
+      "n": "Jabari Smith Jr.",
+      "t": "HOU",
+      "mkt": "fg3",
+      "line": 2.5,
+      "p": 0.4303,
       "act": null
      },
      {
@@ -26669,8 +27071,8 @@
       "n": "Jarrett Allen",
       "t": "CLE",
       "mkt": "pts",
-      "line": 15.5,
-      "p": 0.4908,
+      "line": 14.5,
+      "p": 0.5073,
       "act": null
      },
      {
@@ -26679,166 +27081,6 @@
       "mkt": "fg3",
       "line": 0.5,
       "p": 0.1618,
-      "act": null
-     },
-     {
-      "n": "Miles Bridges",
-      "t": "PHX",
-      "mkt": "pts",
-      "line": 14.5,
-      "p": 0.4737,
-      "act": null
-     },
-     {
-      "n": "Miles Bridges",
-      "t": "PHX",
-      "mkt": "fg3",
-      "line": 1.5,
-      "p": 0.4751,
-      "act": null
-     },
-     {
-      "n": "Davion Mitchell",
-      "t": "MIA",
-      "mkt": "pts",
-      "line": 13.5,
-      "p": 0.5137,
-      "act": null
-     },
-     {
-      "n": "Davion Mitchell",
-      "t": "MIA",
-      "mkt": "fg3",
-      "line": 2.5,
-      "p": 0.404,
-      "act": null
-     },
-     {
-      "n": "Klay Thompson",
-      "t": "MIA",
-      "mkt": "pts",
-      "line": 13.5,
-      "p": 0.5011,
-      "act": null
-     },
-     {
-      "n": "Klay Thompson",
-      "t": "MIA",
-      "mkt": "fg3",
-      "line": 3.5,
-      "p": 0.5058,
-      "act": null
-     },
-     {
-      "n": "Onyeka Okongwu",
-      "t": "ATL",
-      "mkt": "pts",
-      "line": 14.5,
-      "p": 0.49,
-      "act": null
-     },
-     {
-      "n": "Onyeka Okongwu",
-      "t": "ATL",
-      "mkt": "fg3",
-      "line": 1.5,
-      "p": 0.5181,
-      "act": null
-     },
-     {
-      "n": "Rui Hachimura",
-      "t": "LAC",
-      "mkt": "pts",
-      "line": 13.5,
-      "p": 0.4807,
-      "act": null
-     },
-     {
-      "n": "Rui Hachimura",
-      "t": "LAC",
-      "mkt": "fg3",
-      "line": 2.5,
-      "p": 0.404,
-      "act": null
-     },
-     {
-      "n": "Brook Lopez",
-      "t": "LAC",
-      "mkt": "pts",
-      "line": 13.5,
-      "p": 0.4679,
-      "act": null
-     },
-     {
-      "n": "Brook Lopez",
-      "t": "LAC",
-      "mkt": "fg3",
-      "line": 1.5,
-      "p": 0.5068,
-      "act": null
-     },
-     {
-      "n": "Aaron Nesmith",
-      "t": "IND",
-      "mkt": "pts",
-      "line": 12.5,
-      "p": 0.5002,
-      "act": null
-     },
-     {
-      "n": "Aaron Nesmith",
-      "t": "IND",
-      "mkt": "fg3",
-      "line": 1.5,
-      "p": 0.4082,
-      "act": null
-     },
-     {
-      "n": "Jaylen Wells",
-      "t": "MEM",
-      "mkt": "pts",
-      "line": 12.5,
-      "p": 0.5,
-      "act": null
-     },
-     {
-      "n": "Jaylen Wells",
-      "t": "MEM",
-      "mkt": "fg3",
-      "line": 2.5,
-      "p": 0.3233,
-      "act": null
-     },
-     {
-      "n": "Pelle Larsson",
-      "t": "MIA",
-      "mkt": "pts",
-      "line": 12.5,
-      "p": 0.4937,
-      "act": null
-     },
-     {
-      "n": "Pelle Larsson",
-      "t": "MIA",
-      "mkt": "fg3",
-      "line": 1.5,
-      "p": 0.4082,
-      "act": null
-     },
-     {
-      "n": "Josh Giddey",
-      "t": "CHI",
-      "mkt": "pts",
-      "line": 10.5,
-      "p": 0.5241,
-      "act": null
-     },
-     {
-      "n": "Josh Giddey",
-      "t": "CHI",
-      "mkt": "fg3",
-      "line": 1.5,
-      "p": 0.2847,
       "act": null
      }
     ]
@@ -35250,6 +35492,21 @@
     "p_fg3": 0.3729
    },
    {
+    "n": "Kevin Durant",
+    "t": "HOU",
+    "pts": 23.2,
+    "sd": 8.5,
+    "g": 0,
+    "mp": null,
+    "ppm": null,
+    "fg3": 1.6,
+    "fg3g": 21,
+    "line_pts": 23.5,
+    "p_pts": 0.4863,
+    "line_fg3": 1.5,
+    "p_fg3": 0.4751
+   },
+   {
     "n": "Pascal Siakam",
     "t": "IND",
     "pts": 23.1,
@@ -35263,6 +35520,21 @@
     "p_pts": 0.4793,
     "line_fg3": 1.5,
     "p_fg3": 0.4751
+   },
+   {
+    "n": "Deni Avdija",
+    "t": "POR",
+    "pts": 23.0,
+    "sd": 8.5,
+    "g": 0,
+    "mp": null,
+    "ppm": null,
+    "fg3": 2.2,
+    "fg3g": 18,
+    "line_pts": 23.5,
+    "p_pts": 0.4781,
+    "line_fg3": 2.5,
+    "p_fg3": 0.3773
    },
    {
     "n": "Keyonte George",
@@ -35325,6 +35597,21 @@
     "p_fg3": 0.4816
    },
    {
+    "n": "Alperen Sengun",
+    "t": "HOU",
+    "pts": 22.4,
+    "sd": 7.5,
+    "g": 19,
+    "mp": 33.2,
+    "ppm": 0.68,
+    "fg3": 1.05,
+    "fg3g": 19,
+    "line_pts": 22.5,
+    "p_pts": 0.4945,
+    "line_fg3": 1.5,
+    "p_fg3": 0.2836
+   },
+   {
     "n": "Bam Adebayo",
     "t": "MIA",
     "pts": 20.7,
@@ -35353,6 +35640,21 @@
     "p_pts": 0.4871,
     "line_fg3": 2.5,
     "p_fg3": 0.3233
+   },
+   {
+    "n": "Scottie Barnes",
+    "t": "TOR",
+    "pts": 20.9,
+    "sd": 7.9,
+    "g": 0,
+    "mp": null,
+    "ppm": null,
+    "fg3": 1.1,
+    "fg3g": 14,
+    "line_pts": 20.5,
+    "p_pts": 0.5208,
+    "line_fg3": 1.5,
+    "p_fg3": 0.301
    },
    {
     "n": "Jalen Johnson",
@@ -35415,6 +35717,21 @@
     "p_fg3": 0.5663
    },
    {
+    "n": "Ja Morant",
+    "t": "POR",
+    "pts": 18.7,
+    "sd": 7.2,
+    "g": 0,
+    "mp": null,
+    "ppm": null,
+    "fg3": 1.6,
+    "fg3g": 5,
+    "line_pts": 18.5,
+    "p_pts": 0.5106,
+    "line_fg3": 1.5,
+    "p_fg3": 0.4751
+   },
+   {
     "n": "Brandon Ingram",
     "t": "LAC",
     "pts": 18.6,
@@ -35445,6 +35762,21 @@
     "p_fg3": 0.3776
    },
    {
+    "n": "Amen Thompson",
+    "t": "HOU",
+    "pts": 18.0,
+    "sd": 7.0,
+    "g": 0,
+    "mp": null,
+    "ppm": null,
+    "fg3": 0.4,
+    "fg3g": 20,
+    "line_pts": 18.5,
+    "p_pts": 0.4725,
+    "line_fg3": 0.5,
+    "p_fg3": 0.3297
+   },
+   {
     "n": "Matas Buzelis",
     "t": "CHI",
     "pts": 17.3,
@@ -35460,6 +35792,21 @@
     "p_fg3": 0.3504
    },
    {
+    "n": "Ayo Dosunmu",
+    "t": "MIN",
+    "pts": 17.2,
+    "sd": 6.8,
+    "g": 0,
+    "mp": null,
+    "ppm": null,
+    "fg3": 2.4,
+    "fg3g": 21,
+    "line_pts": 17.5,
+    "p_pts": 0.48,
+    "line_fg3": 2.5,
+    "p_fg3": 0.4303
+   },
+   {
     "n": "Brandin Podziemski",
     "t": "GSW",
     "pts": 16.8,
@@ -35471,6 +35818,36 @@
     "fg3g": 18,
     "line_pts": 16.5,
     "p_pts": 0.5173,
+    "line_fg3": 2.5,
+    "p_fg3": 0.5064
+   },
+   {
+    "n": "Jaden McDaniels",
+    "t": "MIN",
+    "pts": 16.7,
+    "sd": 6.7,
+    "g": 0,
+    "mp": null,
+    "ppm": null,
+    "fg3": 1.6,
+    "fg3g": 21,
+    "line_pts": 16.5,
+    "p_pts": 0.5095,
+    "line_fg3": 1.5,
+    "p_fg3": 0.4751
+   },
+   {
+    "n": "Immanuel Quickley",
+    "t": "TOR",
+    "pts": 16.4,
+    "sd": 6.6,
+    "g": 0,
+    "mp": null,
+    "ppm": null,
+    "fg3": 2.7,
+    "fg3g": 17,
+    "line_pts": 16.5,
+    "p_pts": 0.4939,
     "line_fg3": 2.5,
     "p_fg3": 0.5064
    },
@@ -35503,6 +35880,21 @@
     "p_pts": 0.4878,
     "line_fg3": 1.5,
     "p_fg3": 0.5372
+   },
+   {
+    "n": "Jabari Smith Jr.",
+    "t": "HOU",
+    "pts": 16.2,
+    "sd": 6.5,
+    "g": 0,
+    "mp": null,
+    "ppm": null,
+    "fg3": 2.4,
+    "fg3g": 21,
+    "line_pts": 16.5,
+    "p_pts": 0.4807,
+    "line_fg3": 2.5,
+    "p_fg3": 0.4303
    },
    {
     "n": "Jalen Green",
@@ -35597,167 +35989,17 @@
    {
     "n": "Jarrett Allen",
     "t": "CLE",
-    "pts": 15.4,
+    "pts": 14.6,
     "sd": 6.1,
     "g": 17,
-    "mp": 33.2,
-    "ppm": 0.46,
+    "mp": 30.8,
+    "ppm": 0.47,
     "fg3": 0.18,
     "fg3g": 17,
-    "line_pts": 15.5,
-    "p_pts": 0.4908,
+    "line_pts": 14.5,
+    "p_pts": 0.5073,
     "line_fg3": 0.5,
     "p_fg3": 0.1618
-   },
-   {
-    "n": "Miles Bridges",
-    "t": "PHX",
-    "pts": 14.1,
-    "sd": 6.0,
-    "g": 0,
-    "mp": null,
-    "ppm": null,
-    "fg3": 1.6,
-    "fg3g": 19,
-    "line_pts": 14.5,
-    "p_pts": 0.4737,
-    "line_fg3": 1.5,
-    "p_fg3": 0.4751
-   },
-   {
-    "n": "Davion Mitchell",
-    "t": "MIA",
-    "pts": 13.7,
-    "sd": 5.8,
-    "g": 0,
-    "mp": null,
-    "ppm": null,
-    "fg3": 2.3,
-    "fg3g": 19,
-    "line_pts": 13.5,
-    "p_pts": 0.5137,
-    "line_fg3": 2.5,
-    "p_fg3": 0.404
-   },
-   {
-    "n": "Klay Thompson",
-    "t": "MIA",
-    "pts": 13.5,
-    "sd": 5.8,
-    "g": 0,
-    "mp": null,
-    "ppm": null,
-    "fg3": 3.7,
-    "fg3g": 18,
-    "line_pts": 13.5,
-    "p_pts": 0.5011,
-    "line_fg3": 3.5,
-    "p_fg3": 0.5058
-   },
-   {
-    "n": "Onyeka Okongwu",
-    "t": "ATL",
-    "pts": 14.3,
-    "sd": 6.9,
-    "g": 19,
-    "mp": 32.0,
-    "ppm": 0.45,
-    "fg3": 1.74,
-    "fg3g": 19,
-    "line_pts": 14.5,
-    "p_pts": 0.49,
-    "line_fg3": 1.5,
-    "p_fg3": 0.5181
-   },
-   {
-    "n": "Rui Hachimura",
-    "t": "LAC",
-    "pts": 13.2,
-    "sd": 5.7,
-    "g": 0,
-    "mp": null,
-    "ppm": null,
-    "fg3": 2.3,
-    "fg3g": 17,
-    "line_pts": 13.5,
-    "p_pts": 0.4807,
-    "line_fg3": 2.5,
-    "p_fg3": 0.404
-   },
-   {
-    "n": "Brook Lopez",
-    "t": "LAC",
-    "pts": 13.0,
-    "sd": 5.7,
-    "g": 0,
-    "mp": null,
-    "ppm": null,
-    "fg3": 1.7,
-    "fg3g": 19,
-    "line_pts": 13.5,
-    "p_pts": 0.4679,
-    "line_fg3": 1.5,
-    "p_fg3": 0.5068
-   },
-   {
-    "n": "Aaron Nesmith",
-    "t": "IND",
-    "pts": 12.5,
-    "sd": 5.5,
-    "g": 0,
-    "mp": null,
-    "ppm": null,
-    "fg3": 1.4,
-    "fg3g": 17,
-    "line_pts": 12.5,
-    "p_pts": 0.5002,
-    "line_fg3": 1.5,
-    "p_fg3": 0.4082
-   },
-   {
-    "n": "Jaylen Wells",
-    "t": "MEM",
-    "pts": 12.5,
-    "sd": 5.5,
-    "g": 0,
-    "mp": null,
-    "ppm": null,
-    "fg3": 2.0,
-    "fg3g": 21,
-    "line_pts": 12.5,
-    "p_pts": 0.5,
-    "line_fg3": 2.5,
-    "p_fg3": 0.3233
-   },
-   {
-    "n": "Pelle Larsson",
-    "t": "MIA",
-    "pts": 12.4,
-    "sd": 5.5,
-    "g": 0,
-    "mp": null,
-    "ppm": null,
-    "fg3": 1.4,
-    "fg3g": 16,
-    "line_pts": 12.5,
-    "p_pts": 0.4937,
-    "line_fg3": 1.5,
-    "p_fg3": 0.4082
-   },
-   {
-    "n": "Josh Giddey",
-    "t": "CHI",
-    "pts": 10.9,
-    "sd": 5.8,
-    "g": 18,
-    "mp": 29.6,
-    "ppm": 0.37,
-    "fg3": 1.06,
-    "fg3g": 18,
-    "line_pts": 10.5,
-    "p_pts": 0.5241,
-    "line_fg3": 1.5,
-    "p_fg3": 0.2847
    }
   ]
  }

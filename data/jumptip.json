@@ -1,30 +1,30 @@
 {
  "games": {
   "ATL": 11,
-  "HOU": 9,
+  "HOU": 10,
   "GSW": 11,
   "DEN": 10,
-  "WAS": 9,
-  "CHA": 10,
+  "WAS": 10,
+  "CHA": 11,
   "DET": 11,
-  "NOP": 13,
+  "NOP": 14,
   "MIN": 12,
-  "LAL": 18,
+  "LAL": 19,
   "LAC": 7,
-  "OKC": 12,
-  "DAL": 14,
+  "OKC": 13,
+  "DAL": 15,
   "ORL": 13,
   "TOR": 14,
-  "SAS": 11,
+  "SAS": 12,
   "CLE": 12,
   "MEM": 10,
   "POR": 13,
-  "SAC": 12,
-  "BKN": 12,
+  "SAC": 13,
+  "BKN": 13,
   "NYK": 9,
   "PHI": 11,
-  "MIL": 13,
-  "BOS": 10,
+  "MIL": 14,
+  "BOS": 11,
   "PHX": 7,
   "IND": 9,
   "MIA": 9,
@@ -35,7 +35,7 @@
    "onyeka okongwu": 11
   },
   "HOU": {
-   "alperen sengun": 8,
+   "alperen sengun": 9,
    "clint capela": 1
   },
   "GSW": {
@@ -47,11 +47,11 @@
    "nikola jokic": 10
   },
   "WAS": {
-   "anthony davis": 8,
+   "anthony davis": 9,
    "alex sarr": 1
   },
   "CHA": {
-   "moussa diabate": 7,
+   "moussa diabate": 8,
    "ryan kalkbrenner": 3
   },
   "DET": {
@@ -60,7 +60,7 @@
    "john collins": 5
   },
   "NOP": {
-   "deandre jordan": 2,
+   "deandre jordan": 3,
    "karlo matkovic": 6,
    "yves missi": 5
   },
@@ -69,7 +69,7 @@
    "joan beringer": 1
   },
   "LAL": {
-   "walker kessler": 11,
+   "walker kessler": 12,
    "jaxson hayes": 7
   },
   "LAC": {
@@ -78,11 +78,11 @@
    "john collins": 1
   },
   "OKC": {
-   "isaiah hartenstein": 7,
+   "isaiah hartenstein": 8,
    "aday mara": 5
   },
   "DAL": {
-   "daniel gafford": 14
+   "daniel gafford": 15
   },
   "ORL": {
    "wendell carter": 13
@@ -93,7 +93,8 @@
    "collin murray-boyles": 4
   },
   "SAS": {
-   "victor wembanyama": 11
+   "victor wembanyama": 11,
+   "luke kornet": 1
   },
   "CLE": {
    "jarrett allen": 9,
@@ -107,11 +108,11 @@
    "donovan clingan": 13
   },
   "SAC": {
-   "domantas sabonis": 10,
+   "domantas sabonis": 11,
    "dylan cardwell": 2
   },
   "BKN": {
-   "dayron sharpe": 12
+   "dayron sharpe": 13
   },
   "NYK": {
    "karl-anthony towns": 8,
@@ -123,10 +124,11 @@
   },
   "MIL": {
    "myles turner": 11,
-   "jericho sims": 2
+   "jericho sims": 2,
+   "kelel ware": 1
   },
   "BOS": {
-   "neemias queta": 9,
+   "neemias queta": 10,
    "luka garza": 1
   },
   "PHX": {
@@ -147,7 +149,7 @@
  },
  "wins": {
   "HOU": {
-   "alperen sengun": 3
+   "alperen sengun": 4
   },
   "DEN": {
    "nikola jokic": 6
@@ -188,14 +190,14 @@
    "dylan cardwell": 1
   },
   "CHA": {
-   "moussa diabate": 4,
+   "moussa diabate": 5,
    "ryan kalkbrenner": 1
   },
   "BKN": {
-   "dayron sharpe": 7
+   "dayron sharpe": 8
   },
   "DAL": {
-   "daniel gafford": 6
+   "daniel gafford": 7
   },
   "GSW": {
    "draymond green": 2,
@@ -216,7 +218,7 @@
   },
   "NOP": {
    "karlo matkovic": 3,
-   "deandre jordan": 1
+   "deandre jordan": 2
   },
   "PHX": {
    "khaman maluach": 1,
@@ -230,7 +232,8 @@
   },
   "MIL": {
    "myles turner": 5,
-   "jericho sims": 1
+   "jericho sims": 1,
+   "kelel ware": 1
   },
   "IND": {
    "ivica zubac": 4
@@ -455,6 +458,13 @@
   "2026-11-28:IND@CHI",
   "2026-11-28:OKC@MIL",
   "2026-11-28:ORL@WAS",
-  "2026-11-28:PHI@HOU"
+  "2026-11-28:PHI@HOU",
+  "2026-11-30:BOS@DAL",
+  "2026-11-30:DEN@DET",
+  "2026-11-30:LAL@HOU",
+  "2026-11-30:NOP@SAC",
+  "2026-11-30:OKC@BKN",
+  "2026-11-30:SAS@MIL",
+  "2026-11-30:WAS@CHA"
  ]
 }

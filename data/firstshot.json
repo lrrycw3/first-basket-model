@@ -1,34 +1,34 @@
 {
  "games": {
   "ATL": 11,
-  "BOS": 11,
+  "BOS": 12,
   "CHI": 8,
   "MIA": 9,
-  "DAL": 12,
-  "DEN": 9,
+  "DAL": 13,
+  "DEN": 10,
   "GSW": 10,
   "IND": 12,
-  "MIL": 12,
+  "MIL": 13,
   "MEM": 12,
   "CLE": 13,
   "MIN": 12,
-  "OKC": 12,
-  "WAS": 10,
+  "OKC": 13,
+  "WAS": 11,
   "CHA": 11,
-  "DET": 8,
-  "NOP": 13,
+  "DET": 9,
+  "NOP": 14,
   "HOU": 10,
-  "LAL": 12,
+  "LAL": 13,
   "LAC": 8,
   "NYK": 9,
   "ORL": 11,
   "TOR": 12,
   "PHI": 12,
-  "SAS": 11,
+  "SAS": 12,
   "POR": 11,
-  "SAC": 9,
+  "SAC": 10,
   "PHX": 6,
-  "BKN": 9,
+  "BKN": 10,
   "UTA": 8
  },
  "c": {
@@ -44,7 +44,7 @@
    "jayson tatum": 3,
    "baylor scheierman": 1,
    "sam hauser": 1,
-   "derrick white": 1,
+   "derrick white": 2,
    "jordan walsh": 1
   },
   "CHI": {
@@ -60,7 +60,7 @@
    "myron gardner": 1
   },
   "DAL": {
-   "kyrie irving": 2,
+   "kyrie irving": 3,
    "cooper flagg": 8,
    "daniel gafford": 1,
    "caleb martin": 1
@@ -69,7 +69,8 @@
    "nikola jokic": 5,
    "jamal murray": 2,
    "christian braun": 1,
-   "aaron gordon": 1
+   "aaron gordon": 1,
+   "ryan nembhard": 1
   },
   "GSW": {
    "brandin podziemski": 4,
@@ -89,7 +90,7 @@
    "ivica zubac": 1
   },
   "MIL": {
-   "tyler herro": 3,
+   "tyler herro": 4,
    "myles turner": 2,
    "jaime jaquez": 1,
    "brayden burries": 3,
@@ -124,13 +125,14 @@
    "isaiah hartenstein": 2,
    "kenrich williams": 2,
    "jared mccain": 3,
-   "aday mara": 2
+   "aday mara": 2,
+   "bennett stirtz": 1
   },
   "WAS": {
    "anthony davis": 4,
    "alex sarr": 2,
    "aj dybantsa": 2,
-   "trae young": 2
+   "trae young": 3
   },
   "CHA": {
    "naz reid": 5,
@@ -141,7 +143,7 @@
    "grant williams": 1
   },
   "DET": {
-   "john collins": 1,
+   "john collins": 2,
    "cade cunningham": 2,
    "duncan robinson": 2,
    "daniss jenkins": 2,
@@ -152,7 +154,7 @@
    "karlo matkovic": 1,
    "herbert jones": 2,
    "trey murphy": 2,
-   "jeremiah fears": 4,
+   "jeremiah fears": 5,
    "zion williamson": 1,
    "saddiq bey": 1
   },
@@ -163,7 +165,7 @@
   },
   "LAL": {
    "matisse thybulle": 2,
-   "luka doncic": 6,
+   "luka doncic": 7,
    "austin reaves": 3,
    "ziaire williams": 1
   },
@@ -202,7 +204,7 @@
    "jaylen brown": 1
   },
   "SAS": {
-   "deaaron fox": 3,
+   "deaaron fox": 4,
    "victor wembanyama": 2,
    "devin vassell": 3,
    "stephon castle": 3
@@ -218,7 +220,7 @@
   "SAC": {
    "deandre hunter": 2,
    "zach lavine": 1,
-   "precious achiuwa": 2,
+   "precious achiuwa": 3,
    "domantas sabonis": 3,
    "darius acuff": 1
   },
@@ -231,7 +233,7 @@
    "michael porter": 3,
    "dayron sharpe": 2,
    "nolan traore": 3,
-   "julius randle": 1
+   "julius randle": 2
   },
   "UTA": {
    "jaxson hayes": 1,
@@ -416,7 +418,14 @@
   "2026-11-18:PHI@ORL",
   "2026-11-18:PHX@SAC",
   "2026-11-18:UTA@LAL",
-  "2026-11-18:WAS@TOR"
+  "2026-11-18:WAS@TOR",
+  "2026-11-30:BOS@DAL",
+  "2026-11-30:DEN@DET",
+  "2026-11-30:LAL@HOU",
+  "2026-11-30:NOP@SAC",
+  "2026-11-30:OKC@BKN",
+  "2026-11-30:SAS@MIL",
+  "2026-11-30:WAS@CHA"
  ],
  "events": [
   {
@@ -1993,6 +2002,66 @@
    "d": "2026-11-14",
    "t": "MIN",
    "p": "lamelo ball"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "DAL",
+   "p": "kyrie irving"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "BOS",
+   "p": "derrick white"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "DEN",
+   "p": "ryan nembhard"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "DET",
+   "p": "john collins"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "LAL",
+   "p": "luka doncic"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "NOP",
+   "p": "jeremiah fears"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "SAC",
+   "p": "precious achiuwa"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "BKN",
+   "p": "julius randle"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "OKC",
+   "p": "bennett stirtz"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "MIL",
+   "p": "tyler herro"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "SAS",
+   "p": "deaaron fox"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "WAS",
+   "p": "trae young"
   }
  ]
 }
