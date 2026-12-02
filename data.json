@@ -19,7 +19,7 @@
   ],
   "_src": "NBA.com 2025-26 post-All-Star per game",
   "players": {
-   "Luka Don\u010di\u0107": [
+   "Luka Dončić": [
     "LAL",
     22,
     11.6,
@@ -99,7 +99,7 @@
     5.7,
     5.4
    ],
-   "Nikola Joki\u0107": [
+   "Nikola Jokić": [
     "DEN",
     26,
     9.7,
@@ -667,7 +667,7 @@
     9.5,
     1.8
    ],
-   "Kristaps Porzi\u0146\u0123is": [
+   "Kristaps Porziņģis": [
     "GSW",
     15,
     5.1,
@@ -2075,7 +2075,7 @@
     2.6,
     1.4
    ],
-   "Nikola Vu\u010devi\u0107": [
+   "Nikola Vučević": [
     "BOS",
     13,
     3.5,
@@ -2243,7 +2243,7 @@
     7.7,
     1.3
    ],
-   "Dennis Schr\u00f6der": [
+   "Dennis Schröder": [
     "CLE",
     26,
     2.8,
@@ -2467,7 +2467,7 @@
     5.0,
     1.6
    ],
-   "Karlo Matkovi\u0107": [
+   "Karlo Matković": [
     "NOP",
     19,
     2.8,
@@ -2539,7 +2539,7 @@
     4.4,
     2.8
    ],
-   "Yanic Konan Niederh\u00e4user": [
+   "Yanic Konan Niederhäuser": [
     "LAC",
     7,
     2.3,
@@ -2563,7 +2563,7 @@
     8.0,
     0.8
    ],
-   "Moussa Diabat\u00e9": [
+   "Moussa Diabaté": [
     "CHA",
     23,
     3.0,
@@ -2619,7 +2619,7 @@
     8.5,
     0.7
    ],
-   "Kasparas Jaku\u010dionis": [
+   "Kasparas Jakučionis": [
     "MIA",
     24,
     2.1,
@@ -2627,7 +2627,7 @@
     2.8,
     2.8
    ],
-   "Bogdan Bogdanovi\u0107": [
+   "Bogdan Bogdanović": [
     "LAC",
     6,
     2.3,
@@ -2699,7 +2699,7 @@
     1.6,
     1.1
    ],
-   "Egor D\u00ebmin": [
+   "Egor Dëmin": [
     "BKN",
     6,
     2.3,
@@ -2859,7 +2859,7 @@
     2.1,
     0.9
    ],
-   "V\u00edt Krej\u010d\u00ed": [
+   "Vít Krejčí": [
     "POR",
     13,
     2.1,
@@ -2995,7 +2995,7 @@
     3.1,
     1.2
    ],
-   "Nikola Topi\u0107": [
+   "Nikola Topić": [
     "OKC",
     9,
     2.3,
@@ -3323,7 +3323,7 @@
     2.9,
     0.9
    ],
-   "Tidjane Sala\u00fcn": [
+   "Tidjane Salaün": [
     "CHA",
     5,
     1.4,
@@ -3347,7 +3347,7 @@
     0.8,
     1.3
    ],
-   "Hugo Gonz\u00e1lez": [
+   "Hugo González": [
     "BOS",
     25,
     1.7,
@@ -3427,7 +3427,7 @@
     0.7,
     0.9
    ],
-   "Pac\u00f4me Dadiet": [
+   "Pacôme Dadiet": [
     "NYK",
     9,
     1.4,
@@ -3899,7 +3899,7 @@
     1.0,
     0.0
    ],
-   "Nikola Jovi\u0107": [
+   "Nikola Jović": [
     "MIA",
     3,
     0.7,
@@ -4075,7 +4075,7 @@
     1.3,
     0.2
    ],
-   "Chris Ma\u00f1on": [
+   "Chris Mañon": [
     "LAL",
     4,
     0.5,
@@ -6662,7 +6662,7 @@
     "Julius Randle": 10,
     "Day'Ron Sharpe": 10,
     "Terance Mann": 6,
-    "Egor D\u00ebmin": 8,
+    "Egor Dëmin": 8,
     "Mikel Brown Jr.": 13
    },
    "BOS": {
@@ -6824,7 +6824,7 @@
     "Herbert Jones": 11,
     "Trey Murphy": 9,
     "Zion Williamson": 12,
-    "Karlo Matkovi\u0107": 9,
+    "Karlo Matković": 9,
     "Saddiq Bey": 14,
     "Yves Missi": 15
    },
@@ -6917,7 +6917,7 @@
     "Isaiah Collier": 7,
     "Josh Green": 13,
     "Mo Bamba": 12,
-    "Jusuf Nurki\u0107": 18
+    "Jusuf Nurkić": 18
    },
    "WAS": {
     "Trae Young": 14,
@@ -6930,7 +6930,7 @@
  },
  "slate": {
   "date": "2026-12-01",
-  "note": "8 games \u00b7 post-All-Star '25-26 + '26-27 blend, first-basket history, first-shot tendency, Covers lines, tip records",
+  "note": "8 games · post-All-Star '25-26 + '26-27 blend, first-basket history, first-shot tendency, Covers lines, tip records",
   "games": [
    {
     "away": "ATL",
@@ -7386,7 +7386,7 @@
     "awayTip": 63.8,
     "awayRate": 44.1,
     "homeRate": 45.9,
-    "tipNote": "Jusuf Nurki\u0107 vs Charles Bassey",
+    "tipNote": "Jusuf Nurkić vs Charles Bassey",
     "line": "GSW -4.5, total 215.5",
     "time": "22:00",
     "players": [
@@ -7411,7 +7411,7 @@
       "sh": 26.8
      },
      {
-      "n": "Jusuf Nurki\u0107",
+      "n": "Jusuf Nurkić",
       "s": "away",
       "sh": 16.6
      },
@@ -7535,7 +7535,7 @@
     "p_cop": 0.4476
    },
    {
-    "n": "Jusuf Nurki\u0107",
+    "n": "Jusuf Nurkić",
     "t": "UTA",
     "pts": 10.5,
     "reb": 9.4,
@@ -10799,7 +10799,7 @@
         0.0692
        ],
        [
-        "Karlo Matkovi\u0107",
+        "Karlo Matković",
         "NOP",
         0.0588
        ],
@@ -11978,12 +11978,12 @@
         0.0661
        ],
        [
-        "Karlo Matkovi\u0107",
+        "Karlo Matković",
         "NOP",
         0.0651
        ],
        [
-        "Egor D\u00ebmin",
+        "Egor Dëmin",
         "BKN",
         0.0563
        ],
@@ -12128,7 +12128,7 @@
         0.1385
        ],
        [
-        "Nikola Joki\u0107",
+        "Nikola Jokić",
         "DEN",
         0.1306
        ],
@@ -12243,7 +12243,7 @@
       "pa": 0.5723,
       "p": [
        [
-        "Luka Don\u010di\u0107",
+        "Luka Dončić",
         "LAL",
         0.214
        ],
@@ -12541,7 +12541,7 @@
     ],
     "dd": [
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "p": 0.925,
       "pts": 25.0,
@@ -12639,7 +12639,7 @@
       }
      },
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "p": 0.455,
       "pts": 36.5,
@@ -12920,7 +12920,7 @@
         0.0987
        ],
        [
-        "Moussa Diabat\u00e9",
+        "Moussa Diabaté",
         "CHA",
         0.0855
        ],
@@ -13264,7 +13264,7 @@
       }
      },
      {
-      "n": "Moussa Diabat\u00e9",
+      "n": "Moussa Diabaté",
       "t": "CHA",
       "p": 0.1413,
       "pts": 7.8,
@@ -15014,7 +15014,7 @@
         0.0723
        ],
        [
-        "Egor D\u00ebmin",
+        "Egor Dëmin",
         "BKN",
         0.0659
        ],
@@ -15039,7 +15039,7 @@
       "pa": 0.445,
       "p": [
        [
-        "Nikola Joki\u0107",
+        "Nikola Jokić",
         "DEN",
         0.1641
        ],
@@ -15157,7 +15157,7 @@
     ],
     "dd": [
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "p": 0.9137,
       "pts": 25.1,
@@ -15592,7 +15592,7 @@
       }
      },
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "mkt": "pts",
       "line": 23.5,
@@ -15603,7 +15603,7 @@
       }
      },
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "mkt": "fg3",
       "line": 1.5,
@@ -16387,7 +16387,7 @@
       "pa": 0.4705,
       "p": [
        [
-        "Luka Don\u010di\u0107",
+        "Luka Dončić",
         "LAL",
         0.2456
        ],
@@ -16407,7 +16407,7 @@
         0.098
        ],
        [
-        "Moussa Diabat\u00e9",
+        "Moussa Diabaté",
         "CHA",
         0.0827
        ],
@@ -16741,7 +16741,7 @@
       }
      },
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "p": 0.2769,
       "pts": 36.6,
@@ -16834,7 +16834,7 @@
       }
      },
      {
-      "n": "Moussa Diabat\u00e9",
+      "n": "Moussa Diabaté",
       "t": "CHA",
       "p": 0.0954,
       "pts": 7.9,
@@ -17032,7 +17032,7 @@
     ],
     "props": [
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "mkt": "pts",
       "line": 39.5,
@@ -17043,7 +17043,7 @@
       }
      },
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "mkt": "fg3",
       "line": 5.5,
@@ -17953,7 +17953,7 @@
       "pa": 0.4752,
       "p": [
        [
-        "Nikola Joki\u0107",
+        "Nikola Jokić",
         "DEN",
         0.1502
        ],
@@ -18043,7 +18043,7 @@
         0.0785
        ],
        [
-        "Egor D\u00ebmin",
+        "Egor Dëmin",
         "BKN",
         0.0725
        ],
@@ -18493,7 +18493,7 @@
       "pa": 0.4042,
       "p": [
        [
-        "Luka Don\u010di\u0107",
+        "Luka Dončić",
         "LAL",
         0.257
        ],
@@ -18611,7 +18611,7 @@
     ],
     "dd": [
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "p": 0.8637,
       "pts": 25.3,
@@ -18746,7 +18746,7 @@
       }
      },
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "p": 0.402,
       "pts": 36.6,
@@ -18958,7 +18958,7 @@
     ],
     "props": [
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "mkt": "pts",
       "line": 36.5,
@@ -18969,7 +18969,7 @@
       }
      },
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "mkt": "fg3",
       "line": 5.5,
@@ -19106,7 +19106,7 @@
       }
      },
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "mkt": "pts",
       "line": 24.5,
@@ -19117,7 +19117,7 @@
       }
      },
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "mkt": "fg3",
       "line": 1.5,
@@ -21422,7 +21422,7 @@
         0.0485
        ],
        [
-        "Hugo Gonz\u00e1lez",
+        "Hugo González",
         "BOS",
         0.0359
        ]
@@ -21669,7 +21669,7 @@
       "act": null
      },
      {
-      "n": "Hugo Gonz\u00e1lez",
+      "n": "Hugo González",
       "t": "BOS",
       "p": 0.0,
       "p_cop": 0.0003,
@@ -21979,7 +21979,7 @@
       "act": null
      },
      {
-      "n": "Hugo Gonz\u00e1lez",
+      "n": "Hugo González",
       "t": "BOS",
       "mkt": "pts",
       "line": 4.5,
@@ -21987,7 +21987,7 @@
       "act": null
      },
      {
-      "n": "Hugo Gonz\u00e1lez",
+      "n": "Hugo González",
       "t": "BOS",
       "mkt": "fg3",
       "line": 0.5,
@@ -22049,7 +22049,7 @@
         0.0568
        ],
        [
-        "Hugo Gonz\u00e1lez",
+        "Hugo González",
         "BOS",
         0.0303
        ]
@@ -22064,7 +22064,7 @@
       "pa": 0.4168,
       "p": [
        [
-        "Nikola Joki\u0107",
+        "Nikola Jokić",
         "DEN",
         0.1864
        ],
@@ -22182,7 +22182,7 @@
     ],
     "dd": [
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "p": 0.9577,
       "p_cop": 0.9298,
@@ -22554,7 +22554,7 @@
     ],
     "props": [
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "mkt": "pts",
       "line": 26.5,
@@ -22565,7 +22565,7 @@
       }
      },
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "mkt": "fg3",
       "line": 1.5,
@@ -23175,7 +23175,7 @@
       }
      },
      {
-      "n": "Hugo Gonz\u00e1lez",
+      "n": "Hugo González",
       "t": "BOS",
       "mkt": "pts",
       "line": 4.5,
@@ -23186,7 +23186,7 @@
       }
      },
      {
-      "n": "Hugo Gonz\u00e1lez",
+      "n": "Hugo González",
       "t": "BOS",
       "mkt": "fg3",
       "line": 0.5,
@@ -24371,7 +24371,7 @@
         0.0384
        ],
        [
-        "Hugo Gonz\u00e1lez",
+        "Hugo González",
         "BOS",
         0.0231
        ]
@@ -24388,7 +24388,7 @@
         0.1892
        ],
        [
-        "Nikola Joki\u0107",
+        "Nikola Jokić",
         "DEN",
         0.1543
        ],
@@ -24497,7 +24497,7 @@
       "pa": 0.6148,
       "p": [
        [
-        "Luka Don\u010di\u0107",
+        "Luka Dončić",
         "LAL",
         0.2703
        ],
@@ -24817,7 +24817,7 @@
         0.0826
        ],
        [
-        "Jusuf Nurki\u0107",
+        "Jusuf Nurkić",
         "UTA",
         0.0631
        ],
@@ -24837,7 +24837,7 @@
     ],
     "dd": [
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "p": 0.8382,
       "p_cop": 0.7993,
@@ -24927,7 +24927,7 @@
       "act": null
      },
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "p": 0.4277,
       "p_cop": 0.4248,
@@ -24947,7 +24947,7 @@
       "act": null
      },
      {
-      "n": "Jusuf Nurki\u0107",
+      "n": "Jusuf Nurkić",
       "t": "UTA",
       "p": 0.3136,
       "p_cop": 0.3223,
@@ -25089,7 +25089,7 @@
     ],
     "props": [
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "mkt": "pts",
       "line": 37.5,
@@ -25097,7 +25097,7 @@
       "act": null
      },
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "mkt": "fg3",
       "line": 4.5,
@@ -25185,7 +25185,7 @@
       "act": null
      },
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "mkt": "pts",
       "line": 24.5,
@@ -25193,7 +25193,7 @@
       "act": null
      },
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "mkt": "fg3",
       "line": 1.5,
@@ -26167,7 +26167,7 @@
         0.0688
        ],
        [
-        "Jusuf Nurki\u0107",
+        "Jusuf Nurkić",
         "UTA",
         0.0643
        ],
@@ -26272,7 +26272,7 @@
       "act": null
      },
      {
-      "n": "Jusuf Nurki\u0107",
+      "n": "Jusuf Nurkić",
       "t": "UTA",
       "p": 0.286,
       "p_cop": 0.2997,
@@ -27088,137 +27088,136 @@
   ]
  },
  "nfl": {
-  "week": 12,
+  "week": 13,
   "season": 2026,
-  "as_of": "2026-11-29",
-  "poff": 0.9815,
-  "note": "Week 12 First TD \u2014 team first-TD rates from 2026 nflverse PBP (shrinkage r=(c+5)/(n+10)), log5 team prob plus fitted home-field shift (+0.467 logit), player shares 0.5*TD share + 0.5*usage share (usage = 0.5*red-zone share + 0.5*first-4-drive share, shrunk toward red-zone share, K=20 touches), history blend K=20. Lines: ESPN/DraftKings. Poff (first TD offensive) = 0.9815.",
+  "as_of": "2026-12-02",
+  "poff": 0.9775,
+  "note": "Week 13 First TD — team first-TD prob blends the raw-rate log5 (weight 0.3) with a matchup race from offensive TDs/drive x opponent defensive TDs allowed/drive x red-zone efficiency (rz_exp=1.0), plus 0.15 weight on the spread-implied prob when a line is available, then the fitted home-field shift (+0.467 logit). Player shares 0.5*TD share + 0.5*usage share (usage = 0.335*red-zone value share + 0.335*first-4-drive share + 0.33*drive-1 share, opponent position multipliers gamma=0.0), history blend K=20. Lines: ESPN/DraftKings. Poff (first TD offensive) = 0.9775.",
   "games": [
    {
-    "away": "GB",
+    "away": "KC",
     "home": "LA",
-    "date": "2026-11-25",
-    "time": "8:00 PM",
-    "awayFirstTD": 38.5,
-    "line": "LA -2.5, total 43.5",
+    "date": "2026-12-03",
+    "time": "8:15 PM",
+    "awayFirstTD": 40.1,
+    "line": "KC -2.5, total 42.5",
     "players": [
      {
-      "n": "Christian Watson",
+      "n": "Kenneth Walker III",
       "s": "away",
-      "pos": "WR",
-      "sh": 22.7,
-      "td": 7,
-      "g": 10,
+      "pos": "RB",
+      "td": 11,
+      "g": 8,
       "c": 3,
-      "trials": 10,
-      "d1": 5,
-      "d4": 31,
-      "rz10": 1,
-      "rz5": 3,
-      "gtg": 3,
-      "qb_gl": 0
+      "trials": 8,
+      "d1": 26,
+      "d4": 79,
+      "rz10": 10,
+      "rz5": 17,
+      "gtg": 26,
+      "qb_gl": 0,
+      "sh": 37.2
      },
      {
-      "n": "Matthew Golden",
-      "s": "away",
-      "pos": "WR",
-      "sh": 17.9,
-      "td": 5,
-      "g": 10,
-      "c": 2,
-      "trials": 10,
-      "d1": 10,
-      "d4": 34,
-      "rz10": 3,
-      "rz5": 3,
-      "gtg": 4,
-      "qb_gl": 0
-     },
-     {
-      "n": "MarShawn Lloyd",
+      "n": "Emmett Johnson",
       "s": "away",
       "pos": "RB",
-      "sh": 13.3,
-      "td": 3,
-      "g": 9,
+      "td": 6,
+      "g": 11,
       "c": 1,
-      "trials": 9,
-      "d1": 9,
-      "d4": 42,
-      "rz10": 6,
-      "rz5": 3,
-      "gtg": 7,
-      "qb_gl": 0
+      "trials": 11,
+      "d1": 16,
+      "d4": 45,
+      "rz10": 3,
+      "rz5": 2,
+      "gtg": 2,
+      "qb_gl": 0,
+      "sh": 14.4
      },
      {
-      "n": "Josh Jacobs (Q)",
-      "s": "away",
-      "pos": "RB",
-      "sh": 11.0,
-      "td": 3,
-      "g": 3,
-      "c": 0,
-      "trials": 3,
-      "d1": 3,
-      "d4": 18,
-      "rz10": 4,
-      "rz5": 5,
-      "gtg": 8,
-      "qb_gl": 0
-     },
-     {
-      "n": "Tucker Kraft",
+      "n": "Travis Kelce",
       "s": "away",
       "pos": "TE",
-      "sh": 11.0,
-      "td": 3,
-      "g": 10,
+      "td": 5,
+      "g": 11,
       "c": 1,
-      "trials": 10,
-      "d1": 6,
-      "d4": 26,
+      "trials": 11,
+      "d1": 8,
+      "d4": 27,
       "rz10": 1,
-      "rz5": 3,
+      "rz5": 1,
+      "gtg": 1,
+      "qb_gl": 0,
+      "sh": 10.8
+     },
+     {
+      "n": "Rashee Rice",
+      "s": "away",
+      "pos": "WR",
+      "td": 2,
+      "g": 8,
+      "c": 1,
+      "trials": 8,
+      "d1": 2,
+      "d4": 18,
+      "rz10": 1,
+      "rz5": 1,
+      "gtg": 2,
+      "qb_gl": 0,
+      "sh": 7.7
+     },
+     {
+      "n": "Patrick Mahomes",
+      "s": "away",
+      "pos": "QB",
+      "td": 1,
+      "g": 11,
+      "c": 1,
+      "trials": 11,
+      "d1": 2,
+      "d4": 6,
+      "rz10": 1,
+      "rz5": 1,
       "gtg": 3,
-      "qb_gl": 0
+      "qb_gl": 1,
+      "sh": 5.2
      },
      {
       "n": "Kyren Williams",
       "s": "home",
       "pos": "RB",
-      "sh": 24.5,
-      "td": 7,
-      "g": 10,
-      "c": 2,
-      "trials": 10,
-      "d1": 28,
-      "d4": 67,
-      "rz10": 11,
+      "td": 8,
+      "g": 11,
+      "c": 3,
+      "trials": 11,
+      "d1": 30,
+      "d4": 74,
+      "rz10": 14,
       "rz5": 9,
       "gtg": 15,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 28.8
      },
      {
       "n": "Blake Corum",
       "s": "home",
       "pos": "RB",
-      "sh": 17.0,
-      "td": 6,
-      "g": 10,
+      "td": 7,
+      "g": 11,
       "c": 1,
-      "trials": 10,
-      "d1": 2,
-      "d4": 63,
+      "trials": 11,
+      "d1": 4,
+      "d4": 70,
       "rz10": 2,
-      "rz5": 5,
-      "gtg": 6,
-      "qb_gl": 0
+      "rz5": 9,
+      "gtg": 10,
+      "qb_gl": 0,
+      "sh": 16.5
      },
      {
       "n": "Davante Adams",
       "s": "home",
       "pos": "WR",
-      "sh": 15.2,
       "td": 4,
       "g": 6,
       "c": 2,
@@ -27228,13 +27227,13 @@
       "rz10": 0,
       "rz5": 2,
       "gtg": 2,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 14.2
      },
      {
       "n": "Puka Nacua",
       "s": "home",
       "pos": "WR",
-      "sh": 11.2,
       "td": 5,
       "g": 7,
       "c": 0,
@@ -27244,1417 +27243,121 @@
       "rz10": 2,
       "rz5": 3,
       "gtg": 5,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 11.0
      },
      {
       "n": "Tyler Higbee",
       "s": "home",
       "pos": "TE",
-      "sh": 11.2,
       "td": 2,
-      "g": 9,
+      "g": 10,
       "c": 2,
-      "trials": 9,
+      "trials": 10,
       "d1": 3,
-      "d4": 15,
+      "d4": 16,
       "rz10": 1,
       "rz5": 2,
       "gtg": 3,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 10.4
      }
     ],
-    "awayRec": "6-4",
-    "homeRec": "6-4"
+    "awayRec": "8-3",
+    "homeRec": "7-4"
    },
    {
-    "away": "CHI",
-    "home": "DET",
-    "date": "2026-11-26",
+    "away": "DET",
+    "home": "ATL",
+    "date": "2026-12-06",
     "time": "1:00 PM",
-    "awayFirstTD": 48.5,
-    "line": "CHI -1.5, total 55.5",
+    "awayFirstTD": 51.4,
+    "line": "DET -5.5, total 54.5",
     "players": [
      {
-      "n": "D'Andre Swift",
-      "s": "away",
-      "pos": "RB",
-      "sh": 32.3,
-      "td": 11,
-      "g": 10,
-      "c": 2,
-      "trials": 10,
-      "d1": 36,
-      "d4": 100,
-      "rz10": 9,
-      "rz5": 20,
-      "gtg": 26,
-      "qb_gl": 0
-     },
-     {
-      "n": "Luther Burden III",
-      "s": "away",
-      "pos": "WR",
-      "sh": 15.0,
-      "td": 4,
-      "g": 10,
-      "c": 2,
-      "trials": 10,
-      "d1": 15,
-      "d4": 37,
-      "rz10": 2,
-      "rz5": 3,
-      "gtg": 5,
-      "qb_gl": 0
-     },
-     {
-      "n": "Kyle Monangai",
-      "s": "away",
-      "pos": "RB",
-      "sh": 13.0,
-      "td": 3,
-      "g": 5,
-      "c": 1,
-      "trials": 5,
-      "d1": 4,
-      "d4": 27,
-      "rz10": 5,
-      "rz5": 6,
-      "gtg": 8,
-      "qb_gl": 0
-     },
-     {
-      "n": "Colston Loveland",
-      "s": "away",
-      "pos": "TE",
-      "sh": 9.3,
-      "td": 3,
-      "g": 10,
-      "c": 1,
-      "trials": 10,
-      "d1": 12,
-      "d4": 22,
-      "rz10": 2,
-      "rz5": 2,
-      "gtg": 4,
-      "qb_gl": 0
-     },
-     {
-      "n": "Rome Odunze",
-      "s": "away",
-      "pos": "WR",
-      "sh": 6.9,
-      "td": 1,
-      "g": 10,
-      "c": 1,
-      "trials": 10,
-      "d1": 6,
-      "d4": 24,
-      "rz10": 2,
-      "rz5": 2,
-      "gtg": 3,
-      "qb_gl": 0
-     },
-     {
       "n": "Jahmyr Gibbs",
-      "s": "home",
+      "s": "away",
       "pos": "RB",
-      "sh": 38.2,
-      "td": 15,
-      "g": 10,
-      "c": 2,
-      "trials": 10,
-      "d1": 24,
-      "d4": 111,
-      "rz10": 10,
-      "rz5": 20,
-      "gtg": 18,
-      "qb_gl": 0
+      "td": 18,
+      "g": 11,
+      "c": 3,
+      "trials": 11,
+      "d1": 28,
+      "d4": 124,
+      "rz10": 13,
+      "rz5": 22,
+      "gtg": 22,
+      "qb_gl": 0,
+      "sh": 41.1
      },
      {
       "n": "Amon-Ra St. Brown",
-      "s": "home",
+      "s": "away",
       "pos": "WR",
-      "sh": 20.0,
       "td": 8,
-      "g": 10,
+      "g": 11,
       "c": 2,
-      "trials": 10,
-      "d1": 10,
-      "d4": 45,
+      "trials": 11,
+      "d1": 13,
+      "d4": 50,
       "rz10": 2,
       "rz5": 5,
       "gtg": 6,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 18.7
      },
      {
       "n": "Jameson Williams",
-      "s": "home",
+      "s": "away",
       "pos": "WR",
-      "sh": 11.9,
       "td": 6,
-      "g": 10,
+      "g": 11,
       "c": 1,
-      "trials": 10,
-      "d1": 6,
-      "d4": 21,
-      "rz10": 5,
+      "trials": 11,
+      "d1": 7,
+      "d4": 23,
+      "rz10": 6,
       "rz5": 1,
-      "gtg": 2,
-      "qb_gl": 0
+      "gtg": 3,
+      "qb_gl": 0,
+      "sh": 11.2
      },
      {
       "n": "Sam LaPorta",
-      "s": "home",
+      "s": "away",
       "pos": "TE",
-      "sh": 6.4,
-      "td": 3,
-      "g": 10,
+      "td": 4,
+      "g": 11,
       "c": 0,
-      "trials": 10,
+      "trials": 11,
       "d1": 5,
       "d4": 22,
       "rz10": 6,
       "rz5": 3,
       "gtg": 4,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 6.4
      },
      {
       "n": "Isaac TeSlaa",
-      "s": "home",
+      "s": "away",
       "pos": "WR",
-      "sh": 2.8,
       "td": 1,
-      "g": 9,
-      "c": 0,
-      "trials": 9,
-      "d1": 5,
-      "d4": 13,
-      "rz10": 2,
-      "rz5": 1,
-      "gtg": 1,
-      "qb_gl": 0
-     }
-    ],
-    "awayRec": "8-2",
-    "homeRec": "8-2"
-   },
-   {
-    "away": "PHI",
-    "home": "DAL",
-    "date": "2026-11-26",
-    "time": "4:30 PM",
-    "awayFirstTD": 45.7,
-    "line": "DAL -8.5, total 47.5",
-    "players": [
-     {
-      "n": "Saquon Barkley",
-      "s": "away",
-      "pos": "RB",
-      "sh": 30.0,
-      "td": 4,
-      "g": 8,
-      "c": 4,
-      "trials": 8,
-      "d1": 14,
-      "d4": 49,
-      "rz10": 3,
-      "rz5": 6,
-      "gtg": 8,
-      "qb_gl": 0
-     },
-     {
-      "n": "Darius Cooper",
-      "s": "away",
-      "pos": "WR",
-      "sh": 13.4,
-      "td": 4,
-      "g": 8,
-      "c": 1,
-      "trials": 8,
-      "d1": 2,
-      "d4": 11,
-      "rz10": 1,
-      "rz5": 2,
-      "gtg": 3,
-      "qb_gl": 0
-     },
-     {
-      "n": "Dameon Pierce",
-      "s": "away",
-      "pos": "RB",
-      "sh": 9.9,
-      "td": 2,
-      "g": 3,
-      "c": 0,
-      "trials": 3,
-      "d1": 1,
-      "d4": 19,
-      "rz10": 2,
-      "rz5": 4,
-      "gtg": 5,
-      "qb_gl": 0
-     },
-     {
-      "n": "Dallas Goedert",
-      "s": "away",
-      "pos": "TE",
-      "sh": 8.9,
-      "td": 2,
-      "g": 8,
-      "c": 1,
-      "trials": 8,
-      "d1": 5,
-      "d4": 16,
-      "rz10": 0,
-      "rz5": 0,
-      "gtg": 1,
-      "qb_gl": 0
-     },
-     {
-      "n": "DeVonta Smith",
-      "s": "away",
-      "pos": "WR",
-      "sh": 6.3,
-      "td": 2,
-      "g": 5,
-      "c": 0,
-      "trials": 5,
-      "d1": 3,
-      "d4": 16,
-      "rz10": 2,
-      "rz5": 0,
-      "gtg": 2,
-      "qb_gl": 0
-     },
-     {
-      "n": "Javonte Williams",
-      "s": "home",
-      "pos": "RB",
-      "sh": 32.9,
-      "td": 12,
-      "g": 11,
-      "c": 3,
-      "trials": 11,
-      "d1": 43,
-      "d4": 101,
-      "rz10": 5,
-      "rz5": 25,
-      "gtg": 26,
-      "qb_gl": 0
-     },
-     {
-      "n": "CeeDee Lamb",
-      "s": "home",
-      "pos": "WR",
-      "sh": 16.0,
-      "td": 9,
-      "g": 11,
-      "c": 1,
-      "trials": 11,
-      "d1": 12,
-      "d4": 54,
-      "rz10": 4,
-      "rz5": 5,
-      "gtg": 6,
-      "qb_gl": 0
-     },
-     {
-      "n": "George Pickens",
-      "s": "home",
-      "pos": "WR",
-      "sh": 9.0,
-      "td": 6,
-      "g": 10,
-      "c": 0,
-      "trials": 10,
-      "d1": 12,
-      "d4": 42,
-      "rz10": 3,
-      "rz5": 4,
-      "gtg": 5,
-      "qb_gl": 0
-     },
-     {
-      "n": "James Mitchell",
-      "s": "home",
-      "pos": "TE",
-      "sh": 4.9,
-      "td": 0,
-      "g": 1,
-      "c": 1,
-      "trials": 1,
-      "d1": 1,
-      "d4": 2,
-      "rz10": 0,
-      "rz5": 0,
-      "gtg": 0,
-      "qb_gl": 0
-     },
-     {
-      "n": "Ryan Flournoy",
-      "s": "home",
-      "pos": "WR",
-      "sh": 4.5,
-      "td": 3,
-      "g": 11,
-      "c": 0,
-      "trials": 11,
-      "d1": 4,
-      "d4": 18,
-      "rz10": 3,
-      "rz5": 1,
-      "gtg": 2,
-      "qb_gl": 0
-     }
-    ],
-    "awayRec": "3-7",
-    "homeRec": "5-6"
-   },
-   {
-    "away": "KC",
-    "home": "BUF",
-    "date": "2026-11-26",
-    "time": "8:20 PM",
-    "awayFirstTD": 48.5,
-    "line": "BUF -3, total 45.5",
-    "players": [
-     {
-      "n": "Emmett Johnson",
-      "s": "away",
-      "pos": "RB",
-      "sh": 12.6,
-      "td": 5,
-      "g": 10,
-      "c": 1,
-      "trials": 10,
-      "d1": 13,
-      "d4": 36,
-      "rz10": 3,
-      "rz5": 1,
-      "gtg": 1,
-      "qb_gl": 0
-     },
-     {
-      "n": "Travis Kelce",
-      "s": "away",
-      "pos": "TE",
-      "sh": 11.0,
-      "td": 5,
-      "g": 10,
-      "c": 1,
-      "trials": 10,
-      "d1": 8,
-      "d4": 26,
-      "rz10": 1,
-      "rz5": 1,
-      "gtg": 1,
-      "qb_gl": 0
-     },
-     {
-      "n": "Rashee Rice",
-      "s": "away",
-      "pos": "WR",
-      "sh": 7.9,
-      "td": 2,
-      "g": 7,
-      "c": 1,
-      "trials": 7,
-      "d1": 2,
-      "d4": 18,
-      "rz10": 0,
-      "rz5": 0,
-      "gtg": 0,
-      "qb_gl": 0
-     },
-     {
-      "n": "Patrick Mahomes",
-      "s": "away",
-      "pos": "QB",
-      "sh": 5.4,
-      "td": 1,
-      "g": 10,
-      "c": 1,
-      "trials": 10,
-      "d1": 2,
-      "d4": 5,
-      "rz10": 1,
-      "rz5": 1,
-      "gtg": 3,
-      "qb_gl": 1
-     },
-     {
-      "n": "Xavier Worthy",
-      "s": "away",
-      "pos": "WR",
-      "sh": 5.1,
-      "td": 2,
       "g": 10,
       "c": 0,
       "trials": 10,
       "d1": 6,
-      "d4": 23,
-      "rz10": 2,
-      "rz5": 2,
-      "gtg": 3,
-      "qb_gl": 0
-     },
-     {
-      "n": "Josh Allen",
-      "s": "home",
-      "pos": "QB",
-      "sh": 26.9,
-      "td": 11,
-      "g": 10,
-      "c": 3,
-      "trials": 10,
-      "d1": 9,
-      "d4": 24,
-      "rz10": 1,
-      "rz5": 12,
-      "gtg": 12,
-      "qb_gl": 12
-     },
-     {
-      "n": "James Cook",
-      "s": "home",
-      "pos": "RB",
-      "sh": 22.0,
-      "td": 10,
-      "g": 10,
-      "c": 0,
-      "trials": 10,
-      "d1": 21,
-      "d4": 95,
-      "rz10": 9,
-      "rz5": 13,
-      "gtg": 20,
-      "qb_gl": 0
-     },
-     {
-      "n": "Keleki Latu",
-      "s": "home",
-      "pos": "TE",
-      "sh": 6.1,
-      "td": 1,
-      "g": 2,
-      "c": 1,
-      "trials": 2,
-      "d1": 0,
-      "d4": 2,
-      "rz10": 0,
-      "rz5": 0,
-      "gtg": 0,
-      "qb_gl": 0
-     },
-     {
-      "n": "Dalton Kincaid (Q)",
-      "s": "home",
-      "pos": "TE",
-      "sh": 3.9,
-      "td": 2,
-      "g": 9,
-      "c": 0,
-      "trials": 9,
-      "d1": 4,
-      "d4": 19,
-      "rz10": 2,
-      "rz5": 0,
-      "gtg": 2,
-      "qb_gl": 0
-     },
-     {
-      "n": "Khalil Shakir",
-      "s": "home",
-      "pos": "WR",
-      "sh": 3.7,
-      "td": 1,
-      "g": 10,
-      "c": 0,
-      "trials": 10,
-      "d1": 10,
-      "d4": 25,
-      "rz10": 4,
-      "rz5": 1,
-      "gtg": 3,
-      "qb_gl": 0
-     }
-    ],
-    "awayRec": "8-2",
-    "homeRec": "9-1"
-   },
-   {
-    "away": "DEN",
-    "home": "PIT",
-    "date": "2026-11-27",
-    "time": "3:00 PM",
-    "awayFirstTD": 38.5,
-    "line": "DEN -4.5, total 36.5",
-    "players": [
-     {
-      "n": "J.K. Dobbins",
-      "s": "away",
-      "pos": "RB",
-      "sh": 18.2,
-      "td": 3,
-      "g": 10,
-      "c": 2,
-      "trials": 10,
-      "d1": 15,
-      "d4": 52,
-      "rz10": 2,
-      "rz5": 8,
-      "gtg": 10,
-      "qb_gl": 0
-     },
-     {
-      "n": "Jonah Coleman",
-      "s": "away",
-      "pos": "RB",
-      "sh": 17.7,
-      "td": 6,
-      "g": 5,
-      "c": 0,
-      "trials": 5,
-      "d1": 9,
-      "d4": 27,
-      "rz10": 5,
-      "rz5": 9,
-      "gtg": 14,
-      "qb_gl": 0
-     },
-     {
-      "n": "Bo Nix",
-      "s": "away",
-      "pos": "QB",
-      "sh": 9.2,
-      "td": 2,
-      "g": 10,
-      "c": 1,
-      "trials": 10,
-      "d1": 0,
-      "d4": 9,
-      "rz10": 1,
-      "rz5": 5,
-      "gtg": 7,
-      "qb_gl": 5
-     },
-     {
-      "n": "Courtland Sutton",
-      "s": "away",
-      "pos": "WR",
-      "sh": 8.8,
-      "td": 2,
-      "g": 10,
-      "c": 1,
-      "trials": 10,
-      "d1": 5,
-      "d4": 13,
-      "rz10": 2,
-      "rz5": 3,
-      "gtg": 6,
-      "qb_gl": 0
-     },
-     {
-      "n": "Nate Adkins",
-      "s": "away",
-      "pos": "TE",
-      "sh": 6.7,
-      "td": 3,
-      "g": 4,
-      "c": 0,
-      "trials": 4,
-      "d1": 0,
-      "d4": 1,
-      "rz10": 2,
-      "rz5": 2,
-      "gtg": 4,
-      "qb_gl": 0
-     },
-     {
-      "n": "Jaylen Warren",
-      "s": "home",
-      "pos": "RB",
-      "sh": 17.7,
-      "td": 3,
-      "g": 10,
-      "c": 1,
-      "trials": 10,
-      "d1": 22,
-      "d4": 76,
-      "rz10": 2,
-      "rz5": 3,
-      "gtg": 5,
-      "qb_gl": 0
-     },
-     {
-      "n": "Pat Freiermuth",
-      "s": "home",
-      "pos": "TE",
-      "sh": 13.9,
-      "td": 6,
-      "g": 10,
-      "c": 0,
-      "trials": 10,
-      "d1": 1,
-      "d4": 17,
-      "rz10": 1,
-      "rz5": 3,
-      "gtg": 3,
-      "qb_gl": 0
-     },
-     {
-      "n": "Roman Wilson",
-      "s": "home",
-      "pos": "WR",
-      "sh": 12.7,
-      "td": 2,
-      "g": 6,
-      "c": 2,
-      "trials": 6,
-      "d1": 3,
-      "d4": 6,
-      "rz10": 1,
-      "rz5": 0,
-      "gtg": 2,
-      "qb_gl": 0
-     },
-     {
-      "n": "Darnell Washington",
-      "s": "home",
-      "pos": "TE",
-      "sh": 12.0,
-      "td": 3,
-      "g": 10,
-      "c": 1,
-      "trials": 10,
-      "d1": 1,
-      "d4": 16,
-      "rz10": 1,
-      "rz5": 3,
-      "gtg": 3,
-      "qb_gl": 0
-     },
-     {
-      "n": "Rico Dowdle",
-      "s": "home",
-      "pos": "RB",
-      "sh": 11.1,
-      "td": 1,
-      "g": 7,
-      "c": 1,
-      "trials": 7,
-      "d1": 4,
-      "d4": 36,
-      "rz10": 3,
-      "rz5": 1,
-      "gtg": 2,
-      "qb_gl": 0
-     }
-    ],
-    "awayRec": "8-2",
-    "homeRec": "6-4"
-   },
-   {
-    "away": "NO",
-    "home": "CIN",
-    "date": "2026-11-29",
-    "time": "1:00 PM",
-    "awayFirstTD": 25.2,
-    "line": "CIN -9.5, total 48.5",
-    "players": [
-     {
-      "n": "Alvin Kamara",
-      "s": "away",
-      "pos": "RB",
-      "sh": 13.7,
-      "td": 6,
-      "g": 9,
-      "c": 0,
-      "trials": 9,
-      "d1": 7,
-      "d4": 36,
-      "rz10": 1,
-      "rz5": 5,
-      "gtg": 5,
-      "qb_gl": 0
-     },
-     {
-      "n": "Lamar Miller",
-      "s": "away",
-      "pos": "RB",
-      "sh": 12.3,
-      "td": 2,
-      "g": 6,
-      "c": 1,
-      "trials": 6,
-      "d1": 4,
-      "d4": 26,
-      "rz10": 4,
-      "rz5": 5,
-      "gtg": 9,
-      "qb_gl": 0
-     },
-     {
-      "n": "Devaughn Vele",
-      "s": "away",
-      "pos": "WR",
-      "sh": 7.3,
-      "td": 3,
-      "g": 10,
-      "c": 0,
-      "trials": 10,
-      "d1": 4,
-      "d4": 22,
-      "rz10": 2,
-      "rz5": 3,
-      "gtg": 4,
-      "qb_gl": 0
-     },
-     {
-      "n": "Tyler Shough",
-      "s": "away",
-      "pos": "QB",
-      "sh": 7.3,
-      "td": 2,
-      "g": 10,
-      "c": 0,
-      "trials": 10,
-      "d1": 2,
-      "d4": 16,
-      "rz10": 0,
-      "rz5": 7,
-      "gtg": 6,
-      "qb_gl": 7
-     },
-     {
-      "n": "Chris Olave",
-      "s": "away",
-      "pos": "WR",
-      "sh": 6.5,
-      "td": 2,
-      "g": 10,
-      "c": 0,
-      "trials": 10,
-      "d1": 8,
-      "d4": 37,
-      "rz10": 2,
-      "rz5": 1,
-      "gtg": 2,
-      "qb_gl": 0
-     },
-     {
-      "n": "Mike Gesicki",
-      "s": "home",
-      "pos": "TE",
-      "sh": 15.5,
-      "td": 6,
-      "g": 9,
-      "c": 2,
-      "trials": 9,
-      "d1": 5,
-      "d4": 16,
-      "rz10": 2,
-      "rz5": 3,
-      "gtg": 4,
-      "qb_gl": 0
-     },
-     {
-      "n": "Ja'Marr Chase",
-      "s": "home",
-      "pos": "WR",
-      "sh": 15.5,
-      "td": 7,
-      "g": 10,
-      "c": 1,
-      "trials": 10,
-      "d1": 14,
-      "d4": 54,
-      "rz10": 3,
-      "rz5": 3,
-      "gtg": 4,
-      "qb_gl": 0
-     },
-     {
-      "n": "Tee Higgins (Q)",
-      "s": "home",
-      "pos": "WR",
-      "sh": 12.6,
-      "td": 7,
-      "g": 10,
-      "c": 1,
-      "trials": 10,
-      "d1": 4,
-      "d4": 27,
-      "rz10": 1,
-      "rz5": 1,
-      "gtg": 2,
-      "qb_gl": 0
-     },
-     {
-      "n": "Chase Brown",
-      "s": "home",
-      "pos": "RB",
-      "sh": 12.4,
-      "td": 3,
-      "g": 10,
-      "c": 0,
-      "trials": 10,
-      "d1": 18,
-      "d4": 85,
-      "rz10": 5,
-      "rz5": 8,
-      "gtg": 10,
-      "qb_gl": 0
-     },
-     {
-      "n": "Samaje Perine",
-      "s": "home",
-      "pos": "RB",
-      "sh": 7.3,
-      "td": 3,
-      "g": 10,
-      "c": 0,
-      "trials": 10,
-      "d1": 3,
-      "d4": 32,
-      "rz10": 4,
-      "rz5": 3,
-      "gtg": 5,
-      "qb_gl": 0
-     }
-    ],
-    "awayRec": "3-7",
-    "homeRec": "7-3"
-   },
-   {
-    "away": "BAL",
-    "home": "HOU",
-    "date": "2026-11-29",
-    "time": "1:00 PM",
-    "awayFirstTD": 27.5,
-    "line": "HOU -6.5, total 47.5",
-    "players": [
-     {
-      "n": "Derrick Henry",
-      "s": "away",
-      "pos": "RB",
-      "sh": 37.4,
-      "td": 12,
-      "g": 11,
-      "c": 2,
-      "trials": 11,
-      "d1": 25,
-      "d4": 112,
-      "rz10": 9,
-      "rz5": 19,
-      "gtg": 24,
-      "qb_gl": 0
-     },
-     {
-      "n": "Zay Flowers",
-      "s": "away",
-      "pos": "WR",
-      "sh": 10.3,
-      "td": 3,
-      "g": 10,
-      "c": 1,
-      "trials": 10,
-      "d1": 11,
-      "d4": 38,
-      "rz10": 1,
-      "rz5": 0,
-      "gtg": 0,
-      "qb_gl": 0
-     },
-     {
-      "n": "Rashod Bateman",
-      "s": "away",
-      "pos": "WR",
-      "sh": 7.1,
-      "td": 2,
-      "g": 11,
-      "c": 1,
-      "trials": 11,
-      "d1": 1,
-      "d4": 15,
-      "rz10": 0,
-      "rz5": 1,
-      "gtg": 1,
-      "qb_gl": 0
-     },
-     {
-      "n": "Josh Cuevas",
-      "s": "away",
-      "pos": "TE",
-      "sh": 6.0,
-      "td": 1,
-      "g": 7,
-      "c": 1,
-      "trials": 7,
-      "d1": 3,
-      "d4": 6,
-      "rz10": 0,
-      "rz5": 1,
-      "gtg": 1,
-      "qb_gl": 0
-     },
-     {
-      "n": "Justice Hill",
-      "s": "away",
-      "pos": "RB",
-      "sh": 4.8,
-      "td": 2,
-      "g": 11,
-      "c": 0,
-      "trials": 11,
-      "d1": 4,
-      "d4": 29,
-      "rz10": 1,
-      "rz5": 0,
-      "gtg": 1,
-      "qb_gl": 0
-     },
-     {
-      "n": "Nico Collins",
-      "s": "home",
-      "pos": "WR",
-      "sh": 21.7,
-      "td": 6,
-      "g": 8,
-      "c": 3,
-      "trials": 8,
-      "d1": 8,
-      "d4": 25,
-      "rz10": 3,
-      "rz5": 0,
-      "gtg": 3,
-      "qb_gl": 0
-     },
-     {
-      "n": "David Montgomery",
-      "s": "home",
-      "pos": "RB",
-      "sh": 15.8,
-      "td": 3,
-      "g": 6,
-      "c": 1,
-      "trials": 6,
-      "d1": 11,
-      "d4": 47,
-      "rz10": 4,
-      "rz5": 3,
-      "gtg": 5,
-      "qb_gl": 0
-     },
-     {
-      "n": "Woody Marks",
-      "s": "home",
-      "pos": "RB",
-      "sh": 10.8,
-      "td": 2,
-      "g": 9,
-      "c": 0,
-      "trials": 9,
-      "d1": 8,
-      "d4": 47,
-      "rz10": 5,
-      "rz5": 3,
-      "gtg": 7,
-      "qb_gl": 0
-     },
-     {
-      "n": "Xavier Hutchinson",
-      "s": "home",
-      "pos": "WR",
-      "sh": 10.8,
-      "td": 3,
-      "g": 10,
-      "c": 1,
-      "trials": 10,
-      "d1": 7,
-      "d4": 25,
-      "rz10": 0,
-      "rz5": 3,
-      "gtg": 3,
-      "qb_gl": 0
-     },
-     {
-      "n": "Foster Moreau",
-      "s": "home",
-      "pos": "TE",
-      "sh": 9.9,
-      "td": 3,
-      "g": 7,
-      "c": 1,
-      "trials": 7,
-      "d1": 0,
-      "d4": 8,
-      "rz10": 1,
-      "rz5": 2,
-      "gtg": 3,
-      "qb_gl": 0
-     }
-    ],
-    "awayRec": "4-7",
-    "homeRec": "4-6"
-   },
-   {
-    "away": "NYG",
-    "home": "IND",
-    "date": "2026-11-29",
-    "time": "1:00 PM",
-    "awayFirstTD": 27.8,
-    "line": "NYG -5.5, total 41.5",
-    "players": [
-     {
-      "n": "Cam Skattebo",
-      "s": "away",
-      "pos": "RB",
-      "sh": 22.8,
-      "td": 4,
-      "g": 8,
-      "c": 2,
-      "trials": 8,
-      "d1": 21,
-      "d4": 56,
-      "rz10": 3,
-      "rz5": 5,
-      "gtg": 8,
-      "qb_gl": 0
-     },
-     {
-      "n": "Tyrone Tracy Jr.",
-      "s": "away",
-      "pos": "RB",
-      "sh": 15.6,
-      "td": 3,
-      "g": 6,
-      "c": 2,
-      "trials": 6,
-      "d1": 3,
       "d4": 14,
-      "rz10": 1,
-      "rz5": 2,
-      "gtg": 1,
-      "qb_gl": 0
-     },
-     {
-      "n": "Isaiah Likely",
-      "s": "away",
-      "pos": "TE",
-      "sh": 15.3,
-      "td": 7,
-      "g": 10,
-      "c": 0,
-      "trials": 10,
-      "d1": 10,
-      "d4": 32,
-      "rz10": 0,
-      "rz5": 4,
-      "gtg": 4,
-      "qb_gl": 0
-     },
-     {
-      "n": "Jameis Winston",
-      "s": "away",
-      "pos": "QB",
-      "sh": 9.9,
-      "td": 2,
-      "g": 9,
-      "c": 1,
-      "trials": 9,
-      "d1": 2,
-      "d4": 11,
-      "rz10": 0,
-      "rz5": 4,
-      "gtg": 4,
-      "qb_gl": 4
-     },
-     {
-      "n": "Malik Nabers",
-      "s": "away",
-      "pos": "WR",
-      "sh": 8.9,
-      "td": 3,
-      "g": 10,
-      "c": 0,
-      "trials": 10,
-      "d1": 7,
-      "d4": 30,
-      "rz10": 2,
-      "rz5": 2,
-      "gtg": 3,
-      "qb_gl": 0
-     },
-     {
-      "n": "Jonathan Taylor",
-      "s": "home",
-      "pos": "RB",
-      "sh": 37.8,
-      "td": 8,
-      "g": 11,
-      "c": 3,
-      "trials": 11,
-      "d1": 31,
-      "d4": 91,
-      "rz10": 5,
-      "rz5": 16,
-      "gtg": 17,
-      "qb_gl": 0
-     },
-     {
-      "n": "Tyler Warren",
-      "s": "home",
-      "pos": "TE",
-      "sh": 11.9,
-      "td": 3,
-      "g": 9,
-      "c": 1,
-      "trials": 9,
-      "d1": 5,
-      "d4": 24,
-      "rz10": 2,
-      "rz5": 2,
-      "gtg": 4,
-      "qb_gl": 0
-     },
-     {
-      "n": "Josh Downs",
-      "s": "home",
-      "pos": "WR",
-      "sh": 4.5,
-      "td": 1,
-      "g": 9,
-      "c": 0,
-      "trials": 9,
-      "d1": 7,
-      "d4": 28,
-      "rz10": 2,
-      "rz5": 0,
-      "gtg": 2,
-      "qb_gl": 0
-     },
-     {
-      "n": "Daniel Jones",
-      "s": "home",
-      "pos": "QB",
-      "sh": 3.9,
-      "td": 1,
-      "g": 11,
-      "c": 0,
-      "trials": 11,
-      "d1": 2,
-      "d4": 13,
-      "rz10": 1,
-      "rz5": 2,
-      "gtg": 1,
-      "qb_gl": 2
-     },
-     {
-      "n": "Laquon Treadwell",
-      "s": "home",
-      "pos": "WR",
-      "sh": 3.1,
-      "td": 1,
-      "g": 11,
-      "c": 0,
-      "trials": 11,
-      "d1": 2,
-      "d4": 13,
-      "rz10": 2,
-      "rz5": 0,
-      "gtg": 2,
-      "qb_gl": 0
-     }
-    ],
-    "awayRec": "6-3-1",
-    "homeRec": "3-8"
-   },
-   {
-    "away": "NYJ",
-    "home": "MIA",
-    "date": "2026-11-29",
-    "time": "1:00 PM",
-    "awayFirstTD": 41.3,
-    "line": "NYJ -5.5, total 39.5",
-    "players": [
-     {
-      "n": "Breece Hall",
-      "s": "away",
-      "pos": "RB",
-      "sh": 16.3,
-      "td": 2,
-      "g": 6,
-      "c": 1,
-      "trials": 6,
-      "d1": 19,
-      "d4": 61,
-      "rz10": 4,
-      "rz5": 4,
-      "gtg": 6,
-      "qb_gl": 0
-     },
-     {
-      "n": "Braelon Allen",
-      "s": "away",
-      "pos": "RB",
-      "sh": 13.6,
-      "td": 3,
-      "g": 11,
-      "c": 0,
-      "trials": 11,
-      "d1": 18,
-      "d4": 85,
-      "rz10": 0,
-      "rz5": 4,
-      "gtg": 5,
-      "qb_gl": 0
-     },
-     {
-      "n": "Kenyon Sadiq",
-      "s": "away",
-      "pos": "TE",
-      "sh": 12.3,
-      "td": 2,
-      "g": 11,
-      "c": 2,
-      "trials": 11,
-      "d1": 7,
-      "d4": 19,
-      "rz10": 0,
-      "rz5": 3,
-      "gtg": 3,
-      "qb_gl": 0
-     },
-     {
-      "n": "Garrett Wilson",
-      "s": "away",
-      "pos": "WR",
-      "sh": 12.2,
-      "td": 3,
-      "g": 10,
-      "c": 1,
-      "trials": 10,
-      "d1": 13,
-      "d4": 35,
-      "rz10": 1,
-      "rz5": 2,
-      "gtg": 3,
-      "qb_gl": 0
-     },
-     {
-      "n": "Sterling Shepard",
-      "s": "away",
-      "pos": "WR",
-      "sh": 5.3,
-      "td": 2,
-      "g": 3,
-      "c": 0,
-      "trials": 3,
-      "d1": 0,
-      "d4": 2,
-      "rz10": 2,
-      "rz5": 0,
-      "gtg": 0,
-      "qb_gl": 0
-     },
-     {
-      "n": "Ollie Gordon II",
-      "s": "home",
-      "pos": "RB",
-      "sh": 25.3,
-      "td": 4,
-      "g": 9,
-      "c": 1,
-      "trials": 9,
-      "d1": 16,
-      "d4": 71,
-      "rz10": 1,
-      "rz5": 10,
-      "gtg": 10,
-      "qb_gl": 0
-     },
-     {
-      "n": "Caleb Douglas",
-      "s": "home",
-      "pos": "WR",
-      "sh": 10.9,
-      "td": 2,
-      "g": 7,
-      "c": 1,
-      "trials": 7,
-      "d1": 4,
-      "d4": 13,
-      "rz10": 4,
-      "rz5": 0,
-      "gtg": 4,
-      "qb_gl": 0
-     },
-     {
-      "n": "Malik Willis",
-      "s": "home",
-      "pos": "QB",
-      "sh": 10.8,
-      "td": 3,
-      "g": 8,
-      "c": 0,
-      "trials": 8,
-      "d1": 7,
-      "d4": 19,
-      "rz10": 0,
-      "rz5": 3,
-      "gtg": 3,
-      "qb_gl": 3
-     },
-     {
-      "n": "Malik Washington",
-      "s": "home",
-      "pos": "WR",
-      "sh": 9.2,
-      "td": 1,
-      "g": 10,
-      "c": 1,
-      "trials": 10,
-      "d1": 8,
-      "d4": 33,
-      "rz10": 2,
-      "rz5": 1,
-      "gtg": 1,
-      "qb_gl": 0
-     },
-     {
-      "n": "Kevin Coleman Jr.",
-      "s": "home",
-      "pos": "WR",
-      "sh": 6.3,
-      "td": 2,
-      "g": 9,
-      "c": 0,
-      "trials": 9,
-      "d1": 0,
-      "d4": 9,
-      "rz10": 2,
+      "rz10": 3,
       "rz5": 1,
       "gtg": 2,
-      "qb_gl": 0
-     }
-    ],
-    "awayRec": "3-8",
-    "homeRec": "1-9"
-   },
-   {
-    "away": "ATL",
-    "home": "MIN",
-    "date": "2026-11-29",
-    "time": "1:00 PM",
-    "awayFirstTD": 48.8,
-    "line": "MIN -7, total 41.5",
-    "players": [
+      "qb_gl": 0,
+      "sh": 3.0
+     },
      {
       "n": "Bijan Robinson",
-      "s": "away",
+      "s": "home",
       "pos": "RB",
-      "sh": 27.9,
       "td": 5,
       "g": 8,
       "c": 2,
@@ -28664,561 +27367,997 @@
       "rz10": 4,
       "rz5": 7,
       "gtg": 9,
-      "qb_gl": 0
-     },
-     {
-      "n": "Kyle Pitts",
-      "s": "away",
-      "pos": "TE",
-      "sh": 13.2,
-      "td": 4,
-      "g": 10,
-      "c": 1,
-      "trials": 10,
-      "d1": 3,
-      "d4": 16,
-      "rz10": 1,
-      "rz5": 3,
-      "gtg": 3,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 25.9
      },
      {
       "n": "Bijan Robinson",
-      "s": "away",
+      "s": "home",
       "pos": "RB",
-      "sh": 8.6,
-      "td": 2,
-      "g": 2,
+      "td": 3,
+      "g": 3,
       "c": 0,
-      "trials": 2,
+      "trials": 3,
+      "d1": 11,
+      "d4": 29,
+      "rz10": 1,
+      "rz5": 5,
+      "gtg": 4,
+      "qb_gl": 0,
+      "sh": 13.3
+     },
+     {
+      "n": "Kyle Pitts",
+      "s": "home",
+      "pos": "TE",
+      "td": 4,
+      "g": 11,
+      "c": 1,
+      "trials": 11,
       "d1": 4,
-      "d4": 14,
-      "rz10": 0,
-      "rz5": 2,
-      "gtg": 2,
-      "qb_gl": 0
+      "d4": 19,
+      "rz10": 1,
+      "rz5": 3,
+      "gtg": 3,
+      "qb_gl": 0,
+      "sh": 11.9
      },
      {
       "n": "Charlie Woerner",
-      "s": "away",
+      "s": "home",
       "pos": "TE",
-      "sh": 7.2,
       "td": 1,
-      "g": 6,
+      "g": 7,
       "c": 1,
-      "trials": 6,
-      "d1": 1,
-      "d4": 3,
+      "trials": 7,
+      "d1": 2,
+      "d4": 5,
       "rz10": 0,
       "rz5": 2,
       "gtg": 2,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 6.8
      },
      {
       "n": "Drake London",
-      "s": "away",
+      "s": "home",
       "pos": "WR",
-      "sh": 4.3,
       "td": 1,
-      "g": 10,
+      "g": 11,
       "c": 0,
-      "trials": 10,
-      "d1": 4,
-      "d4": 24,
+      "trials": 11,
+      "d1": 5,
+      "d4": 27,
       "rz10": 1,
       "rz5": 0,
       "gtg": 0,
-      "qb_gl": 0
-     },
-     {
-      "n": "Aaron Jones",
-      "s": "home",
-      "pos": "RB",
-      "sh": 20.4,
-      "td": 4,
-      "g": 10,
-      "c": 0,
-      "trials": 10,
-      "d1": 18,
-      "d4": 68,
-      "rz10": 5,
-      "rz5": 3,
-      "gtg": 7,
-      "qb_gl": 0
-     },
-     {
-      "n": "Justin Jefferson",
-      "s": "home",
-      "pos": "WR",
-      "sh": 18.8,
-      "td": 4,
-      "g": 9,
-      "c": 1,
-      "trials": 9,
-      "d1": 6,
-      "d4": 31,
-      "rz10": 1,
-      "rz5": 3,
-      "gtg": 3,
-      "qb_gl": 0
-     },
-     {
-      "n": "T.J. Hockenson",
-      "s": "home",
-      "pos": "TE",
-      "sh": 11.0,
-      "td": 3,
-      "g": 9,
-      "c": 0,
-      "trials": 9,
-      "d1": 6,
-      "d4": 17,
-      "rz10": 3,
-      "rz5": 1,
-      "gtg": 2,
-      "qb_gl": 0
-     },
-     {
-      "n": "Jordan Mason",
-      "s": "home",
-      "pos": "RB",
-      "sh": 7.7,
-      "td": 1,
-      "g": 6,
-      "c": 0,
-      "trials": 6,
-      "d1": 1,
-      "d4": 29,
-      "rz10": 2,
-      "rz5": 1,
-      "gtg": 2,
-      "qb_gl": 0
-     },
-     {
-      "n": "Myles Price",
-      "s": "home",
-      "pos": "WR",
-      "sh": 7.3,
-      "td": 1,
-      "g": 6,
-      "c": 1,
-      "trials": 6,
-      "d1": 1,
-      "d4": 6,
-      "rz10": 0,
-      "rz5": 0,
-      "gtg": 0,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 4.0
      }
     ],
-    "awayRec": "3-7",
-    "homeRec": "7-3"
+    "awayRec": "8-3",
+    "homeRec": "3-8"
    },
    {
-    "away": "TEN",
-    "home": "JAX",
-    "date": "2026-11-29",
+    "away": "JAX",
+    "home": "CHI",
+    "date": "2026-12-06",
     "time": "1:00 PM",
-    "awayFirstTD": 21.7,
-    "line": "JAX -14, total 48.5",
+    "awayFirstTD": 44.2,
+    "line": "CHI -3.5, total 46.5",
     "players": [
      {
-      "n": "Tony Pollard",
+      "n": "Chris Rodriguez Jr.",
       "s": "away",
       "pos": "RB",
-      "sh": 34.0,
       "td": 7,
-      "g": 10,
-      "c": 2,
-      "trials": 10,
-      "d1": 29,
-      "d4": 90,
-      "rz10": 9,
-      "rz5": 11,
-      "gtg": 20,
-      "qb_gl": 0
-     },
-     {
-      "n": "Cam Ward",
-      "s": "away",
-      "pos": "QB",
-      "sh": 12.9,
-      "td": 3,
-      "g": 10,
-      "c": 1,
-      "trials": 10,
-      "d1": 3,
-      "d4": 13,
-      "rz10": 1,
-      "rz5": 5,
-      "gtg": 5,
-      "qb_gl": 5
-     },
-     {
-      "n": "Wan'Dale Robinson",
-      "s": "away",
-      "pos": "WR",
-      "sh": 12.3,
-      "td": 3,
-      "g": 9,
-      "c": 1,
-      "trials": 9,
-      "d1": 4,
-      "d4": 20,
-      "rz10": 1,
-      "rz5": 2,
-      "gtg": 2,
-      "qb_gl": 0
-     },
-     {
-      "n": "Carnell Tate",
-      "s": "away",
-      "pos": "WR",
-      "sh": 5.5,
-      "td": 2,
-      "g": 8,
+      "g": 11,
       "c": 0,
-      "trials": 8,
-      "d1": 6,
-      "d4": 12,
-      "rz10": 2,
-      "rz5": 0,
-      "gtg": 0,
-      "qb_gl": 0
-     },
-     {
-      "n": "Elic Ayomanor",
-      "s": "away",
-      "pos": "WR",
-      "sh": 4.4,
-      "td": 1,
-      "g": 10,
-      "c": 0,
-      "trials": 10,
-      "d1": 4,
-      "d4": 14,
-      "rz10": 2,
-      "rz5": 1,
-      "gtg": 3,
-      "qb_gl": 0
+      "trials": 11,
+      "d1": 9,
+      "d4": 41,
+      "rz10": 3,
+      "rz5": 10,
+      "gtg": 12,
+      "qb_gl": 0,
+      "sh": 12.1
      },
      {
       "n": "Brian Thomas Jr.",
-      "s": "home",
+      "s": "away",
       "pos": "WR",
-      "sh": 12.1,
       "td": 3,
-      "g": 9,
+      "g": 10,
       "c": 2,
-      "trials": 9,
-      "d1": 2,
-      "d4": 13,
+      "trials": 10,
+      "d1": 3,
+      "d4": 14,
       "rz10": 2,
       "rz5": 1,
       "gtg": 4,
-      "qb_gl": 0
-     },
-     {
-      "n": "Chris Rodriguez Jr.",
-      "s": "home",
-      "pos": "RB",
-      "sh": 9.3,
-      "td": 4,
-      "g": 10,
-      "c": 0,
-      "trials": 10,
-      "d1": 6,
-      "d4": 32,
-      "rz10": 3,
-      "rz5": 6,
-      "gtg": 8,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 11.2
      },
      {
       "n": "Josh Cameron",
-      "s": "home",
+      "s": "away",
       "pos": "WR",
-      "sh": 8.2,
       "td": 3,
-      "g": 8,
+      "g": 9,
       "c": 1,
-      "trials": 8,
-      "d1": 3,
-      "d4": 7,
-      "rz10": 1,
-      "rz5": 1,
-      "gtg": 1,
-      "qb_gl": 0
+      "trials": 9,
+      "d1": 4,
+      "d4": 10,
+      "rz10": 2,
+      "rz5": 2,
+      "gtg": 3,
+      "qb_gl": 0,
+      "sh": 8.3
      },
      {
       "n": "Jakobi Meyers",
-      "s": "home",
+      "s": "away",
       "pos": "WR",
-      "sh": 5.7,
       "td": 2,
-      "g": 10,
+      "g": 11,
       "c": 0,
-      "trials": 10,
+      "trials": 11,
       "d1": 5,
-      "d4": 20,
-      "rz10": 5,
-      "rz5": 3,
-      "gtg": 8,
-      "qb_gl": 0
+      "d4": 24,
+      "rz10": 6,
+      "rz5": 4,
+      "gtg": 10,
+      "qb_gl": 0,
+      "sh": 5.3
      },
      {
       "n": "Brenton Strange",
-      "s": "home",
+      "s": "away",
       "pos": "TE",
-      "sh": 4.5,
       "td": 2,
-      "g": 10,
+      "g": 11,
       "c": 0,
-      "trials": 10,
-      "d1": 5,
-      "d4": 23,
+      "trials": 11,
+      "d1": 7,
+      "d4": 27,
       "rz10": 2,
       "rz5": 1,
       "gtg": 1,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 4.4
+     },
+     {
+      "n": "D'Andre Swift",
+      "s": "home",
+      "pos": "RB",
+      "td": 12,
+      "g": 11,
+      "c": 2,
+      "trials": 11,
+      "d1": 39,
+      "d4": 107,
+      "rz10": 11,
+      "rz5": 20,
+      "gtg": 28,
+      "qb_gl": 0,
+      "sh": 30.3
+     },
+     {
+      "n": "Kyle Monangai",
+      "s": "home",
+      "pos": "RB",
+      "td": 5,
+      "g": 6,
+      "c": 1,
+      "trials": 6,
+      "d1": 5,
+      "d4": 30,
+      "rz10": 6,
+      "rz5": 9,
+      "gtg": 10,
+      "qb_gl": 0,
+      "sh": 14.1
+     },
+     {
+      "n": "Luther Burden III",
+      "s": "home",
+      "pos": "WR",
+      "td": 4,
+      "g": 11,
+      "c": 2,
+      "trials": 11,
+      "d1": 15,
+      "d4": 40,
+      "rz10": 2,
+      "rz5": 3,
+      "gtg": 5,
+      "qb_gl": 0,
+      "sh": 14.1
+     },
+     {
+      "n": "Colston Loveland",
+      "s": "home",
+      "pos": "TE",
+      "td": 3,
+      "g": 11,
+      "c": 1,
+      "trials": 11,
+      "d1": 13,
+      "d4": 23,
+      "rz10": 2,
+      "rz5": 2,
+      "gtg": 4,
+      "qb_gl": 0,
+      "sh": 8.9
+     },
+     {
+      "n": "Rome Odunze",
+      "s": "home",
+      "pos": "WR",
+      "td": 3,
+      "g": 11,
+      "c": 1,
+      "trials": 11,
+      "d1": 7,
+      "d4": 25,
+      "rz10": 3,
+      "rz5": 2,
+      "gtg": 4,
+      "qb_gl": 0,
+      "sh": 8.4
      }
     ],
-    "awayRec": "1-9",
-    "homeRec": "7-3"
+    "awayRec": "8-3",
+    "homeRec": "9-2"
    },
    {
-    "away": "NE",
-    "home": "LAC",
-    "date": "2026-11-29",
-    "time": "4:05 PM",
-    "awayFirstTD": 53.8,
-    "line": "NE -3, total 35.5",
+    "away": "CIN",
+    "home": "CLE",
+    "date": "2026-12-06",
+    "time": "1:00 PM",
+    "awayFirstTD": 62.8,
+    "line": "CIN -6.5, total 42.5",
     "players": [
      {
-      "n": "Rhamondre Stevenson",
+      "n": "Ja'Marr Chase",
+      "s": "away",
+      "pos": "WR",
+      "td": 7,
+      "g": 11,
+      "c": 1,
+      "trials": 11,
+      "d1": 16,
+      "d4": 58,
+      "rz10": 3,
+      "rz5": 3,
+      "gtg": 4,
+      "qb_gl": 0,
+      "sh": 15.1
+     },
+     {
+      "n": "Mike Gesicki",
+      "s": "away",
+      "pos": "TE",
+      "td": 6,
+      "g": 10,
+      "c": 2,
+      "trials": 10,
+      "d1": 5,
+      "d4": 17,
+      "rz10": 3,
+      "rz5": 3,
+      "gtg": 4,
+      "qb_gl": 0,
+      "sh": 14.7
+     },
+     {
+      "n": "Tee Higgins",
+      "s": "away",
+      "pos": "WR",
+      "td": 7,
+      "g": 10,
+      "c": 1,
+      "trials": 10,
+      "d1": 4,
+      "d4": 27,
+      "rz10": 1,
+      "rz5": 1,
+      "gtg": 2,
+      "qb_gl": 0,
+      "sh": 11.9
+     },
+     {
+      "n": "Chase Brown",
       "s": "away",
       "pos": "RB",
-      "sh": 13.3,
+      "td": 3,
+      "g": 11,
+      "c": 0,
+      "trials": 11,
+      "d1": 19,
+      "d4": 90,
+      "rz10": 5,
+      "rz5": 8,
+      "gtg": 10,
+      "qb_gl": 0,
+      "sh": 11.5
+     },
+     {
+      "n": "Joe Burrow",
+      "s": "away",
+      "pos": "QB",
+      "td": 4,
+      "g": 11,
+      "c": 1,
+      "trials": 11,
+      "d1": 2,
+      "d4": 16,
+      "rz10": 2,
+      "rz5": 4,
+      "gtg": 4,
+      "qb_gl": 4,
+      "sh": 9.4
+     },
+     {
+      "n": "Quinshon Judkins",
+      "s": "home",
+      "pos": "RB",
       "td": 4,
       "g": 10,
       "c": 0,
       "trials": 10,
-      "d1": 21,
-      "d4": 61,
-      "rz10": 5,
-      "rz5": 3,
-      "gtg": 7,
-      "qb_gl": 0
+      "d1": 14,
+      "d4": 68,
+      "rz10": 6,
+      "rz5": 10,
+      "gtg": 13,
+      "qb_gl": 0,
+      "sh": 19.4
      },
      {
-      "n": "DeMario Douglas",
-      "s": "away",
-      "pos": "WR",
-      "sh": 10.2,
+      "n": "Harold Fannin Jr.",
+      "s": "home",
+      "pos": "TE",
       "td": 4,
+      "g": 11,
+      "c": 1,
+      "trials": 11,
+      "d1": 5,
+      "d4": 25,
+      "rz10": 0,
+      "rz5": 3,
+      "gtg": 3,
+      "qb_gl": 0,
+      "sh": 13.5
+     },
+     {
+      "n": "KC Concepcion",
+      "s": "home",
+      "pos": "WR",
+      "td": 2,
+      "g": 11,
+      "c": 1,
+      "trials": 11,
+      "d1": 10,
+      "d4": 30,
+      "rz10": 3,
+      "rz5": 0,
+      "gtg": 2,
+      "qb_gl": 0,
+      "sh": 10.8
+     },
+     {
+      "n": "Denzel Boston",
+      "s": "home",
+      "pos": "WR",
+      "td": 3,
+      "g": 10,
+      "c": 0,
+      "trials": 10,
+      "d1": 4,
+      "d4": 17,
+      "rz10": 4,
+      "rz5": 2,
+      "gtg": 4,
+      "qb_gl": 0,
+      "sh": 8.9
+     },
+     {
+      "n": "Jerry Jeudy",
+      "s": "home",
+      "pos": "WR",
+      "td": 1,
       "g": 10,
       "c": 1,
       "trials": 10,
       "d1": 2,
-      "d4": 12,
-      "rz10": 2,
-      "rz5": 0,
-      "gtg": 1,
-      "qb_gl": 0
-     },
-     {
-      "n": "Eli Raridon",
-      "s": "away",
-      "pos": "TE",
-      "sh": 8.7,
-      "td": 2,
-      "g": 9,
-      "c": 1,
-      "trials": 9,
-      "d1": 3,
       "d4": 8,
+      "rz10": 0,
+      "rz5": 1,
+      "gtg": 1,
+      "qb_gl": 0,
+      "sh": 6.5
+     }
+    ],
+    "awayRec": "8-3",
+    "homeRec": "6-5"
+   },
+   {
+    "away": "GB",
+    "home": "NO",
+    "date": "2026-12-06",
+    "time": "1:00 PM",
+    "awayFirstTD": 42.9,
+    "line": "GB -6.5, total 43.5",
+    "players": [
+     {
+      "n": "Christian Watson",
+      "s": "away",
+      "pos": "WR",
+      "td": 8,
+      "g": 11,
+      "c": 3,
+      "trials": 11,
+      "d1": 6,
+      "d4": 35,
       "rz10": 2,
-      "rz5": 2,
+      "rz5": 3,
       "gtg": 4,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 22.9
      },
      {
-      "n": "Hunter Henry",
+      "n": "Matthew Golden",
+      "s": "away",
+      "pos": "WR",
+      "td": 5,
+      "g": 11,
+      "c": 2,
+      "trials": 11,
+      "d1": 10,
+      "d4": 36,
+      "rz10": 4,
+      "rz5": 3,
+      "gtg": 5,
+      "qb_gl": 0,
+      "sh": 17.5
+     },
+     {
+      "n": "MarShawn Lloyd",
+      "s": "away",
+      "pos": "RB",
+      "td": 3,
+      "g": 10,
+      "c": 1,
+      "trials": 10,
+      "d1": 9,
+      "d4": 42,
+      "rz10": 6,
+      "rz5": 3,
+      "gtg": 7,
+      "qb_gl": 0,
+      "sh": 12.4
+     },
+     {
+      "n": "Tucker Kraft",
       "s": "away",
       "pos": "TE",
-      "sh": 5.0,
-      "td": 2,
+      "td": 3,
+      "g": 11,
+      "c": 1,
+      "trials": 11,
+      "d1": 6,
+      "d4": 28,
+      "rz10": 1,
+      "rz5": 3,
+      "gtg": 3,
+      "qb_gl": 0,
+      "sh": 10.4
+     },
+     {
+      "n": "Josh Jacobs",
+      "s": "away",
+      "pos": "RB",
+      "td": 3,
+      "g": 3,
+      "c": 0,
+      "trials": 3,
+      "d1": 3,
+      "d4": 18,
+      "rz10": 4,
+      "rz5": 5,
+      "gtg": 8,
+      "qb_gl": 0,
+      "sh": 9.9
+     },
+     {
+      "n": "Alvin Kamara",
+      "s": "home",
+      "pos": "RB",
+      "td": 6,
       "g": 10,
       "c": 0,
       "trials": 10,
       "d1": 7,
-      "d4": 16,
-      "rz10": 3,
-      "rz5": 0,
-      "gtg": 1,
-      "qb_gl": 0
+      "d4": 36,
+      "rz10": 1,
+      "rz5": 5,
+      "gtg": 5,
+      "qb_gl": 0,
+      "sh": 12.1
      },
      {
-      "n": "Efton Chism III",
-      "s": "away",
-      "pos": "WR",
-      "sh": 4.7,
-      "td": 2,
-      "g": 9,
-      "c": 0,
-      "trials": 9,
-      "d1": 0,
-      "d4": 8,
-      "rz10": 2,
-      "rz5": 1,
-      "gtg": 3,
-      "qb_gl": 0
-     },
-     {
-      "n": "Omarion Hampton",
+      "n": "Lamar Miller",
       "s": "home",
       "pos": "RB",
-      "sh": 19.3,
-      "td": 4,
-      "g": 10,
-      "c": 0,
-      "trials": 10,
-      "d1": 22,
-      "d4": 60,
-      "rz10": 8,
+      "td": 2,
+      "g": 6,
+      "c": 1,
+      "trials": 6,
+      "d1": 4,
+      "d4": 26,
+      "rz10": 4,
       "rz5": 5,
-      "gtg": 12,
-      "qb_gl": 0
+      "gtg": 9,
+      "qb_gl": 0,
+      "sh": 10.9
+     },
+     {
+      "n": "Devaughn Vele",
+      "s": "home",
+      "pos": "WR",
+      "td": 4,
+      "g": 11,
+      "c": 0,
+      "trials": 11,
+      "d1": 6,
+      "d4": 25,
+      "rz10": 2,
+      "rz5": 7,
+      "gtg": 8,
+      "qb_gl": 0,
+      "sh": 8.9
+     },
+     {
+      "n": "Chris Olave",
+      "s": "home",
+      "pos": "WR",
+      "td": 2,
+      "g": 11,
+      "c": 0,
+      "trials": 11,
+      "d1": 9,
+      "d4": 39,
+      "rz10": 2,
+      "rz5": 1,
+      "gtg": 2,
+      "qb_gl": 0,
+      "sh": 6.1
+     },
+     {
+      "n": "Travis Etienne",
+      "s": "home",
+      "pos": "RB",
+      "td": 0,
+      "g": 6,
+      "c": 0,
+      "trials": 6,
+      "d1": 11,
+      "d4": 34,
+      "rz10": 1,
+      "rz5": 8,
+      "gtg": 9,
+      "qb_gl": 0,
+      "sh": 6.0
+     }
+    ],
+    "awayRec": "6-5",
+    "homeRec": "3-8"
+   },
+   {
+    "away": "SF",
+    "home": "NYG",
+    "date": "2026-12-06",
+    "time": "1:00 PM",
+    "awayFirstTD": 57.6,
+    "line": "SF -6.5, total 45.5",
+    "players": [
+     {
+      "n": "Christian McCaffrey",
+      "s": "away",
+      "pos": "RB",
+      "td": 15,
+      "g": 11,
+      "c": 3,
+      "trials": 11,
+      "d1": 35,
+      "d4": 94,
+      "rz10": 9,
+      "rz5": 14,
+      "gtg": 22,
+      "qb_gl": 0,
+      "sh": 34.8
+     },
+     {
+      "n": "Deebo Samuel Sr.",
+      "s": "away",
+      "pos": "WR",
+      "td": 4,
+      "g": 8,
+      "c": 3,
+      "trials": 8,
+      "d1": 12,
+      "d4": 26,
+      "rz10": 2,
+      "rz5": 2,
+      "gtg": 4,
+      "qb_gl": 0,
+      "sh": 17.9
+     },
+     {
+      "n": "George Kittle",
+      "s": "away",
+      "pos": "TE",
+      "td": 8,
+      "g": 11,
+      "c": 2,
+      "trials": 11,
+      "d1": 13,
+      "d4": 33,
+      "rz10": 7,
+      "rz5": 2,
+      "gtg": 5,
+      "qb_gl": 0,
+      "sh": 17.3
+     },
+     {
+      "n": "Mike Evans",
+      "s": "away",
+      "pos": "WR",
+      "td": 5,
+      "g": 8,
+      "c": 1,
+      "trials": 8,
+      "d1": 9,
+      "d4": 32,
+      "rz10": 1,
+      "rz5": 3,
+      "gtg": 3,
+      "qb_gl": 0,
+      "sh": 11.6
+     },
+     {
+      "n": "Kaelon Black",
+      "s": "away",
+      "pos": "RB",
+      "td": 2,
+      "g": 11,
+      "c": 0,
+      "trials": 11,
+      "d1": 12,
+      "d4": 40,
+      "rz10": 1,
+      "rz5": 4,
+      "gtg": 4,
+      "qb_gl": 0,
+      "sh": 5.9
+     },
+     {
+      "n": "Cam Skattebo",
+      "s": "home",
+      "pos": "RB",
+      "td": 4,
+      "g": 9,
+      "c": 2,
+      "trials": 9,
+      "d1": 22,
+      "d4": 62,
+      "rz10": 3,
+      "rz5": 5,
+      "gtg": 8,
+      "qb_gl": 0,
+      "sh": 21.5
+     },
+     {
+      "n": "Tyrone Tracy Jr.",
+      "s": "home",
+      "pos": "RB",
+      "td": 3,
+      "g": 6,
+      "c": 2,
+      "trials": 6,
+      "d1": 3,
+      "d4": 14,
+      "rz10": 1,
+      "rz5": 2,
+      "gtg": 1,
+      "qb_gl": 0,
+      "sh": 14.5
+     },
+     {
+      "n": "Isaiah Likely",
+      "s": "home",
+      "pos": "TE",
+      "td": 7,
+      "g": 11,
+      "c": 0,
+      "trials": 11,
+      "d1": 10,
+      "d4": 33,
+      "rz10": 1,
+      "rz5": 4,
+      "gtg": 4,
+      "qb_gl": 0,
+      "sh": 13.5
+     },
+     {
+      "n": "Jameis Winston",
+      "s": "home",
+      "pos": "QB",
+      "td": 3,
+      "g": 10,
+      "c": 1,
+      "trials": 10,
+      "d1": 2,
+      "d4": 11,
+      "rz10": 0,
+      "rz5": 5,
+      "gtg": 5,
+      "qb_gl": 5,
+      "sh": 10.2
+     },
+     {
+      "n": "Malik Nabers",
+      "s": "home",
+      "pos": "WR",
+      "td": 3,
+      "g": 11,
+      "c": 0,
+      "trials": 11,
+      "d1": 7,
+      "d4": 32,
+      "rz10": 2,
+      "rz5": 2,
+      "gtg": 3,
+      "qb_gl": 0,
+      "sh": 7.6
+     }
+    ],
+    "awayRec": "10-1",
+    "homeRec": "7-3-1"
+   },
+   {
+    "away": "LAC",
+    "home": "TB",
+    "date": "2026-12-06",
+    "time": "1:00 PM",
+    "awayFirstTD": 27.6,
+    "line": "TB -7, total 40.5",
+    "players": [
+     {
+      "n": "Omarion Hampton",
+      "s": "away",
+      "pos": "RB",
+      "td": 5,
+      "g": 11,
+      "c": 1,
+      "trials": 11,
+      "d1": 23,
+      "d4": 66,
+      "rz10": 9,
+      "rz5": 7,
+      "gtg": 15,
+      "qb_gl": 0,
+      "sh": 25.3
      },
      {
       "n": "Ladd McConkey",
-      "s": "home",
+      "s": "away",
       "pos": "WR",
-      "sh": 9.4,
       "td": 3,
-      "g": 7,
-      "c": 0,
-      "trials": 7,
-      "d1": 6,
-      "d4": 17,
-      "rz10": 3,
-      "rz5": 0,
-      "gtg": 3,
-      "qb_gl": 0
-     },
-     {
-      "n": "Kimani Vidal",
-      "s": "home",
-      "pos": "RB",
-      "sh": 7.7,
-      "td": 2,
       "g": 8,
       "c": 0,
       "trials": 8,
-      "d1": 4,
-      "d4": 28,
+      "d1": 7,
+      "d4": 19,
+      "rz10": 3,
+      "rz5": 0,
+      "gtg": 3,
+      "qb_gl": 0,
+      "sh": 9.4
+     },
+     {
+      "n": "Kimani Vidal",
+      "s": "away",
+      "pos": "RB",
+      "td": 2,
+      "g": 9,
+      "c": 0,
+      "trials": 9,
+      "d1": 5,
+      "d4": 33,
       "rz10": 2,
       "rz5": 0,
       "gtg": 3,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 7.3
      },
      {
       "n": "Oronde Gadsden II",
-      "s": "home",
+      "s": "away",
       "pos": "TE",
-      "sh": 4.1,
       "td": 1,
-      "g": 9,
+      "g": 10,
       "c": 0,
-      "trials": 9,
+      "trials": 10,
       "d1": 1,
       "d4": 9,
-      "rz10": 3,
+      "rz10": 4,
       "rz5": 0,
       "gtg": 2,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 3.7
      },
      {
       "n": "Quentin Johnston",
-      "s": "home",
+      "s": "away",
       "pos": "WR",
-      "sh": 3.2,
       "td": 1,
-      "g": 9,
+      "g": 10,
       "c": 0,
-      "trials": 9,
+      "trials": 10,
       "d1": 2,
       "d4": 13,
       "rz10": 0,
       "rz5": 0,
       "gtg": 1,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 3.0
+     },
+     {
+      "n": "Bucky Irving",
+      "s": "home",
+      "pos": "RB",
+      "td": 11,
+      "g": 11,
+      "c": 2,
+      "trials": 11,
+      "d1": 35,
+      "d4": 96,
+      "rz10": 10,
+      "rz5": 11,
+      "gtg": 16,
+      "qb_gl": 0,
+      "sh": 37.3
+     },
+     {
+      "n": "Emeka Egbuka",
+      "s": "home",
+      "pos": "WR",
+      "td": 4,
+      "g": 9,
+      "c": 2,
+      "trials": 9,
+      "d1": 8,
+      "d4": 19,
+      "rz10": 2,
+      "rz5": 3,
+      "gtg": 3,
+      "qb_gl": 0,
+      "sh": 16.5
+     },
+     {
+      "n": "Ted Hurst III",
+      "s": "home",
+      "pos": "WR",
+      "td": 3,
+      "g": 10,
+      "c": 1,
+      "trials": 10,
+      "d1": 3,
+      "d4": 16,
+      "rz10": 0,
+      "rz5": 2,
+      "gtg": 2,
+      "qb_gl": 0,
+      "sh": 9.7
+     },
+     {
+      "n": "Sean Tucker",
+      "s": "home",
+      "pos": "RB",
+      "td": 2,
+      "g": 4,
+      "c": 0,
+      "trials": 4,
+      "d1": 0,
+      "d4": 5,
+      "rz10": 0,
+      "rz5": 3,
+      "gtg": 2,
+      "qb_gl": 0,
+      "sh": 5.2
+     },
+     {
+      "n": "Kenny Gainwell",
+      "s": "home",
+      "pos": "RB",
+      "td": 1,
+      "g": 11,
+      "c": 0,
+      "trials": 11,
+      "d1": 3,
+      "d4": 25,
+      "rz10": 3,
+      "rz5": 1,
+      "gtg": 3,
+      "qb_gl": 0,
+      "sh": 4.0
      }
     ],
-    "awayRec": "5-5",
-    "homeRec": "1-9"
+    "awayRec": "1-10",
+    "homeRec": "3-8"
    },
    {
     "away": "WAS",
-    "home": "ARI",
-    "date": "2026-11-29",
-    "time": "4:25 PM",
-    "awayFirstTD": 40.4,
-    "line": "WAS -6.5, total 41.5",
+    "home": "TEN",
+    "date": "2026-12-06",
+    "time": "1:00 PM",
+    "awayFirstTD": 39.7,
+    "line": "WAS -4.5, total 45.5",
     "players": [
      {
       "n": "Jacory Croskey-Merritt",
       "s": "away",
       "pos": "RB",
-      "sh": 15.5,
-      "td": 3,
-      "g": 6,
-      "c": 1,
-      "trials": 6,
-      "d1": 8,
-      "d4": 39,
+      "td": 5,
+      "g": 7,
+      "c": 2,
+      "trials": 7,
+      "d1": 10,
+      "d4": 47,
       "rz10": 2,
-      "rz5": 2,
-      "gtg": 4,
-      "qb_gl": 0
+      "rz5": 4,
+      "gtg": 6,
+      "qb_gl": 0,
+      "sh": 22.6
      },
      {
       "n": "Rachaad White",
       "s": "away",
       "pos": "RB",
-      "sh": 15.4,
       "td": 3,
-      "g": 8,
+      "g": 9,
       "c": 1,
-      "trials": 8,
+      "trials": 9,
       "d1": 14,
-      "d4": 37,
+      "d4": 39,
       "rz10": 5,
       "rz5": 3,
       "gtg": 6,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 14.8
      },
      {
       "n": "Stefon Diggs",
       "s": "away",
       "pos": "WR",
-      "sh": 14.6,
       "td": 6,
-      "g": 9,
+      "g": 10,
       "c": 0,
-      "trials": 9,
-      "d1": 7,
-      "d4": 23,
+      "trials": 10,
+      "d1": 9,
+      "d4": 27,
       "rz10": 3,
       "rz5": 3,
       "gtg": 5,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 13.5
      },
      {
       "n": "Van Jefferson",
       "s": "away",
       "pos": "WR",
-      "sh": 7.1,
       "td": 1,
       "g": 3,
       "c": 1,
@@ -29228,45 +28367,217 @@
       "rz10": 1,
       "rz5": 0,
       "gtg": 1,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 7.1
      },
      {
       "n": "Jayden Daniels",
       "s": "away",
       "pos": "QB",
-      "sh": 6.8,
       "td": 2,
-      "g": 8,
+      "g": 9,
       "c": 0,
-      "trials": 8,
+      "trials": 9,
       "d1": 4,
-      "d4": 17,
+      "d4": 18,
       "rz10": 2,
       "rz5": 1,
       "gtg": 2,
-      "qb_gl": 1
+      "qb_gl": 1,
+      "sh": 5.9
+     },
+     {
+      "n": "Tony Pollard",
+      "s": "home",
+      "pos": "RB",
+      "td": 7,
+      "g": 11,
+      "c": 2,
+      "trials": 11,
+      "d1": 36,
+      "d4": 101,
+      "rz10": 10,
+      "rz5": 11,
+      "gtg": 21,
+      "qb_gl": 0,
+      "sh": 31.8
+     },
+     {
+      "n": "Cam Ward",
+      "s": "home",
+      "pos": "QB",
+      "td": 4,
+      "g": 11,
+      "c": 2,
+      "trials": 11,
+      "d1": 6,
+      "d4": 17,
+      "rz10": 2,
+      "rz5": 5,
+      "gtg": 6,
+      "qb_gl": 5,
+      "sh": 16.6
+     },
+     {
+      "n": "Wan'Dale Robinson",
+      "s": "home",
+      "pos": "WR",
+      "td": 3,
+      "g": 9,
+      "c": 1,
+      "trials": 9,
+      "d1": 4,
+      "d4": 20,
+      "rz10": 1,
+      "rz5": 2,
+      "gtg": 2,
+      "qb_gl": 0,
+      "sh": 11.2
+     },
+     {
+      "n": "Elic Ayomanor",
+      "s": "home",
+      "pos": "WR",
+      "td": 2,
+      "g": 11,
+      "c": 0,
+      "trials": 11,
+      "d1": 4,
+      "d4": 14,
+      "rz10": 2,
+      "rz5": 2,
+      "gtg": 4,
+      "qb_gl": 0,
+      "sh": 5.6
+     },
+     {
+      "n": "Carnell Tate",
+      "s": "home",
+      "pos": "WR",
+      "td": 2,
+      "g": 9,
+      "c": 0,
+      "trials": 9,
+      "d1": 6,
+      "d4": 13,
+      "rz10": 2,
+      "rz5": 0,
+      "gtg": 0,
+      "qb_gl": 0,
+      "sh": 5.2
+     }
+    ],
+    "awayRec": "5-5-1",
+    "homeRec": "1-10"
+   },
+   {
+    "away": "PHI",
+    "home": "ARI",
+    "date": "2026-12-06",
+    "time": "4:05 PM",
+    "awayFirstTD": 51.8,
+    "line": "PHI -4.5, total 38.5",
+    "players": [
+     {
+      "n": "Saquon Barkley",
+      "s": "away",
+      "pos": "RB",
+      "td": 4,
+      "g": 9,
+      "c": 4,
+      "trials": 9,
+      "d1": 19,
+      "d4": 54,
+      "rz10": 3,
+      "rz5": 6,
+      "gtg": 8,
+      "qb_gl": 0,
+      "sh": 30.0
+     },
+     {
+      "n": "Darius Cooper",
+      "s": "away",
+      "pos": "WR",
+      "td": 4,
+      "g": 9,
+      "c": 1,
+      "trials": 9,
+      "d1": 2,
+      "d4": 11,
+      "rz10": 1,
+      "rz5": 2,
+      "gtg": 3,
+      "qb_gl": 0,
+      "sh": 12.2
+     },
+     {
+      "n": "DeVonta Smith",
+      "s": "away",
+      "pos": "WR",
+      "td": 4,
+      "g": 6,
+      "c": 0,
+      "trials": 6,
+      "d1": 5,
+      "d4": 22,
+      "rz10": 2,
+      "rz5": 0,
+      "gtg": 2,
+      "qb_gl": 0,
+      "sh": 10.1
+     },
+     {
+      "n": "Dallas Goedert",
+      "s": "away",
+      "pos": "TE",
+      "td": 2,
+      "g": 9,
+      "c": 1,
+      "trials": 9,
+      "d1": 7,
+      "d4": 18,
+      "rz10": 0,
+      "rz5": 0,
+      "gtg": 1,
+      "qb_gl": 0,
+      "sh": 9.0
+     },
+     {
+      "n": "Will Shipley",
+      "s": "away",
+      "pos": "RB",
+      "td": 1,
+      "g": 7,
+      "c": 0,
+      "trials": 7,
+      "d1": 7,
+      "d4": 23,
+      "rz10": 2,
+      "rz5": 2,
+      "gtg": 4,
+      "qb_gl": 0,
+      "sh": 6.3
      },
      {
       "n": "Trey McBride",
       "s": "home",
       "pos": "TE",
-      "sh": 14.4,
-      "td": 5,
-      "g": 11,
+      "td": 6,
+      "g": 12,
       "c": 0,
-      "trials": 11,
-      "d1": 11,
-      "d4": 41,
-      "rz10": 8,
+      "trials": 12,
+      "d1": 12,
+      "d4": 44,
+      "rz10": 9,
       "rz5": 5,
-      "gtg": 10,
-      "qb_gl": 0
+      "gtg": 11,
+      "qb_gl": 0,
+      "sh": 14.5
      },
      {
       "n": "Jeremiyah Love",
       "s": "home",
       "pos": "RB",
-      "sh": 14.2,
       "td": 2,
       "g": 6,
       "c": 1,
@@ -29276,29 +28587,29 @@
       "rz10": 4,
       "rz5": 3,
       "gtg": 8,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 14.1
      },
      {
       "n": "Tyler Allgeier",
       "s": "home",
       "pos": "RB",
-      "sh": 11.4,
-      "td": 3,
-      "g": 11,
+      "td": 4,
+      "g": 12,
       "c": 0,
-      "trials": 11,
-      "d1": 18,
-      "d4": 55,
-      "rz10": 4,
+      "trials": 12,
+      "d1": 19,
+      "d4": 65,
+      "rz10": 5,
       "rz5": 5,
-      "gtg": 9,
-      "qb_gl": 0
+      "gtg": 10,
+      "qb_gl": 0,
+      "sh": 12.8
      },
      {
       "n": "Teagan Quitoriano",
       "s": "home",
       "pos": "TE",
-      "sh": 10.2,
       "td": 2,
       "g": 2,
       "c": 1,
@@ -29308,13 +28619,13 @@
       "rz10": 0,
       "rz5": 1,
       "gtg": 1,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 9.7
      },
      {
       "n": "Michael Wilson",
       "s": "home",
       "pos": "WR",
-      "sh": 9.4,
       "td": 2,
       "g": 9,
       "c": 0,
@@ -29324,41 +28635,809 @@
       "rz10": 4,
       "rz5": 10,
       "gtg": 13,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 8.3
      }
     ],
-    "awayRec": "4-5-1",
-    "homeRec": "3-8"
+    "awayRec": "4-7",
+    "homeRec": "3-9"
    },
    {
-    "away": "SEA",
-    "home": "SF",
-    "date": "2026-11-29",
-    "time": "4:25 PM",
-    "awayFirstTD": 18.0,
-    "line": "SEA -1.5, total 41.5",
+    "away": "MIA",
+    "home": "DEN",
+    "date": "2026-12-06",
+    "time": "4:05 PM",
+    "awayFirstTD": 22.4,
+    "line": "DEN -16.5, total 36.5",
     "players": [
      {
-      "n": "Jaxon Smith-Njigba",
+      "n": "Ollie Gordon II",
+      "s": "away",
+      "pos": "RB",
+      "td": 4,
+      "g": 10,
+      "c": 1,
+      "trials": 10,
+      "d1": 18,
+      "d4": 76,
+      "rz10": 1,
+      "rz5": 10,
+      "gtg": 10,
+      "qb_gl": 0,
+      "sh": 23.4
+     },
+     {
+      "n": "Caleb Douglas",
       "s": "away",
       "pos": "WR",
-      "sh": 25.5,
-      "td": 10,
+      "td": 2,
+      "g": 8,
+      "c": 1,
+      "trials": 8,
+      "d1": 4,
+      "d4": 13,
+      "rz10": 5,
+      "rz5": 0,
+      "gtg": 5,
+      "qb_gl": 0,
+      "sh": 10.6
+     },
+     {
+      "n": "Malik Willis",
+      "s": "away",
+      "pos": "QB",
+      "td": 3,
+      "g": 8,
+      "c": 0,
+      "trials": 8,
+      "d1": 7,
+      "d4": 19,
+      "rz10": 0,
+      "rz5": 3,
+      "gtg": 3,
+      "qb_gl": 3,
+      "sh": 10.6
+     },
+     {
+      "n": "Malik Washington",
+      "s": "away",
+      "pos": "WR",
+      "td": 1,
+      "g": 11,
+      "c": 1,
+      "trials": 11,
+      "d1": 9,
+      "d4": 35,
+      "rz10": 2,
+      "rz5": 1,
+      "gtg": 1,
+      "qb_gl": 0,
+      "sh": 9.0
+     },
+     {
+      "n": "Kevin Coleman Jr.",
+      "s": "away",
+      "pos": "WR",
+      "td": 2,
+      "g": 10,
+      "c": 0,
+      "trials": 10,
+      "d1": 0,
+      "d4": 12,
+      "rz10": 2,
+      "rz5": 2,
+      "gtg": 3,
+      "qb_gl": 0,
+      "sh": 6.1
+     },
+     {
+      "n": "J.K. Dobbins",
+      "s": "home",
+      "pos": "RB",
+      "td": 3,
       "g": 10,
       "c": 2,
       "trials": 10,
-      "d1": 12,
+      "d1": 15,
+      "d4": 52,
+      "rz10": 2,
+      "rz5": 8,
+      "gtg": 10,
+      "qb_gl": 0,
+      "sh": 18.7
+     },
+     {
+      "n": "Jonah Coleman",
+      "s": "home",
+      "pos": "RB",
+      "td": 6,
+      "g": 6,
+      "c": 0,
+      "trials": 6,
+      "d1": 10,
+      "d4": 34,
+      "rz10": 5,
+      "rz5": 9,
+      "gtg": 14,
+      "qb_gl": 0,
+      "sh": 17.7
+     },
+     {
+      "n": "Courtland Sutton",
+      "s": "home",
+      "pos": "WR",
+      "td": 2,
+      "g": 11,
+      "c": 1,
+      "trials": 11,
+      "d1": 5,
+      "d4": 13,
+      "rz10": 2,
+      "rz5": 3,
+      "gtg": 6,
+      "qb_gl": 0,
+      "sh": 8.7
+     },
+     {
+      "n": "Bo Nix",
+      "s": "home",
+      "pos": "QB",
+      "td": 2,
+      "g": 11,
+      "c": 1,
+      "trials": 11,
+      "d1": 0,
+      "d4": 9,
+      "rz10": 1,
+      "rz5": 5,
+      "gtg": 7,
+      "qb_gl": 5,
+      "sh": 8.4
+     },
+     {
+      "n": "Nate Adkins",
+      "s": "home",
+      "pos": "TE",
+      "td": 3,
+      "g": 5,
+      "c": 0,
+      "trials": 5,
+      "d1": 0,
+      "d4": 2,
+      "rz10": 2,
+      "rz5": 2,
+      "gtg": 4,
+      "qb_gl": 0,
+      "sh": 6.3
+     }
+    ],
+    "awayRec": "1-10",
+    "homeRec": "8-3"
+   },
+   {
+    "away": "CAR",
+    "home": "MIN",
+    "date": "2026-12-06",
+    "time": "4:25 PM",
+    "awayFirstTD": 37.4,
+    "line": "MIN -6.5, total 43.5",
+    "players": [
+     {
+      "n": "Chuba Hubbard",
+      "s": "away",
+      "pos": "RB",
+      "td": 14,
+      "g": 11,
+      "c": 5,
+      "trials": 11,
+      "d1": 29,
+      "d4": 96,
+      "rz10": 10,
+      "rz5": 19,
+      "gtg": 22,
+      "qb_gl": 0,
+      "sh": 45.2
+     },
+     {
+      "n": "Tetairoa McMillan",
+      "s": "away",
+      "pos": "WR",
+      "td": 4,
+      "g": 11,
+      "c": 0,
+      "trials": 11,
+      "d1": 8,
       "d4": 35,
+      "rz10": 3,
+      "rz5": 5,
+      "gtg": 6,
+      "qb_gl": 0,
+      "sh": 8.4
+     },
+     {
+      "n": "Tommy Tremble",
+      "s": "away",
+      "pos": "TE",
+      "td": 3,
+      "g": 11,
+      "c": 1,
+      "trials": 11,
+      "d1": 4,
+      "d4": 18,
+      "rz10": 2,
+      "rz5": 1,
+      "gtg": 3,
+      "qb_gl": 0,
+      "sh": 8.3
+     },
+     {
+      "n": "Jalen Coker",
+      "s": "away",
+      "pos": "WR",
+      "td": 4,
+      "g": 10,
+      "c": 0,
+      "trials": 10,
+      "d1": 4,
+      "d4": 24,
+      "rz10": 3,
+      "rz5": 4,
+      "gtg": 6,
+      "qb_gl": 0,
+      "sh": 7.3
+     },
+     {
+      "n": "Darren Waller",
+      "s": "away",
+      "pos": "TE",
+      "td": 4,
+      "g": 11,
+      "c": 0,
+      "trials": 11,
+      "d1": 1,
+      "d4": 16,
+      "rz10": 1,
+      "rz5": 0,
+      "gtg": 1,
+      "qb_gl": 0,
+      "sh": 5.1
+     },
+     {
+      "n": "Aaron Jones",
+      "s": "home",
+      "pos": "RB",
+      "td": 5,
+      "g": 11,
+      "c": 0,
+      "trials": 11,
+      "d1": 18,
+      "d4": 70,
+      "rz10": 5,
+      "rz5": 6,
+      "gtg": 10,
+      "qb_gl": 0,
+      "sh": 20.2
+     },
+     {
+      "n": "Justin Jefferson",
+      "s": "home",
+      "pos": "WR",
+      "td": 4,
+      "g": 10,
+      "c": 1,
+      "trials": 10,
+      "d1": 6,
+      "d4": 37,
+      "rz10": 1,
+      "rz5": 4,
+      "gtg": 4,
+      "qb_gl": 0,
+      "sh": 16.1
+     },
+     {
+      "n": "T.J. Hockenson",
+      "s": "home",
+      "pos": "TE",
+      "td": 4,
+      "g": 10,
+      "c": 0,
+      "trials": 10,
+      "d1": 6,
+      "d4": 19,
+      "rz10": 3,
+      "rz5": 3,
+      "gtg": 3,
+      "qb_gl": 0,
+      "sh": 12.0
+     },
+     {
+      "n": "Myles Price",
+      "s": "home",
+      "pos": "WR",
+      "td": 1,
+      "g": 7,
+      "c": 2,
+      "trials": 7,
+      "d1": 1,
+      "d4": 6,
+      "rz10": 0,
+      "rz5": 1,
+      "gtg": 1,
+      "qb_gl": 0,
+      "sh": 10.7
+     },
+     {
+      "n": "Jordan Mason",
+      "s": "home",
+      "pos": "RB",
+      "td": 2,
+      "g": 7,
+      "c": 0,
+      "trials": 7,
+      "d1": 1,
+      "d4": 31,
+      "rz10": 5,
+      "rz5": 2,
+      "gtg": 6,
+      "qb_gl": 0,
+      "sh": 8.7
+     }
+    ],
+    "awayRec": "6-5",
+    "homeRec": "8-3"
+   },
+   {
+    "away": "BUF",
+    "home": "NE",
+    "date": "2026-12-06",
+    "time": "4:25 PM",
+    "awayFirstTD": 45.4,
+    "line": "BUF -9.5, total 42.5",
+    "players": [
+     {
+      "n": "James Cook",
+      "s": "away",
+      "pos": "RB",
+      "td": 11,
+      "g": 11,
+      "c": 1,
+      "trials": 11,
+      "d1": 25,
+      "d4": 113,
+      "rz10": 11,
+      "rz5": 16,
+      "gtg": 22,
+      "qb_gl": 0,
+      "sh": 30.9
+     },
+     {
+      "n": "Josh Allen",
+      "s": "away",
+      "pos": "QB",
+      "td": 11,
+      "g": 11,
+      "c": 3,
+      "trials": 11,
+      "d1": 10,
+      "d4": 26,
+      "rz10": 1,
+      "rz5": 12,
+      "gtg": 12,
+      "qb_gl": 12,
+      "sh": 28.6
+     },
+     {
+      "n": "Keleki Latu",
+      "s": "away",
+      "pos": "TE",
+      "td": 1,
+      "g": 2,
+      "c": 1,
+      "trials": 2,
+      "d1": 0,
+      "d4": 2,
+      "rz10": 0,
+      "rz5": 0,
+      "gtg": 0,
+      "qb_gl": 0,
+      "sh": 6.3
+     },
+     {
+      "n": "Khalil Shakir",
+      "s": "away",
+      "pos": "WR",
+      "td": 1,
+      "g": 11,
+      "c": 0,
+      "trials": 11,
+      "d1": 11,
+      "d4": 27,
+      "rz10": 4,
+      "rz5": 1,
+      "gtg": 3,
+      "qb_gl": 0,
+      "sh": 5.1
+     },
+     {
+      "n": "Dalton Kincaid",
+      "s": "away",
+      "pos": "TE",
+      "td": 2,
+      "g": 10,
+      "c": 0,
+      "trials": 10,
+      "d1": 4,
+      "d4": 19,
+      "rz10": 2,
+      "rz5": 0,
+      "gtg": 2,
+      "qb_gl": 0,
+      "sh": 4.3
+     },
+     {
+      "n": "Rhamondre Stevenson",
+      "s": "home",
+      "pos": "RB",
+      "td": 8,
+      "g": 11,
+      "c": 0,
+      "trials": 11,
+      "d1": 23,
+      "d4": 69,
+      "rz10": 7,
+      "rz5": 5,
+      "gtg": 9,
+      "qb_gl": 0,
+      "sh": 18.5
+     },
+     {
+      "n": "DeMario Douglas",
+      "s": "home",
+      "pos": "WR",
+      "td": 4,
+      "g": 11,
+      "c": 1,
+      "trials": 11,
+      "d1": 3,
+      "d4": 13,
+      "rz10": 2,
+      "rz5": 0,
+      "gtg": 1,
+      "qb_gl": 0,
+      "sh": 8.9
+     },
+     {
+      "n": "Eli Raridon",
+      "s": "home",
+      "pos": "TE",
+      "td": 2,
+      "g": 10,
+      "c": 1,
+      "trials": 10,
+      "d1": 3,
+      "d4": 8,
+      "rz10": 2,
+      "rz5": 2,
+      "gtg": 4,
+      "qb_gl": 0,
+      "sh": 7.7
+     },
+     {
+      "n": "Hunter Henry",
+      "s": "home",
+      "pos": "TE",
+      "td": 2,
+      "g": 11,
+      "c": 0,
+      "trials": 11,
+      "d1": 8,
+      "d4": 18,
+      "rz10": 3,
+      "rz5": 0,
+      "gtg": 1,
+      "qb_gl": 0,
+      "sh": 4.9
+     },
+     {
+      "n": "Mack Hollins",
+      "s": "home",
+      "pos": "WR",
+      "td": 2,
+      "g": 7,
+      "c": 0,
+      "trials": 7,
+      "d1": 4,
+      "d4": 13,
+      "rz10": 0,
+      "rz5": 1,
+      "gtg": 1,
+      "qb_gl": 0,
+      "sh": 4.7
+     }
+    ],
+    "awayRec": "10-1",
+    "homeRec": "6-5"
+   },
+   {
+    "away": "HOU",
+    "home": "PIT",
+    "date": "2026-12-06",
+    "time": "8:20 PM",
+    "awayFirstTD": 39.3,
+    "line": "HOU -2.5, total 39.5",
+    "players": [
+     {
+      "n": "Nico Collins",
+      "s": "away",
+      "pos": "WR",
+      "td": 6,
+      "g": 9,
+      "c": 3,
+      "trials": 9,
+      "d1": 8,
+      "d4": 26,
+      "rz10": 3,
+      "rz5": 0,
+      "gtg": 3,
+      "qb_gl": 0,
+      "sh": 20.8
+     },
+     {
+      "n": "David Montgomery",
+      "s": "away",
+      "pos": "RB",
+      "td": 3,
+      "g": 7,
+      "c": 1,
+      "trials": 7,
+      "d1": 14,
+      "d4": 52,
+      "rz10": 4,
+      "rz5": 3,
+      "gtg": 5,
+      "qb_gl": 0,
+      "sh": 15.3
+     },
+     {
+      "n": "Xavier Hutchinson",
+      "s": "away",
+      "pos": "WR",
+      "td": 3,
+      "g": 11,
+      "c": 1,
+      "trials": 11,
+      "d1": 7,
+      "d4": 26,
+      "rz10": 0,
+      "rz5": 3,
+      "gtg": 3,
+      "qb_gl": 0,
+      "sh": 10.1
+     },
+     {
+      "n": "Woody Marks",
+      "s": "away",
+      "pos": "RB",
+      "td": 2,
+      "g": 10,
+      "c": 0,
+      "trials": 10,
+      "d1": 8,
+      "d4": 52,
+      "rz10": 7,
+      "rz5": 3,
+      "gtg": 9,
+      "qb_gl": 0,
+      "sh": 9.8
+     },
+     {
+      "n": "Foster Moreau",
+      "s": "away",
+      "pos": "TE",
+      "td": 3,
+      "g": 7,
+      "c": 1,
+      "trials": 7,
+      "d1": 0,
+      "d4": 8,
+      "rz10": 1,
+      "rz5": 2,
+      "gtg": 3,
+      "qb_gl": 0,
+      "sh": 9.1
+     },
+     {
+      "n": "Jaylen Warren",
+      "s": "home",
+      "pos": "RB",
+      "td": 3,
+      "g": 11,
+      "c": 1,
+      "trials": 11,
+      "d1": 27,
+      "d4": 84,
+      "rz10": 2,
+      "rz5": 3,
+      "gtg": 5,
+      "qb_gl": 0,
+      "sh": 18.5
+     },
+     {
+      "n": "DK Metcalf",
+      "s": "home",
+      "pos": "WR",
+      "td": 3,
+      "g": 11,
+      "c": 1,
+      "trials": 11,
+      "d1": 11,
+      "d4": 33,
+      "rz10": 2,
+      "rz5": 2,
+      "gtg": 2,
+      "qb_gl": 0,
+      "sh": 12.4
+     },
+     {
+      "n": "Pat Freiermuth",
+      "s": "home",
+      "pos": "TE",
+      "td": 6,
+      "g": 11,
+      "c": 0,
+      "trials": 11,
+      "d1": 1,
+      "d4": 17,
+      "rz10": 1,
+      "rz5": 3,
+      "gtg": 3,
+      "qb_gl": 0,
+      "sh": 12.4
+     },
+     {
+      "n": "Roman Wilson",
+      "s": "home",
+      "pos": "WR",
+      "td": 2,
+      "g": 7,
+      "c": 2,
+      "trials": 7,
+      "d1": 3,
+      "d4": 6,
+      "rz10": 1,
+      "rz5": 0,
+      "gtg": 2,
+      "qb_gl": 0,
+      "sh": 12.3
+     },
+     {
+      "n": "Darnell Washington",
+      "s": "home",
+      "pos": "TE",
+      "td": 3,
+      "g": 10,
+      "c": 1,
+      "trials": 10,
+      "d1": 1,
+      "d4": 16,
+      "rz10": 1,
+      "rz5": 3,
+      "gtg": 3,
+      "qb_gl": 0,
+      "sh": 11.1
+     }
+    ],
+    "awayRec": "5-6",
+    "homeRec": "7-4"
+   },
+   {
+    "away": "DAL",
+    "home": "SEA",
+    "date": "2026-12-07",
+    "time": "8:15 PM",
+    "awayFirstTD": 44.1,
+    "line": "SEA -6.5, total 51.5",
+    "players": [
+     {
+      "n": "Javonte Williams",
+      "s": "away",
+      "pos": "RB",
+      "td": 15,
+      "g": 12,
+      "c": 4,
+      "trials": 12,
+      "d1": 51,
+      "d4": 113,
+      "rz10": 6,
+      "rz5": 28,
+      "gtg": 31,
+      "qb_gl": 0,
+      "sh": 37.5
+     },
+     {
+      "n": "CeeDee Lamb",
+      "s": "away",
+      "pos": "WR",
+      "td": 9,
+      "g": 12,
+      "c": 1,
+      "trials": 12,
+      "d1": 14,
+      "d4": 59,
+      "rz10": 4,
+      "rz5": 6,
+      "gtg": 7,
+      "qb_gl": 0,
+      "sh": 14.5
+     },
+     {
+      "n": "George Pickens",
+      "s": "away",
+      "pos": "WR",
+      "td": 6,
+      "g": 11,
+      "c": 0,
+      "trials": 11,
+      "d1": 12,
+      "d4": 44,
+      "rz10": 3,
+      "rz5": 4,
+      "gtg": 5,
+      "qb_gl": 0,
+      "sh": 8.1
+     },
+     {
+      "n": "James Mitchell",
+      "s": "away",
+      "pos": "TE",
+      "td": 0,
+      "g": 1,
+      "c": 1,
+      "trials": 1,
+      "d1": 1,
+      "d4": 2,
+      "rz10": 0,
+      "rz5": 0,
+      "gtg": 0,
+      "qb_gl": 0,
+      "sh": 5.0
+     },
+     {
+      "n": "Dak Prescott",
+      "s": "away",
+      "pos": "QB",
+      "td": 3,
+      "g": 12,
+      "c": 0,
+      "trials": 12,
+      "d1": 4,
+      "d4": 12,
+      "rz10": 2,
+      "rz5": 4,
+      "gtg": 5,
+      "qb_gl": 4,
+      "sh": 3.9
+     },
+     {
+      "n": "Jaxon Smith-Njigba",
+      "s": "home",
+      "pos": "WR",
+      "td": 11,
+      "g": 11,
+      "c": 2,
+      "trials": 11,
+      "d1": 13,
+      "d4": 39,
       "rz10": 5,
       "rz5": 2,
       "gtg": 4,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 25.8
      },
      {
       "n": "Emanuel Wilson",
-      "s": "away",
+      "s": "home",
       "pos": "RB",
-      "sh": 18.6,
       "td": 4,
       "g": 7,
       "c": 1,
@@ -29368,483 +29447,60 @@
       "rz10": 5,
       "rz5": 7,
       "gtg": 10,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 17.0
      },
      {
       "n": "AJ Barner",
-      "s": "away",
+      "s": "home",
       "pos": "TE",
-      "sh": 11.6,
       "td": 3,
-      "g": 10,
+      "g": 11,
       "c": 1,
-      "trials": 10,
-      "d1": 2,
-      "d4": 12,
-      "rz10": 2,
-      "rz5": 5,
-      "gtg": 6,
-      "qb_gl": 0
-     },
-     {
-      "n": "George Holani",
-      "s": "away",
-      "pos": "RB",
-      "sh": 5.8,
-      "td": 1,
-      "g": 8,
-      "c": 0,
-      "trials": 8,
+      "trials": 11,
       "d1": 3,
-      "d4": 15,
-      "rz10": 0,
+      "d4": 14,
+      "rz10": 3,
       "rz5": 5,
-      "gtg": 5,
-      "qb_gl": 0
+      "gtg": 7,
+      "qb_gl": 0,
+      "sh": 10.8
      },
      {
       "n": "Cooper Kupp",
-      "s": "away",
-      "pos": "WR",
-      "sh": 5.7,
-      "td": 3,
-      "g": 10,
-      "c": 0,
-      "trials": 10,
-      "d1": 1,
-      "d4": 9,
-      "rz10": 4,
-      "rz5": 0,
-      "gtg": 1,
-      "qb_gl": 0
-     },
-     {
-      "n": "Christian McCaffrey",
-      "s": "home",
-      "pos": "RB",
-      "sh": 34.6,
-      "td": 14,
-      "g": 10,
-      "c": 3,
-      "trials": 10,
-      "d1": 31,
-      "d4": 86,
-      "rz10": 6,
-      "rz5": 14,
-      "gtg": 20,
-      "qb_gl": 0
-     },
-     {
-      "n": "Deebo Samuel Sr.",
       "s": "home",
       "pos": "WR",
-      "sh": 17.7,
-      "td": 4,
-      "g": 7,
-      "c": 3,
-      "trials": 7,
-      "d1": 11,
-      "d4": 22,
-      "rz10": 2,
-      "rz5": 2,
-      "gtg": 4,
-      "qb_gl": 0
-     },
-     {
-      "n": "George Kittle",
-      "s": "home",
-      "pos": "TE",
-      "sh": 16.5,
-      "td": 7,
-      "g": 10,
-      "c": 2,
-      "trials": 10,
-      "d1": 12,
-      "d4": 30,
-      "rz10": 7,
-      "rz5": 1,
-      "gtg": 4,
-      "qb_gl": 0
-     },
-     {
-      "n": "Mike Evans (Q)",
-      "s": "home",
-      "pos": "WR",
-      "sh": 12.0,
-      "td": 5,
-      "g": 7,
-      "c": 1,
-      "trials": 7,
-      "d1": 8,
-      "d4": 29,
-      "rz10": 1,
-      "rz5": 3,
-      "gtg": 3,
-      "qb_gl": 0
-     },
-     {
-      "n": "Kaelon Black",
-      "s": "home",
-      "pos": "RB",
-      "sh": 5.9,
-      "td": 2,
-      "g": 10,
-      "c": 0,
-      "trials": 10,
-      "d1": 12,
-      "d4": 39,
-      "rz10": 1,
-      "rz5": 3,
-      "gtg": 4,
-      "qb_gl": 0
-     }
-    ],
-    "awayRec": "6-4",
-    "homeRec": "9-1"
-   },
-   {
-    "away": "LV",
-    "home": "CLE",
-    "date": "2026-11-29",
-    "time": "8:20 PM",
-    "awayFirstTD": 56.1,
-    "line": "CLE -6, total 37.5",
-    "players": [
-     {
-      "n": "Ashton Jeanty",
-      "s": "away",
-      "pos": "RB",
-      "sh": 20.1,
-      "td": 5,
-      "g": 11,
-      "c": 1,
-      "trials": 11,
-      "d1": 32,
-      "d4": 91,
-      "rz10": 4,
-      "rz5": 10,
-      "gtg": 15,
-      "qb_gl": 0
-     },
-     {
-      "n": "Brock Bowers (Q)",
-      "s": "away",
-      "pos": "TE",
-      "sh": 14.7,
-      "td": 6,
-      "g": 8,
-      "c": 1,
-      "trials": 8,
-      "d1": 9,
-      "d4": 30,
-      "rz10": 3,
-      "rz5": 2,
-      "gtg": 6,
-      "qb_gl": 0
-     },
-     {
-      "n": "Tre Tucker",
-      "s": "away",
-      "pos": "WR",
-      "sh": 9.6,
       "td": 4,
       "g": 11,
       "c": 1,
       "trials": 11,
-      "d1": 4,
-      "d4": 20,
-      "rz10": 2,
-      "rz5": 0,
-      "gtg": 3,
-      "qb_gl": 0
-     },
-     {
-      "n": "Jack Bech",
-      "s": "away",
-      "pos": "WR",
-      "sh": 7.9,
-      "td": 2,
-      "g": 5,
-      "c": 1,
-      "trials": 5,
       "d1": 2,
-      "d4": 8,
-      "rz10": 1,
-      "rz5": 0,
-      "gtg": 0,
-      "qb_gl": 0
-     },
-     {
-      "n": "Mike Washington Jr.",
-      "s": "away",
-      "pos": "RB",
-      "sh": 6.9,
-      "td": 1,
-      "g": 11,
-      "c": 0,
-      "trials": 11,
-      "d1": 8,
-      "d4": 38,
-      "rz10": 3,
-      "rz5": 7,
-      "gtg": 8,
-      "qb_gl": 0
-     },
-     {
-      "n": "Quinshon Judkins",
-      "s": "home",
-      "pos": "RB",
-      "sh": 21.2,
-      "td": 4,
-      "g": 9,
-      "c": 0,
-      "trials": 9,
-      "d1": 12,
-      "d4": 61,
-      "rz10": 6,
-      "rz5": 10,
-      "gtg": 13,
-      "qb_gl": 0
-     },
-     {
-      "n": "Harold Fannin Jr.",
-      "s": "home",
-      "pos": "TE",
-      "sh": 14.4,
-      "td": 4,
-      "g": 10,
-      "c": 1,
-      "trials": 10,
-      "d1": 3,
-      "d4": 23,
-      "rz10": 0,
-      "rz5": 3,
-      "gtg": 3,
-      "qb_gl": 0
-     },
-     {
-      "n": "KC Concepcion",
-      "s": "home",
-      "pos": "WR",
-      "sh": 10.4,
-      "td": 2,
-      "g": 10,
-      "c": 1,
-      "trials": 10,
-      "d1": 9,
-      "d4": 25,
-      "rz10": 3,
+      "d4": 12,
+      "rz10": 5,
       "rz5": 0,
       "gtg": 2,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 9.9
      },
      {
-      "n": "Denzel Boston (Q)",
+      "n": "Jadarian Price",
       "s": "home",
-      "pos": "WR",
-      "sh": 9.5,
-      "td": 3,
-      "g": 10,
-      "c": 0,
-      "trials": 10,
-      "d1": 4,
-      "d4": 17,
-      "rz10": 4,
-      "rz5": 2,
-      "gtg": 4,
-      "qb_gl": 0
-     },
-     {
-      "n": "Deshaun Watson",
-      "s": "home",
-      "pos": "QB",
-      "sh": 7.3,
-      "td": 2,
-      "g": 9,
-      "c": 0,
-      "trials": 9,
-      "d1": 2,
-      "d4": 16,
-      "rz10": 3,
-      "rz5": 1,
-      "gtg": 4,
-      "qb_gl": 1
-     }
-    ],
-    "awayRec": "4-7",
-    "homeRec": "6-4"
-   },
-   {
-    "away": "CAR",
-    "home": "TB",
-    "date": "2026-11-30",
-    "time": "8:15 PM",
-    "awayFirstTD": 38.5,
-    "line": "TB -3, total 43.5",
-    "players": [
-     {
-      "n": "Chuba Hubbard",
-      "s": "away",
       "pos": "RB",
-      "sh": 40.5,
-      "td": 11,
-      "g": 10,
-      "c": 4,
-      "trials": 10,
-      "d1": 27,
-      "d4": 84,
-      "rz10": 7,
-      "rz5": 15,
-      "gtg": 17,
-      "qb_gl": 0
-     },
-     {
-      "n": "Tetairoa McMillan",
-      "s": "away",
-      "pos": "WR",
-      "sh": 9.8,
-      "td": 4,
-      "g": 10,
+      "td": 1,
+      "g": 7,
       "c": 0,
-      "trials": 10,
-      "d1": 8,
+      "trials": 7,
+      "d1": 5,
       "d4": 33,
-      "rz10": 3,
-      "rz5": 5,
-      "gtg": 6,
-      "qb_gl": 0
-     },
-     {
-      "n": "Tommy Tremble",
-      "s": "away",
-      "pos": "TE",
-      "sh": 9.2,
-      "td": 3,
-      "g": 10,
-      "c": 1,
-      "trials": 10,
-      "d1": 4,
-      "d4": 17,
       "rz10": 2,
       "rz5": 1,
-      "gtg": 2,
-      "qb_gl": 0
-     },
-     {
-      "n": "Jalen Coker",
-      "s": "away",
-      "pos": "WR",
-      "sh": 7.7,
-      "td": 3,
-      "g": 9,
-      "c": 0,
-      "trials": 9,
-      "d1": 4,
-      "d4": 23,
-      "rz10": 3,
-      "rz5": 4,
-      "gtg": 6,
-      "qb_gl": 0
-     },
-     {
-      "n": "Darren Waller",
-      "s": "away",
-      "pos": "TE",
-      "sh": 6.2,
-      "td": 4,
-      "g": 10,
-      "c": 0,
-      "trials": 10,
-      "d1": 0,
-      "d4": 13,
-      "rz10": 1,
-      "rz5": 0,
-      "gtg": 1,
-      "qb_gl": 0
-     },
-     {
-      "n": "Bucky Irving",
-      "s": "home",
-      "pos": "RB",
-      "sh": 36.8,
-      "td": 9,
-      "g": 10,
-      "c": 2,
-      "trials": 10,
-      "d1": 32,
-      "d4": 90,
-      "rz10": 9,
-      "rz5": 10,
-      "gtg": 14,
-      "qb_gl": 0
-     },
-     {
-      "n": "Emeka Egbuka",
-      "s": "home",
-      "pos": "WR",
-      "sh": 15.8,
-      "td": 3,
-      "g": 8,
-      "c": 2,
-      "trials": 8,
-      "d1": 7,
-      "d4": 18,
-      "rz10": 1,
-      "rz5": 3,
       "gtg": 3,
-      "qb_gl": 0
-     },
-     {
-      "n": "Ted Hurst III",
-      "s": "home",
-      "pos": "WR",
-      "sh": 10.9,
-      "td": 3,
-      "g": 9,
-      "c": 1,
-      "trials": 9,
-      "d1": 2,
-      "d4": 14,
-      "rz10": 0,
-      "rz5": 2,
-      "gtg": 2,
-      "qb_gl": 0
-     },
-     {
-      "n": "Sean Tucker",
-      "s": "home",
-      "pos": "RB",
-      "sh": 6.7,
-      "td": 2,
-      "g": 3,
-      "c": 0,
-      "trials": 3,
-      "d1": 0,
-      "d4": 5,
-      "rz10": 0,
-      "rz5": 3,
-      "gtg": 2,
-      "qb_gl": 0
-     },
-     {
-      "n": "Kenny Gainwell",
-      "s": "home",
-      "pos": "RB",
-      "sh": 4.9,
-      "td": 1,
-      "g": 10,
-      "c": 0,
-      "trials": 10,
-      "d1": 2,
-      "d4": 23,
-      "rz10": 3,
-      "rz5": 1,
-      "gtg": 3,
-      "qb_gl": 0
+      "qb_gl": 0,
+      "sh": 5.6
      }
     ],
-    "awayRec": "5-5",
-    "homeRec": "3-7"
+    "awayRec": "5-7",
+    "homeRec": "6-5"
    }
   ],
   "track": {
@@ -30083,7 +29739,7 @@
          0.0257
         ],
         [
-         "Audric Estim\u00e9",
+         "Audric Estimé",
          "CLE",
          0.0169
         ]
@@ -32326,1294 +31982,2100 @@
        "hit": true
       }
      ]
+    },
+    {
+     "week": 12,
+     "scored_at": "2026-12-02",
+     "games": [
+      {
+       "g": "ATL@MIN",
+       "d": "2026-11-29",
+       "p": [
+        [
+         "Bijan Robinson",
+         "ATL",
+         0.1336
+        ],
+        [
+         "Aaron Jones",
+         "MIN",
+         0.1025
+        ],
+        [
+         "Justin Jefferson",
+         "MIN",
+         0.0945
+        ],
+        [
+         "Kyle Pitts",
+         "ATL",
+         0.0632
+        ],
+        [
+         "T.J. Hockenson",
+         "MIN",
+         0.0553
+        ],
+        [
+         "Bijan Robinson",
+         "ATL",
+         0.0412
+        ],
+        [
+         "Jordan Mason",
+         "MIN",
+         0.0387
+        ],
+        [
+         "Myles Price",
+         "MIN",
+         0.0367
+        ],
+        [
+         "Charlie Woerner",
+         "ATL",
+         0.0345
+        ],
+        [
+         "Drake London",
+         "ATL",
+         0.0206
+        ]
+       ],
+       "pred": "Bijan Robinson",
+       "pred_p": 0.1336,
+       "act": "Myles Price",
+       "hit": false
+      },
+      {
+       "g": "BAL@HOU",
+       "d": "2026-11-29",
+       "p": [
+        [
+         "Nico Collins",
+         "HOU",
+         0.1544
+        ],
+        [
+         "David Montgomery",
+         "HOU",
+         0.1124
+        ],
+        [
+         "Derrick Henry",
+         "BAL",
+         0.1009
+        ],
+        [
+         "Woody Marks",
+         "HOU",
+         0.0769
+        ],
+        [
+         "Xavier Hutchinson",
+         "HOU",
+         0.0769
+        ],
+        [
+         "Foster Moreau",
+         "HOU",
+         0.0704
+        ],
+        [
+         "Zay Flowers",
+         "BAL",
+         0.0278
+        ],
+        [
+         "Rashod Bateman",
+         "BAL",
+         0.0192
+        ],
+        [
+         "Josh Cuevas",
+         "BAL",
+         0.0162
+        ],
+        [
+         "Justice Hill",
+         "BAL",
+         0.013
+        ]
+       ],
+       "pred": "Nico Collins",
+       "pred_p": 0.1544,
+       "act": "Justice Hill",
+       "hit": false
+      },
+      {
+       "g": "CAR@TB",
+       "d": "2026-11-30",
+       "p": [
+        [
+         "Bucky Irving",
+         "TB",
+         0.2221
+        ],
+        [
+         "Chuba Hubbard",
+         "CAR",
+         0.153
+        ],
+        [
+         "Emeka Egbuka",
+         "TB",
+         0.0954
+        ],
+        [
+         "Ted Hurst III",
+         "TB",
+         0.0658
+        ],
+        [
+         "Sean Tucker",
+         "TB",
+         0.0404
+        ],
+        [
+         "Tetairoa McMillan",
+         "CAR",
+         0.037
+        ],
+        [
+         "Tommy Tremble",
+         "CAR",
+         0.0348
+        ],
+        [
+         "Kenny Gainwell",
+         "TB",
+         0.0296
+        ],
+        [
+         "Jalen Coker",
+         "CAR",
+         0.0291
+        ],
+        [
+         "Darren Waller",
+         "CAR",
+         0.0234
+        ]
+       ],
+       "pred": "Bucky Irving",
+       "pred_p": 0.2221,
+       "act": "Chuba Hubbard",
+       "hit": false
+      },
+      {
+       "g": "CHI@DET",
+       "d": "2026-11-26",
+       "p": [
+        [
+         "Jahmyr Gibbs",
+         "DET",
+         0.1931
+        ],
+        [
+         "D'Andre Swift",
+         "CHI",
+         0.1538
+        ],
+        [
+         "Amon-Ra St. Brown",
+         "DET",
+         0.1011
+        ],
+        [
+         "Luther Burden III",
+         "CHI",
+         0.0714
+        ],
+        [
+         "Kyle Monangai",
+         "CHI",
+         0.0619
+        ],
+        [
+         "Jameson Williams",
+         "DET",
+         0.0602
+        ],
+        [
+         "Colston Loveland",
+         "CHI",
+         0.0443
+        ],
+        [
+         "Rome Odunze",
+         "CHI",
+         0.0328
+        ],
+        [
+         "Sam LaPorta",
+         "DET",
+         0.0324
+        ],
+        [
+         "Isaac TeSlaa",
+         "DET",
+         0.0142
+        ]
+       ],
+       "pred": "Jahmyr Gibbs",
+       "pred_p": 0.1931,
+       "act": "Jahmyr Gibbs",
+       "hit": true
+      },
+      {
+       "g": "DEN@PIT",
+       "d": "2026-11-27",
+       "p": [
+        [
+         "Jaylen Warren",
+         "PIT",
+         0.1068
+        ],
+        [
+         "Pat Freiermuth",
+         "PIT",
+         0.0839
+        ],
+        [
+         "Roman Wilson",
+         "PIT",
+         0.0767
+        ],
+        [
+         "Darnell Washington",
+         "PIT",
+         0.0724
+        ],
+        [
+         "J.K. Dobbins",
+         "DEN",
+         0.0688
+        ],
+        [
+         "Rico Dowdle",
+         "PIT",
+         0.067
+        ],
+        [
+         "Jonah Coleman",
+         "DEN",
+         0.0669
+        ],
+        [
+         "Bo Nix",
+         "DEN",
+         0.0348
+        ],
+        [
+         "Courtland Sutton",
+         "DEN",
+         0.0333
+        ],
+        [
+         "Nate Adkins",
+         "DEN",
+         0.0253
+        ]
+       ],
+       "pred": "Jaylen Warren",
+       "pred_p": 0.1068,
+       "act": "DK Metcalf",
+       "hit": false
+      },
+      {
+       "g": "GB@LA",
+       "d": "2026-11-25",
+       "p": [
+        [
+         "Kyren Williams",
+         "LA",
+         0.1479
+        ],
+        [
+         "Blake Corum",
+         "LA",
+         0.1026
+        ],
+        [
+         "Davante Adams",
+         "LA",
+         0.0918
+        ],
+        [
+         "Christian Watson",
+         "GB",
+         0.0858
+        ],
+        [
+         "Matthew Golden",
+         "GB",
+         0.0676
+        ],
+        [
+         "Puka Nacua",
+         "LA",
+         0.0676
+        ],
+        [
+         "Tyler Higbee",
+         "LA",
+         0.0676
+        ],
+        [
+         "MarShawn Lloyd",
+         "GB",
+         0.0503
+        ],
+        [
+         "Josh Jacobs",
+         "GB",
+         0.0416
+        ],
+        [
+         "Tucker Kraft",
+         "GB",
+         0.0416
+        ]
+       ],
+       "pred": "Kyren Williams",
+       "pred_p": 0.1479,
+       "act": "Kyren Williams",
+       "hit": true
+      },
+      {
+       "g": "KC@BUF",
+       "d": "2026-11-26",
+       "p": [
+        [
+         "Josh Allen",
+         "BUF",
+         0.136
+        ],
+        [
+         "James Cook",
+         "BUF",
+         0.1112
+        ],
+        [
+         "Emmett Johnson",
+         "KC",
+         0.06
+        ],
+        [
+         "Travis Kelce",
+         "KC",
+         0.0524
+        ],
+        [
+         "Rashee Rice",
+         "KC",
+         0.0376
+        ],
+        [
+         "Keleki Latu",
+         "BUF",
+         0.0308
+        ],
+        [
+         "Patrick Mahomes",
+         "KC",
+         0.0257
+        ],
+        [
+         "Xavier Worthy",
+         "KC",
+         0.0243
+        ],
+        [
+         "Dalton Kincaid",
+         "BUF",
+         0.0197
+        ],
+        [
+         "Khalil Shakir",
+         "BUF",
+         0.0187
+        ]
+       ],
+       "pred": "Josh Allen",
+       "pred_p": 0.136,
+       "act": "James Cook",
+       "hit": false
+      },
+      {
+       "g": "LV@CLE",
+       "d": "2026-11-29",
+       "p": [
+        [
+         "Ashton Jeanty",
+         "LV",
+         0.1107
+        ],
+        [
+         "Quinshon Judkins",
+         "CLE",
+         0.0913
+        ],
+        [
+         "Brock Bowers",
+         "LV",
+         0.0809
+        ],
+        [
+         "Harold Fannin Jr.",
+         "CLE",
+         0.062
+        ],
+        [
+         "Tre Tucker",
+         "LV",
+         0.0529
+        ],
+        [
+         "KC Concepcion",
+         "CLE",
+         0.0448
+        ],
+        [
+         "Jack Bech",
+         "LV",
+         0.0435
+        ],
+        [
+         "Denzel Boston",
+         "CLE",
+         0.0409
+        ],
+        [
+         "Mike Washington Jr.",
+         "LV",
+         0.038
+        ],
+        [
+         "Deshaun Watson",
+         "CLE",
+         0.0315
+        ]
+       ],
+       "pred": "Ashton Jeanty",
+       "pred_p": 0.1107,
+       "act": "Jerry Jeudy",
+       "hit": false
+      },
+      {
+       "g": "NE@LAC",
+       "d": "2026-11-29",
+       "p": [
+        [
+         "Omarion Hampton",
+         "LAC",
+         0.0875
+        ],
+        [
+         "Rhamondre Stevenson",
+         "NE",
+         0.0702
+        ],
+        [
+         "DeMario Douglas",
+         "NE",
+         0.0539
+        ],
+        [
+         "Eli Raridon",
+         "NE",
+         0.0459
+        ],
+        [
+         "Ladd McConkey",
+         "LAC",
+         0.0426
+        ],
+        [
+         "Kimani Vidal",
+         "LAC",
+         0.0349
+        ],
+        [
+         "Hunter Henry",
+         "NE",
+         0.0264
+        ],
+        [
+         "Efton Chism III",
+         "NE",
+         0.0248
+        ],
+        [
+         "Oronde Gadsden II",
+         "LAC",
+         0.0186
+        ],
+        [
+         "Quentin Johnston",
+         "LAC",
+         0.0145
+        ]
+       ],
+       "pred": "Omarion Hampton",
+       "pred_p": 0.0875,
+       "act": "Omarion Hampton",
+       "hit": true
+      },
+      {
+       "g": "NO@CIN",
+       "d": "2026-11-29",
+       "p": [
+        [
+         "Mike Gesicki",
+         "CIN",
+         0.1138
+        ],
+        [
+         "Ja'Marr Chase",
+         "CIN",
+         0.1138
+        ],
+        [
+         "Tee Higgins",
+         "CIN",
+         0.0925
+        ],
+        [
+         "Chase Brown",
+         "CIN",
+         0.091
+        ],
+        [
+         "Samaje Perine",
+         "CIN",
+         0.0536
+        ],
+        [
+         "Alvin Kamara",
+         "NO",
+         0.0339
+        ],
+        [
+         "Lamar Miller",
+         "NO",
+         0.0304
+        ],
+        [
+         "Devaughn Vele",
+         "NO",
+         0.0181
+        ],
+        [
+         "Tyler Shough",
+         "NO",
+         0.0181
+        ],
+        [
+         "Chris Olave",
+         "NO",
+         0.0161
+        ]
+       ],
+       "pred": "Mike Gesicki",
+       "pred_p": 0.1138,
+       "act": "Joe Burrow",
+       "hit": false
+      },
+      {
+       "g": "NYG@IND",
+       "d": "2026-11-29",
+       "p": [
+        [
+         "Jonathan Taylor",
+         "IND",
+         0.2679
+        ],
+        [
+         "Tyler Warren",
+         "IND",
+         0.0843
+        ],
+        [
+         "Cam Skattebo",
+         "NYG",
+         0.0622
+        ],
+        [
+         "Tyrone Tracy Jr.",
+         "NYG",
+         0.0426
+        ],
+        [
+         "Isaiah Likely",
+         "NYG",
+         0.0417
+        ],
+        [
+         "Josh Downs",
+         "IND",
+         0.0319
+        ],
+        [
+         "Daniel Jones",
+         "IND",
+         0.0276
+        ],
+        [
+         "Jameis Winston",
+         "NYG",
+         0.027
+        ],
+        [
+         "Malik Nabers",
+         "NYG",
+         0.0243
+        ],
+        [
+         "Laquon Treadwell",
+         "IND",
+         0.022
+        ]
+       ],
+       "pred": "Jonathan Taylor",
+       "pred_p": 0.2679,
+       "act": "Jonathan Taylor",
+       "hit": true
+      },
+      {
+       "g": "NYJ@MIA",
+       "d": "2026-11-29",
+       "p": [
+        [
+         "Ollie Gordon II",
+         "MIA",
+         0.1458
+        ],
+        [
+         "Breece Hall",
+         "NYJ",
+         0.0661
+        ],
+        [
+         "Caleb Douglas",
+         "MIA",
+         0.0628
+        ],
+        [
+         "Malik Willis",
+         "MIA",
+         0.0622
+        ],
+        [
+         "Braelon Allen",
+         "NYJ",
+         0.0551
+        ],
+        [
+         "Malik Washington",
+         "MIA",
+         0.053
+        ],
+        [
+         "Kenyon Sadiq",
+         "NYJ",
+         0.0499
+        ],
+        [
+         "Garrett Wilson",
+         "NYJ",
+         0.0495
+        ],
+        [
+         "Kevin Coleman Jr.",
+         "MIA",
+         0.0363
+        ],
+        [
+         "Sterling Shepard",
+         "NYJ",
+         0.0215
+        ]
+       ],
+       "pred": "Ollie Gordon II",
+       "pred_p": 0.1458,
+       "act": "Adonai Mitchell",
+       "hit": false
+      },
+      {
+       "g": "PHI@DAL",
+       "d": "2026-11-26",
+       "p": [
+        [
+         "Javonte Williams",
+         "DAL",
+         0.1753
+        ],
+        [
+         "Saquon Barkley",
+         "PHI",
+         0.1346
+        ],
+        [
+         "CeeDee Lamb",
+         "DAL",
+         0.0853
+        ],
+        [
+         "Darius Cooper",
+         "PHI",
+         0.0601
+        ],
+        [
+         "George Pickens",
+         "DAL",
+         0.048
+        ],
+        [
+         "Dameon Pierce",
+         "PHI",
+         0.0444
+        ],
+        [
+         "Dallas Goedert",
+         "PHI",
+         0.0399
+        ],
+        [
+         "DeVonta Smith",
+         "PHI",
+         0.0283
+        ],
+        [
+         "James Mitchell",
+         "DAL",
+         0.0261
+        ],
+        [
+         "Ryan Flournoy",
+         "DAL",
+         0.024
+        ]
+       ],
+       "pred": "Javonte Williams",
+       "pred_p": 0.1753,
+       "act": "Javonte Williams",
+       "hit": true
+      },
+      {
+       "g": "SEA@SF",
+       "d": "2026-11-29",
+       "p": [
+        [
+         "Christian McCaffrey",
+         "SF",
+         0.2785
+        ],
+        [
+         "Deebo Samuel Sr.",
+         "SF",
+         0.1425
+        ],
+        [
+         "George Kittle",
+         "SF",
+         0.1328
+        ],
+        [
+         "Mike Evans",
+         "SF",
+         0.0966
+        ],
+        [
+         "Kaelon Black",
+         "SF",
+         0.0475
+        ],
+        [
+         "Jaxon Smith-Njigba",
+         "SEA",
+         0.0451
+        ],
+        [
+         "Emanuel Wilson",
+         "SEA",
+         0.0329
+        ],
+        [
+         "AJ Barner",
+         "SEA",
+         0.0205
+        ],
+        [
+         "George Holani",
+         "SEA",
+         0.0102
+        ],
+        [
+         "Cooper Kupp",
+         "SEA",
+         0.0101
+        ]
+       ],
+       "pred": "Christian McCaffrey",
+       "pred_p": 0.2785,
+       "act": "Cooper Kupp",
+       "hit": false
+      },
+      {
+       "g": "TEN@JAX",
+       "d": "2026-11-29",
+       "p": [
+        [
+         "Brian Thomas Jr.",
+         "JAX",
+         0.093
+        ],
+        [
+         "Tony Pollard",
+         "TEN",
+         0.0724
+        ],
+        [
+         "Chris Rodriguez Jr.",
+         "JAX",
+         0.0715
+        ],
+        [
+         "Josh Cameron",
+         "JAX",
+         0.063
+        ],
+        [
+         "Jakobi Meyers",
+         "JAX",
+         0.0438
+        ],
+        [
+         "Brenton Strange",
+         "JAX",
+         0.0346
+        ],
+        [
+         "Cam Ward",
+         "TEN",
+         0.0275
+        ],
+        [
+         "Wan'Dale Robinson",
+         "TEN",
+         0.0262
+        ],
+        [
+         "Carnell Tate",
+         "TEN",
+         0.0117
+        ],
+        [
+         "Elic Ayomanor",
+         "TEN",
+         0.0094
+        ]
+       ],
+       "pred": "Brian Thomas Jr.",
+       "pred_p": 0.093,
+       "act": "Cam Ward",
+       "hit": false
+      },
+      {
+       "g": "WAS@ARI",
+       "d": "2026-11-29",
+       "p": [
+        [
+         "Trey McBride",
+         "ARI",
+         0.0842
+        ],
+        [
+         "Jeremiyah Love",
+         "ARI",
+         0.0831
+        ],
+        [
+         "Tyler Allgeier",
+         "ARI",
+         0.0667
+        ],
+        [
+         "Jacory Croskey-Merritt",
+         "WAS",
+         0.0615
+        ],
+        [
+         "Rachaad White",
+         "WAS",
+         0.0611
+        ],
+        [
+         "Teagan Quitoriano",
+         "ARI",
+         0.0597
+        ],
+        [
+         "Stefon Diggs",
+         "WAS",
+         0.0579
+        ],
+        [
+         "Michael Wilson",
+         "ARI",
+         0.055
+        ],
+        [
+         "Van Jefferson",
+         "WAS",
+         0.0282
+        ],
+        [
+         "Jayden Daniels",
+         "WAS",
+         0.027
+        ]
+       ],
+       "pred": "Trey McBride",
+       "pred_p": 0.0842,
+       "act": "Jacory Croskey-Merritt",
+       "hit": false
+      }
+     ]
     }
    ]
   },
   "anytime": {
-   "week": 12,
+   "week": 13,
    "season": 2026,
-   "as_of": "2026-11-28",
-   "note": "Week 12 Anytime TD -- P = 1-exp(-lam), lam = team expected offensive TDs x player share of team TDs. Team rate shrunk 5 games toward league average (lam_league = 2.475 off TDs/team-game). Same top-5 players and shares as First TD.",
+   "as_of": "2026-12-02",
+   "note": "Week 13 Anytime TD -- P = 1-exp(-lam), lam = team expected offensive TDs x player share of team TDs. Team rate shrunk 5 games toward league average (lam_league = 2.464 off TDs/team-game). Same top-5 players and shares as First TD.",
    "games": [
     {
-     "away": "GB",
-     "home": "LA",
-     "date": "2026-11-25",
-     "time": "8:00 PM",
-     "players": [
-      {
-       "n": "Christian Watson",
-       "s": "away",
-       "pos": "WR",
-       "sh": 22.7,
-       "p": 0.4405
-      },
-      {
-       "n": "Matthew Golden",
-       "s": "away",
-       "pos": "WR",
-       "sh": 17.9,
-       "p": 0.3674
-      },
-      {
-       "n": "MarShawn Lloyd",
-       "s": "away",
-       "pos": "RB",
-       "sh": 13.3,
-       "p": 0.2884
-      },
-      {
-       "n": "Josh Jacobs (Q)",
-       "s": "away",
-       "pos": "RB",
-       "sh": 11.0,
-       "p": 0.2453
-      },
-      {
-       "n": "Tucker Kraft",
-       "s": "away",
-       "pos": "TE",
-       "sh": 11.0,
-       "p": 0.2453
-      },
-      {
-       "n": "Kyren Williams",
-       "s": "home",
-       "pos": "RB",
-       "sh": 24.5,
-       "p": 0.5076
-      },
-      {
-       "n": "Blake Corum",
-       "s": "home",
-       "pos": "RB",
-       "sh": 17.0,
-       "p": 0.3884
-      },
-      {
-       "n": "Davante Adams",
-       "s": "home",
-       "pos": "WR",
-       "sh": 15.2,
-       "p": 0.3557
-      },
-      {
-       "n": "Puka Nacua",
-       "s": "home",
-       "pos": "WR",
-       "sh": 11.2,
-       "p": 0.2767
-      },
-      {
-       "n": "Tyler Higbee",
-       "s": "home",
-       "pos": "TE",
-       "sh": 11.2,
-       "p": 0.2767
-      }
-     ],
-     "awayRec": "6-4",
-     "homeRec": "6-4"
-    },
-    {
-     "away": "CHI",
-     "home": "DET",
-     "date": "2026-11-26",
-     "time": "1:00 PM",
-     "players": [
-      {
-       "n": "D'Andre Swift",
-       "s": "away",
-       "pos": "RB",
-       "sh": 32.3,
-       "p": 0.5898
-      },
-      {
-       "n": "Luther Burden III",
-       "s": "away",
-       "pos": "WR",
-       "sh": 15.0,
-       "p": 0.3388
-      },
-      {
-       "n": "Kyle Monangai",
-       "s": "away",
-       "pos": "RB",
-       "sh": 13.0,
-       "p": 0.3013
-      },
-      {
-       "n": "Colston Loveland",
-       "s": "away",
-       "pos": "TE",
-       "sh": 9.3,
-       "p": 0.2263
-      },
-      {
-       "n": "Rome Odunze",
-       "s": "away",
-       "pos": "WR",
-       "sh": 6.9,
-       "p": 0.1733
-      },
-      {
-       "n": "Jahmyr Gibbs",
-       "s": "home",
-       "pos": "RB",
-       "sh": 38.2,
-       "p": 0.6931
-      },
-      {
-       "n": "Amon-Ra St. Brown",
-       "s": "home",
-       "pos": "WR",
-       "sh": 20.0,
-       "p": 0.4612
-      },
-      {
-       "n": "Jameson Williams",
-       "s": "home",
-       "pos": "WR",
-       "sh": 11.9,
-       "p": 0.3078
-      },
-      {
-       "n": "Sam LaPorta",
-       "s": "home",
-       "pos": "TE",
-       "sh": 6.4,
-       "p": 0.1795
-      },
-      {
-       "n": "Isaac TeSlaa",
-       "s": "home",
-       "pos": "WR",
-       "sh": 2.8,
-       "p": 0.0829
-      }
-     ],
-     "awayRec": "8-2",
-     "homeRec": "8-2"
-    },
-    {
-     "away": "PHI",
-     "home": "DAL",
-     "date": "2026-11-26",
-     "time": "4:30 PM",
-     "players": [
-      {
-       "n": "Saquon Barkley",
-       "s": "away",
-       "pos": "RB",
-       "sh": 30.0,
-       "p": 0.4661
-      },
-      {
-       "n": "Darius Cooper",
-       "s": "away",
-       "pos": "WR",
-       "sh": 13.4,
-       "p": 0.2444
-      },
-      {
-       "n": "Dameon Pierce",
-       "s": "away",
-       "pos": "RB",
-       "sh": 9.9,
-       "p": 0.1871
-      },
-      {
-       "n": "Dallas Goedert",
-       "s": "away",
-       "pos": "TE",
-       "sh": 8.9,
-       "p": 0.1699
-      },
-      {
-       "n": "DeVonta Smith",
-       "s": "away",
-       "pos": "WR",
-       "sh": 6.3,
-       "p": 0.1235
-      },
-      {
-       "n": "Javonte Williams",
-       "s": "home",
-       "pos": "RB",
-       "sh": 32.9,
-       "p": 0.6525
-      },
-      {
-       "n": "CeeDee Lamb",
-       "s": "home",
-       "pos": "WR",
-       "sh": 16.0,
-       "p": 0.402
-      },
-      {
-       "n": "George Pickens",
-       "s": "home",
-       "pos": "WR",
-       "sh": 9.0,
-       "p": 0.2511
-      },
-      {
-       "n": "James Mitchell",
-       "s": "home",
-       "pos": "TE",
-       "sh": 4.9,
-       "p": 0.1457
-      },
-      {
-       "n": "Ryan Flournoy",
-       "s": "home",
-       "pos": "WR",
-       "sh": 4.5,
-       "p": 0.1346
-      }
-     ],
-     "awayRec": "3-7",
-     "homeRec": "5-6"
-    },
-    {
      "away": "KC",
-     "home": "BUF",
-     "date": "2026-11-26",
-     "time": "8:20 PM",
+     "home": "LA",
+     "date": "2026-12-03",
+     "time": "8:15 PM",
      "players": [
+      {
+       "n": "Kenneth Walker III",
+       "s": "away",
+       "pos": "RB",
+       "sh": 37.2,
+       "p": 0.6594
+      },
       {
        "n": "Emmett Johnson",
        "s": "away",
        "pos": "RB",
-       "sh": 12.6,
-       "p": 0.3171
+       "sh": 14.4,
+       "p": 0.3409
       },
       {
        "n": "Travis Kelce",
        "s": "away",
        "pos": "TE",
-       "sh": 11.0,
-       "p": 0.2832
+       "sh": 10.8,
+       "p": 0.2685
       },
       {
        "n": "Rashee Rice",
        "s": "away",
        "pos": "WR",
-       "sh": 7.9,
-       "p": 0.2127
+       "sh": 7.7,
+       "p": 0.1998
       },
       {
        "n": "Patrick Mahomes",
        "s": "away",
        "pos": "QB",
-       "sh": 5.4,
-       "p": 0.1508
+       "sh": 5.2,
+       "p": 0.1398
       },
       {
-       "n": "Xavier Worthy",
-       "s": "away",
-       "pos": "WR",
-       "sh": 5.1,
-       "p": 0.1431
-      },
-      {
-       "n": "Josh Allen",
-       "s": "home",
-       "pos": "QB",
-       "sh": 26.9,
-       "p": 0.5727
-      },
-      {
-       "n": "James Cook",
+       "n": "Kyren Williams",
        "s": "home",
        "pos": "RB",
-       "sh": 22.0,
-       "p": 0.5011
+       "sh": 28.8,
+       "p": 0.5577
       },
       {
-       "n": "Keleki Latu",
+       "n": "Blake Corum",
        "s": "home",
-       "pos": "TE",
-       "sh": 6.1,
-       "p": 0.1754
+       "pos": "RB",
+       "sh": 16.5,
+       "p": 0.3733
       },
       {
-       "n": "Dalton Kincaid (Q)",
-       "s": "home",
-       "pos": "TE",
-       "sh": 3.9,
-       "p": 0.116
-      },
-      {
-       "n": "Khalil Shakir",
+       "n": "Davante Adams",
        "s": "home",
        "pos": "WR",
-       "sh": 3.7,
-       "p": 0.1104
+       "sh": 14.2,
+       "p": 0.3312
+      },
+      {
+       "n": "Puka Nacua",
+       "s": "home",
+       "pos": "WR",
+       "sh": 11.0,
+       "p": 0.2677
+      },
+      {
+       "n": "Tyler Higbee",
+       "s": "home",
+       "pos": "TE",
+       "sh": 10.4,
+       "p": 0.2551
       }
      ],
-     "awayRec": "8-2",
-     "homeRec": "9-1"
+     "awayRec": "8-3",
+     "homeRec": "7-4"
     },
     {
-     "away": "DEN",
-     "home": "PIT",
-     "date": "2026-11-27",
-     "time": "3:00 PM",
-     "players": [
-      {
-       "n": "J.K. Dobbins",
-       "s": "away",
-       "pos": "RB",
-       "sh": 18.2,
-       "p": 0.3569
-      },
-      {
-       "n": "Jonah Coleman",
-       "s": "away",
-       "pos": "RB",
-       "sh": 17.7,
-       "p": 0.349
-      },
-      {
-       "n": "Bo Nix",
-       "s": "away",
-       "pos": "QB",
-       "sh": 9.2,
-       "p": 0.2
-      },
-      {
-       "n": "Courtland Sutton",
-       "s": "away",
-       "pos": "WR",
-       "sh": 8.8,
-       "p": 0.1922
-      },
-      {
-       "n": "Nate Adkins",
-       "s": "away",
-       "pos": "TE",
-       "sh": 6.7,
-       "p": 0.15
-      },
-      {
-       "n": "Jaylen Warren",
-       "s": "home",
-       "pos": "RB",
-       "sh": 17.7,
-       "p": 0.3175
-      },
-      {
-       "n": "Pat Freiermuth",
-       "s": "home",
-       "pos": "TE",
-       "sh": 13.9,
-       "p": 0.2592
-      },
-      {
-       "n": "Roman Wilson",
-       "s": "home",
-       "pos": "WR",
-       "sh": 12.7,
-       "p": 0.2398
-      },
-      {
-       "n": "Darnell Washington",
-       "s": "home",
-       "pos": "TE",
-       "sh": 12.0,
-       "p": 0.2282
-      },
-      {
-       "n": "Rico Dowdle",
-       "s": "home",
-       "pos": "RB",
-       "sh": 11.1,
-       "p": 0.2131
-      }
-     ],
-     "awayRec": "8-2",
-     "homeRec": "6-4"
-    },
-    {
-     "away": "NO",
-     "home": "CIN",
-     "date": "2026-11-29",
+     "away": "DET",
+     "home": "ATL",
+     "date": "2026-12-06",
      "time": "1:00 PM",
      "players": [
       {
-       "n": "Alvin Kamara",
+       "n": "Jahmyr Gibbs",
        "s": "away",
        "pos": "RB",
-       "sh": 13.7,
-       "p": 0.2826
+       "sh": 41.1,
+       "p": 0.7254
       },
       {
-       "n": "Lamar Miller",
-       "s": "away",
-       "pos": "RB",
-       "sh": 12.3,
-       "p": 0.2578
-      },
-      {
-       "n": "Devaughn Vele",
+       "n": "Amon-Ra St. Brown",
        "s": "away",
        "pos": "WR",
-       "sh": 7.3,
-       "p": 0.1622
+       "sh": 18.7,
+       "p": 0.4446
       },
       {
-       "n": "Tyler Shough",
-       "s": "away",
-       "pos": "QB",
-       "sh": 7.3,
-       "p": 0.1622
-      },
-      {
-       "n": "Chris Olave",
+       "n": "Jameson Williams",
        "s": "away",
        "pos": "WR",
-       "sh": 6.5,
-       "p": 0.1458
+       "sh": 11.2,
+       "p": 0.2969
       },
       {
-       "n": "Mike Gesicki",
-       "s": "home",
-       "pos": "TE",
-       "sh": 15.5,
-       "p": 0.387
-      },
-      {
-       "n": "Ja'Marr Chase",
-       "s": "home",
-       "pos": "WR",
-       "sh": 15.5,
-       "p": 0.387
-      },
-      {
-       "n": "Tee Higgins (Q)",
-       "s": "home",
-       "pos": "WR",
-       "sh": 12.6,
-       "p": 0.3283
-      },
-      {
-       "n": "Chase Brown",
-       "s": "home",
-       "pos": "RB",
-       "sh": 12.4,
-       "p": 0.324
-      },
-      {
-       "n": "Samaje Perine",
-       "s": "home",
-       "pos": "RB",
-       "sh": 7.3,
-       "p": 0.2059
-      }
-     ],
-     "awayRec": "3-7",
-     "homeRec": "7-3"
-    },
-    {
-     "away": "BAL",
-     "home": "HOU",
-     "date": "2026-11-29",
-     "time": "1:00 PM",
-     "players": [
-      {
-       "n": "Derrick Henry",
-       "s": "away",
-       "pos": "RB",
-       "sh": 37.4,
-       "p": 0.5922
-      },
-      {
-       "n": "Zay Flowers",
-       "s": "away",
-       "pos": "WR",
-       "sh": 10.3,
-       "p": 0.2189
-      },
-      {
-       "n": "Rashod Bateman",
-       "s": "away",
-       "pos": "WR",
-       "sh": 7.1,
-       "p": 0.1566
-      },
-      {
-       "n": "Josh Cuevas",
+       "n": "Sam LaPorta",
        "s": "away",
        "pos": "TE",
-       "sh": 6.0,
-       "p": 0.134
+       "sh": 6.4,
+       "p": 0.1823
       },
       {
-       "n": "Justice Hill",
-       "s": "away",
-       "pos": "RB",
-       "sh": 4.8,
-       "p": 0.1088
-      },
-      {
-       "n": "Nico Collins",
-       "s": "home",
-       "pos": "WR",
-       "sh": 21.7,
-       "p": 0.4423
-      },
-      {
-       "n": "David Montgomery",
-       "s": "home",
-       "pos": "RB",
-       "sh": 15.8,
-       "p": 0.3464
-      },
-      {
-       "n": "Woody Marks",
-       "s": "home",
-       "pos": "RB",
-       "sh": 10.8,
-       "p": 0.2522
-      },
-      {
-       "n": "Xavier Hutchinson",
-       "s": "home",
-       "pos": "WR",
-       "sh": 10.8,
-       "p": 0.2522
-      },
-      {
-       "n": "Foster Moreau",
-       "s": "home",
-       "pos": "TE",
-       "sh": 9.9,
-       "p": 0.2339
-      }
-     ],
-     "awayRec": "4-7",
-     "homeRec": "4-6"
-    },
-    {
-     "away": "NYG",
-     "home": "IND",
-     "date": "2026-11-29",
-     "time": "1:00 PM",
-     "players": [
-      {
-       "n": "Cam Skattebo",
-       "s": "away",
-       "pos": "RB",
-       "sh": 22.8,
-       "p": 0.4159
-      },
-      {
-       "n": "Tyrone Tracy Jr.",
-       "s": "away",
-       "pos": "RB",
-       "sh": 15.6,
-       "p": 0.3078
-      },
-      {
-       "n": "Isaiah Likely",
-       "s": "away",
-       "pos": "TE",
-       "sh": 15.3,
-       "p": 0.3029
-      },
-      {
-       "n": "Jameis Winston",
-       "s": "away",
-       "pos": "QB",
-       "sh": 9.9,
-       "p": 0.2082
-      },
-      {
-       "n": "Malik Nabers",
+       "n": "Isaac TeSlaa",
        "s": "away",
        "pos": "WR",
-       "sh": 8.9,
-       "p": 0.1893
+       "sh": 3.0,
+       "p": 0.09
       },
-      {
-       "n": "Jonathan Taylor",
-       "s": "home",
-       "pos": "RB",
-       "sh": 37.8,
-       "p": 0.5234
-      },
-      {
-       "n": "Tyler Warren",
-       "s": "home",
-       "pos": "TE",
-       "sh": 11.9,
-       "p": 0.2081
-      },
-      {
-       "n": "Josh Downs",
-       "s": "home",
-       "pos": "WR",
-       "sh": 4.5,
-       "p": 0.0844
-      },
-      {
-       "n": "Daniel Jones",
-       "s": "home",
-       "pos": "QB",
-       "sh": 3.9,
-       "p": 0.0736
-      },
-      {
-       "n": "Laquon Treadwell",
-       "s": "home",
-       "pos": "WR",
-       "sh": 3.1,
-       "p": 0.059
-      }
-     ],
-     "awayRec": "6-3-1",
-     "homeRec": "3-8"
-    },
-    {
-     "away": "NYJ",
-     "home": "MIA",
-     "date": "2026-11-29",
-     "time": "1:00 PM",
-     "players": [
-      {
-       "n": "Breece Hall",
-       "s": "away",
-       "pos": "RB",
-       "sh": 16.3,
-       "p": 0.2809
-      },
-      {
-       "n": "Braelon Allen",
-       "s": "away",
-       "pos": "RB",
-       "sh": 13.6,
-       "p": 0.2405
-      },
-      {
-       "n": "Kenyon Sadiq",
-       "s": "away",
-       "pos": "TE",
-       "sh": 12.3,
-       "p": 0.2203
-      },
-      {
-       "n": "Garrett Wilson",
-       "s": "away",
-       "pos": "WR",
-       "sh": 12.2,
-       "p": 0.2187
-      },
-      {
-       "n": "Sterling Shepard",
-       "s": "away",
-       "pos": "WR",
-       "sh": 5.3,
-       "p": 0.1017
-      },
-      {
-       "n": "Ollie Gordon II",
-       "s": "home",
-       "pos": "RB",
-       "sh": 25.3,
-       "p": 0.3698
-      },
-      {
-       "n": "Caleb Douglas",
-       "s": "home",
-       "pos": "WR",
-       "sh": 10.9,
-       "p": 0.1804
-      },
-      {
-       "n": "Malik Willis",
-       "s": "home",
-       "pos": "QB",
-       "sh": 10.8,
-       "p": 0.1789
-      },
-      {
-       "n": "Malik Washington",
-       "s": "home",
-       "pos": "WR",
-       "sh": 9.2,
-       "p": 0.1546
-      },
-      {
-       "n": "Kevin Coleman Jr.",
-       "s": "home",
-       "pos": "WR",
-       "sh": 6.3,
-       "p": 0.1086
-      }
-     ],
-     "awayRec": "3-8",
-     "homeRec": "1-9"
-    },
-    {
-     "away": "ATL",
-     "home": "MIN",
-     "date": "2026-11-29",
-     "time": "1:00 PM",
-     "players": [
       {
        "n": "Bijan Robinson",
-       "s": "away",
+       "s": "home",
        "pos": "RB",
-       "sh": 27.9,
-       "p": 0.4624
+       "sh": 25.9,
+       "p": 0.4354
       },
       {
-       "n": "Kyle Pitts",
-       "s": "away",
-       "pos": "TE",
-       "sh": 13.2,
+       "n": "Bijan Robinson",
+       "s": "home",
+       "pos": "RB",
+       "sh": 13.3,
        "p": 0.2544
       },
       {
-       "n": "Bijan Robinson",
-       "s": "away",
-       "pos": "RB",
-       "sh": 8.6,
-       "p": 0.1741
+       "n": "Kyle Pitts",
+       "s": "home",
+       "pos": "TE",
+       "sh": 11.9,
+       "p": 0.231
       },
       {
        "n": "Charlie Woerner",
-       "s": "away",
+       "s": "home",
        "pos": "TE",
-       "sh": 7.2,
-       "p": 0.148
+       "sh": 6.8,
+       "p": 0.1394
       },
       {
        "n": "Drake London",
-       "s": "away",
-       "pos": "WR",
-       "sh": 4.3,
-       "p": 0.0912
-      },
-      {
-       "n": "Aaron Jones",
-       "s": "home",
-       "pos": "RB",
-       "sh": 20.4,
-       "p": 0.3109
-      },
-      {
-       "n": "Justin Jefferson",
        "s": "home",
        "pos": "WR",
-       "sh": 18.8,
-       "p": 0.2905
-      },
-      {
-       "n": "T.J. Hockenson",
-       "s": "home",
-       "pos": "TE",
-       "sh": 11.0,
-       "p": 0.1819
-      },
-      {
-       "n": "Jordan Mason",
-       "s": "home",
-       "pos": "RB",
-       "sh": 7.7,
-       "p": 0.1311
-      },
-      {
-       "n": "Myles Price",
-       "s": "home",
-       "pos": "WR",
-       "sh": 7.3,
-       "p": 0.1247
+       "sh": 4.0,
+       "p": 0.0845
       }
      ],
-     "awayRec": "3-7",
-     "homeRec": "7-3"
+     "awayRec": "8-3",
+     "homeRec": "3-8"
     },
     {
-     "away": "TEN",
-     "home": "JAX",
-     "date": "2026-11-29",
+     "away": "JAX",
+     "home": "CHI",
+     "date": "2026-12-06",
      "time": "1:00 PM",
      "players": [
       {
-       "n": "Tony Pollard",
+       "n": "Chris Rodriguez Jr.",
        "s": "away",
        "pos": "RB",
-       "sh": 34.0,
-       "p": 0.509
-      },
-      {
-       "n": "Cam Ward",
-       "s": "away",
-       "pos": "QB",
-       "sh": 12.9,
-       "p": 0.2365
-      },
-      {
-       "n": "Wan'Dale Robinson",
-       "s": "away",
-       "pos": "WR",
-       "sh": 12.3,
-       "p": 0.2269
-      },
-      {
-       "n": "Carnell Tate",
-       "s": "away",
-       "pos": "WR",
-       "sh": 5.5,
-       "p": 0.1087
-      },
-      {
-       "n": "Elic Ayomanor",
-       "s": "away",
-       "pos": "WR",
-       "sh": 4.4,
-       "p": 0.0879
+       "sh": 12.1,
+       "p": 0.3008
       },
       {
        "n": "Brian Thomas Jr.",
-       "s": "home",
+       "s": "away",
        "pos": "WR",
-       "sh": 12.1,
-       "p": 0.2952
-      },
-      {
-       "n": "Chris Rodriguez Jr.",
-       "s": "home",
-       "pos": "RB",
-       "sh": 9.3,
-       "p": 0.2358
+       "sh": 11.2,
+       "p": 0.282
       },
       {
        "n": "Josh Cameron",
-       "s": "home",
+       "s": "away",
        "pos": "WR",
-       "sh": 8.2,
-       "p": 0.2111
+       "sh": 8.3,
+       "p": 0.2177
       },
       {
        "n": "Jakobi Meyers",
-       "s": "home",
+       "s": "away",
        "pos": "WR",
-       "sh": 5.7,
-       "p": 0.1519
+       "sh": 5.3,
+       "p": 0.1451
       },
       {
        "n": "Brenton Strange",
+       "s": "away",
+       "pos": "TE",
+       "sh": 4.4,
+       "p": 0.122
+      },
+      {
+       "n": "D'Andre Swift",
+       "s": "home",
+       "pos": "RB",
+       "sh": 30.3,
+       "p": 0.584
+      },
+      {
+       "n": "Kyle Monangai",
+       "s": "home",
+       "pos": "RB",
+       "sh": 14.1,
+       "p": 0.3351
+      },
+      {
+       "n": "Luther Burden III",
+       "s": "home",
+       "pos": "WR",
+       "sh": 14.1,
+       "p": 0.3351
+      },
+      {
+       "n": "Colston Loveland",
        "s": "home",
        "pos": "TE",
-       "sh": 4.5,
-       "p": 0.122
+       "sh": 8.9,
+       "p": 0.2271
+      },
+      {
+       "n": "Rome Odunze",
+       "s": "home",
+       "pos": "WR",
+       "sh": 8.4,
+       "p": 0.2159
       }
      ],
-     "awayRec": "1-9",
-     "homeRec": "7-3"
+     "awayRec": "8-3",
+     "homeRec": "9-2"
     },
     {
-     "away": "NE",
-     "home": "LAC",
-     "date": "2026-11-29",
-     "time": "4:05 PM",
+     "away": "CIN",
+     "home": "CLE",
+     "date": "2026-12-06",
+     "time": "1:00 PM",
      "players": [
       {
-       "n": "Rhamondre Stevenson",
+       "n": "Ja'Marr Chase",
+       "s": "away",
+       "pos": "WR",
+       "sh": 15.1,
+       "p": 0.3721
+      },
+      {
+       "n": "Mike Gesicki",
+       "s": "away",
+       "pos": "TE",
+       "sh": 14.7,
+       "p": 0.3644
+      },
+      {
+       "n": "Tee Higgins",
+       "s": "away",
+       "pos": "WR",
+       "sh": 11.9,
+       "p": 0.3071
+      },
+      {
+       "n": "Chase Brown",
        "s": "away",
        "pos": "RB",
-       "sh": 13.3,
-       "p": 0.2884
+       "sh": 11.5,
+       "p": 0.2985
       },
       {
-       "n": "DeMario Douglas",
+       "n": "Joe Burrow",
        "s": "away",
-       "pos": "WR",
-       "sh": 10.2,
-       "p": 0.2296
+       "pos": "QB",
+       "sh": 9.4,
+       "p": 0.2515
       },
       {
-       "n": "Eli Raridon",
-       "s": "away",
-       "pos": "TE",
-       "sh": 8.7,
-       "p": 0.1995
-      },
-      {
-       "n": "Hunter Henry",
-       "s": "away",
-       "pos": "TE",
-       "sh": 5.0,
-       "p": 0.12
-      },
-      {
-       "n": "Efton Chism III",
-       "s": "away",
-       "pos": "WR",
-       "sh": 4.7,
-       "p": 0.1133
-      },
-      {
-       "n": "Omarion Hampton",
+       "n": "Quinshon Judkins",
        "s": "home",
        "pos": "RB",
-       "sh": 19.3,
-       "p": 0.3058
+       "sh": 19.4,
+       "p": 0.316
+      },
+      {
+       "n": "Harold Fannin Jr.",
+       "s": "home",
+       "pos": "TE",
+       "sh": 13.5,
+       "p": 0.2322
+      },
+      {
+       "n": "KC Concepcion",
+       "s": "home",
+       "pos": "WR",
+       "sh": 10.8,
+       "p": 0.1905
+      },
+      {
+       "n": "Denzel Boston",
+       "s": "home",
+       "pos": "WR",
+       "sh": 8.9,
+       "p": 0.1599
+      },
+      {
+       "n": "Jerry Jeudy",
+       "s": "home",
+       "pos": "WR",
+       "sh": 6.5,
+       "p": 0.1195
+      }
+     ],
+     "awayRec": "8-3",
+     "homeRec": "6-5"
+    },
+    {
+     "away": "GB",
+     "home": "NO",
+     "date": "2026-12-06",
+     "time": "1:00 PM",
+     "players": [
+      {
+       "n": "Christian Watson",
+       "s": "away",
+       "pos": "WR",
+       "sh": 22.9,
+       "p": 0.4304
+      },
+      {
+       "n": "Matthew Golden",
+       "s": "away",
+       "pos": "WR",
+       "sh": 17.5,
+       "p": 0.3495
+      },
+      {
+       "n": "MarShawn Lloyd",
+       "s": "away",
+       "pos": "RB",
+       "sh": 12.4,
+       "p": 0.2627
+      },
+      {
+       "n": "Tucker Kraft",
+       "s": "away",
+       "pos": "TE",
+       "sh": 10.4,
+       "p": 0.2255
+      },
+      {
+       "n": "Josh Jacobs",
+       "s": "away",
+       "pos": "RB",
+       "sh": 9.9,
+       "p": 0.216
+      },
+      {
+       "n": "Alvin Kamara",
+       "s": "home",
+       "pos": "RB",
+       "sh": 12.1,
+       "p": 0.2459
+      },
+      {
+       "n": "Lamar Miller",
+       "s": "home",
+       "pos": "RB",
+       "sh": 10.9,
+       "p": 0.2245
+      },
+      {
+       "n": "Devaughn Vele",
+       "s": "home",
+       "pos": "WR",
+       "sh": 8.9,
+       "p": 0.1875
+      },
+      {
+       "n": "Chris Olave",
+       "s": "home",
+       "pos": "WR",
+       "sh": 6.1,
+       "p": 0.1326
+      },
+      {
+       "n": "Travis Etienne",
+       "s": "home",
+       "pos": "RB",
+       "sh": 6.0,
+       "p": 0.1306
+      }
+     ],
+     "awayRec": "6-5",
+     "homeRec": "3-8"
+    },
+    {
+     "away": "SF",
+     "home": "NYG",
+     "date": "2026-12-06",
+     "time": "1:00 PM",
+     "players": [
+      {
+       "n": "Christian McCaffrey",
+       "s": "away",
+       "pos": "RB",
+       "sh": 34.8,
+       "p": 0.6864
+      },
+      {
+       "n": "Deebo Samuel Sr.",
+       "s": "away",
+       "pos": "WR",
+       "sh": 17.9,
+       "p": 0.4493
+      },
+      {
+       "n": "George Kittle",
+       "s": "away",
+       "pos": "TE",
+       "sh": 17.3,
+       "p": 0.4381
+      },
+      {
+       "n": "Mike Evans",
+       "s": "away",
+       "pos": "WR",
+       "sh": 11.6,
+       "p": 0.3206
+      },
+      {
+       "n": "Kaelon Black",
+       "s": "away",
+       "pos": "RB",
+       "sh": 5.9,
+       "p": 0.1785
+      },
+      {
+       "n": "Cam Skattebo",
+       "s": "home",
+       "pos": "RB",
+       "sh": 21.5,
+       "p": 0.4024
+      },
+      {
+       "n": "Tyrone Tracy Jr.",
+       "s": "home",
+       "pos": "RB",
+       "sh": 14.5,
+       "p": 0.2934
+      },
+      {
+       "n": "Isaiah Likely",
+       "s": "home",
+       "pos": "TE",
+       "sh": 13.5,
+       "p": 0.2763
+      },
+      {
+       "n": "Jameis Winston",
+       "s": "home",
+       "pos": "QB",
+       "sh": 10.2,
+       "p": 0.2167
+      },
+      {
+       "n": "Malik Nabers",
+       "s": "home",
+       "pos": "WR",
+       "sh": 7.6,
+       "p": 0.1664
+      }
+     ],
+     "awayRec": "10-1",
+     "homeRec": "7-3-1"
+    },
+    {
+     "away": "LAC",
+     "home": "TB",
+     "date": "2026-12-06",
+     "time": "1:00 PM",
+     "players": [
+      {
+       "n": "Omarion Hampton",
+       "s": "away",
+       "pos": "RB",
+       "sh": 25.3,
+       "p": 0.371
       },
       {
        "n": "Ladd McConkey",
-       "s": "home",
+       "s": "away",
        "pos": "WR",
        "sh": 9.4,
-       "p": 0.1629
+       "p": 0.1582
       },
       {
        "n": "Kimani Vidal",
-       "s": "home",
+       "s": "away",
        "pos": "RB",
-       "sh": 7.7,
-       "p": 0.1355
+       "sh": 7.3,
+       "p": 0.1252
       },
       {
        "n": "Oronde Gadsden II",
-       "s": "home",
+       "s": "away",
        "pos": "TE",
-       "sh": 4.1,
-       "p": 0.0746
+       "sh": 3.7,
+       "p": 0.0656
       },
       {
        "n": "Quentin Johnston",
+       "s": "away",
+       "pos": "WR",
+       "sh": 3.0,
+       "p": 0.0535
+      },
+      {
+       "n": "Bucky Irving",
+       "s": "home",
+       "pos": "RB",
+       "sh": 37.3,
+       "p": 0.561
+      },
+      {
+       "n": "Emeka Egbuka",
        "s": "home",
        "pos": "WR",
-       "sh": 3.2,
-       "p": 0.0587
+       "sh": 16.5,
+       "p": 0.3053
+      },
+      {
+       "n": "Ted Hurst III",
+       "s": "home",
+       "pos": "WR",
+       "sh": 9.7,
+       "p": 0.1927
+      },
+      {
+       "n": "Sean Tucker",
+       "s": "home",
+       "pos": "RB",
+       "sh": 5.2,
+       "p": 0.1084
+      },
+      {
+       "n": "Kenny Gainwell",
+       "s": "home",
+       "pos": "RB",
+       "sh": 4.0,
+       "p": 0.0845
       }
      ],
-     "awayRec": "5-5",
-     "homeRec": "1-9"
+     "awayRec": "1-10",
+     "homeRec": "3-8"
     },
     {
      "away": "WAS",
-     "home": "ARI",
-     "date": "2026-11-29",
-     "time": "4:25 PM",
+     "home": "TEN",
+     "date": "2026-12-06",
+     "time": "1:00 PM",
      "players": [
       {
        "n": "Jacory Croskey-Merritt",
        "s": "away",
        "pos": "RB",
-       "sh": 15.5,
-       "p": 0.2917
+       "sh": 22.6,
+       "p": 0.3928
       },
       {
        "n": "Rachaad White",
        "s": "away",
        "pos": "RB",
-       "sh": 15.4,
-       "p": 0.2901
+       "sh": 14.8,
+       "p": 0.2787
       },
       {
        "n": "Stefon Diggs",
        "s": "away",
        "pos": "WR",
-       "sh": 14.6,
-       "p": 0.2774
+       "sh": 13.5,
+       "p": 0.2577
       },
       {
        "n": "Van Jefferson",
        "s": "away",
        "pos": "WR",
        "sh": 7.1,
-       "p": 0.1461
+       "p": 0.1451
       },
       {
        "n": "Jayden Daniels",
        "s": "away",
        "pos": "QB",
-       "sh": 6.8,
-       "p": 0.1404
+       "sh": 5.9,
+       "p": 0.1221
+      },
+      {
+       "n": "Tony Pollard",
+       "s": "home",
+       "pos": "RB",
+       "sh": 31.8,
+       "p": 0.4843
+      },
+      {
+       "n": "Cam Ward",
+       "s": "home",
+       "pos": "QB",
+       "sh": 16.6,
+       "p": 0.2923
+      },
+      {
+       "n": "Wan'Dale Robinson",
+       "s": "home",
+       "pos": "WR",
+       "sh": 11.2,
+       "p": 0.208
+      },
+      {
+       "n": "Elic Ayomanor",
+       "s": "home",
+       "pos": "WR",
+       "sh": 5.6,
+       "p": 0.1101
+      },
+      {
+       "n": "Carnell Tate",
+       "s": "home",
+       "pos": "WR",
+       "sh": 5.2,
+       "p": 0.1026
+      }
+     ],
+     "awayRec": "5-5-1",
+     "homeRec": "1-10"
+    },
+    {
+     "away": "PHI",
+     "home": "ARI",
+     "date": "2026-12-06",
+     "time": "4:05 PM",
+     "players": [
+      {
+       "n": "Saquon Barkley",
+       "s": "away",
+       "pos": "RB",
+       "sh": 30.0,
+       "p": 0.4843
+      },
+      {
+       "n": "Darius Cooper",
+       "s": "away",
+       "pos": "WR",
+       "sh": 12.2,
+       "p": 0.2361
+      },
+      {
+       "n": "DeVonta Smith",
+       "s": "away",
+       "pos": "WR",
+       "sh": 10.1,
+       "p": 0.1998
+      },
+      {
+       "n": "Dallas Goedert",
+       "s": "away",
+       "pos": "TE",
+       "sh": 9.0,
+       "p": 0.1802
+      },
+      {
+       "n": "Will Shipley",
+       "s": "away",
+       "pos": "RB",
+       "sh": 6.3,
+       "p": 0.1298
       },
       {
        "n": "Trey McBride",
        "s": "home",
        "pos": "TE",
-       "sh": 14.4,
-       "p": 0.2392
+       "sh": 14.5,
+       "p": 0.2409
       },
       {
        "n": "Jeremiyah Love",
        "s": "home",
        "pos": "RB",
-       "sh": 14.2,
-       "p": 0.2363
+       "sh": 14.1,
+       "p": 0.2351
       },
       {
        "n": "Tyler Allgeier",
        "s": "home",
        "pos": "RB",
-       "sh": 11.4,
-       "p": 0.1946
+       "sh": 12.8,
+       "p": 0.216
       },
       {
        "n": "Teagan Quitoriano",
        "s": "home",
        "pos": "TE",
-       "sh": 10.2,
-       "p": 0.1761
+       "sh": 9.7,
+       "p": 0.1684
       },
       {
        "n": "Michael Wilson",
        "s": "home",
        "pos": "WR",
-       "sh": 9.4,
-       "p": 0.1634
-      }
-     ],
-     "awayRec": "4-5-1",
-     "homeRec": "3-8"
-    },
-    {
-     "away": "SEA",
-     "home": "SF",
-     "date": "2026-11-29",
-     "time": "4:25 PM",
-     "players": [
-      {
-       "n": "Jaxon Smith-Njigba",
-       "s": "away",
-       "pos": "WR",
-       "sh": 25.5,
-       "p": 0.4703
-      },
-      {
-       "n": "Emanuel Wilson",
-       "s": "away",
-       "pos": "RB",
-       "sh": 18.6,
-       "p": 0.3709
-      },
-      {
-       "n": "AJ Barner",
-       "s": "away",
-       "pos": "TE",
-       "sh": 11.6,
-       "p": 0.251
-      },
-      {
-       "n": "George Holani",
-       "s": "away",
-       "pos": "RB",
-       "sh": 5.8,
-       "p": 0.1346
-      },
-      {
-       "n": "Cooper Kupp",
-       "s": "away",
-       "pos": "WR",
-       "sh": 5.7,
-       "p": 0.1324
-      },
-      {
-       "n": "Christian McCaffrey",
-       "s": "home",
-       "pos": "RB",
-       "sh": 34.6,
-       "p": 0.6942
-      },
-      {
-       "n": "Deebo Samuel Sr.",
-       "s": "home",
-       "pos": "WR",
-       "sh": 17.7,
-       "p": 0.4545
-      },
-      {
-       "n": "George Kittle",
-       "s": "home",
-       "pos": "TE",
-       "sh": 16.5,
-       "p": 0.4317
-      },
-      {
-       "n": "Mike Evans (Q)",
-       "s": "home",
-       "pos": "WR",
-       "sh": 12.0,
-       "p": 0.337
-      },
-      {
-       "n": "Kaelon Black",
-       "s": "home",
-       "pos": "RB",
-       "sh": 5.9,
-       "p": 0.1829
-      }
-     ],
-     "awayRec": "6-4",
-     "homeRec": "9-1"
-    },
-    {
-     "away": "LV",
-     "home": "CLE",
-     "date": "2026-11-29",
-     "time": "8:20 PM",
-     "players": [
-      {
-       "n": "Ashton Jeanty",
-       "s": "away",
-       "pos": "RB",
-       "sh": 20.1,
-       "p": 0.4053
-      },
-      {
-       "n": "Brock Bowers (Q)",
-       "s": "away",
-       "pos": "TE",
-       "sh": 14.7,
-       "p": 0.3162
-      },
-      {
-       "n": "Tre Tucker",
-       "s": "away",
-       "pos": "WR",
-       "sh": 9.6,
-       "p": 0.2198
-      },
-      {
-       "n": "Jack Bech",
-       "s": "away",
-       "pos": "WR",
-       "sh": 7.9,
-       "p": 0.1847
-      },
-      {
-       "n": "Mike Washington Jr.",
-       "s": "away",
-       "pos": "RB",
-       "sh": 6.9,
-       "p": 0.1634
-      },
-      {
-       "n": "Quinshon Judkins",
-       "s": "home",
-       "pos": "RB",
-       "sh": 21.2,
-       "p": 0.349
-      },
-      {
-       "n": "Harold Fannin Jr.",
-       "s": "home",
-       "pos": "TE",
-       "sh": 14.4,
-       "p": 0.2529
-      },
-      {
-       "n": "KC Concepcion",
-       "s": "home",
-       "pos": "WR",
-       "sh": 10.4,
-       "p": 0.1899
-      },
-      {
-       "n": "Denzel Boston (Q)",
-       "s": "home",
-       "pos": "WR",
-       "sh": 9.5,
-       "p": 0.175
-      },
-      {
-       "n": "Deshaun Watson",
-       "s": "home",
-       "pos": "QB",
-       "sh": 7.3,
-       "p": 0.1374
+       "sh": 8.3,
+       "p": 0.146
       }
      ],
      "awayRec": "4-7",
-     "homeRec": "6-4"
+     "homeRec": "3-9"
+    },
+    {
+     "away": "MIA",
+     "home": "DEN",
+     "date": "2026-12-06",
+     "time": "4:05 PM",
+     "players": [
+      {
+       "n": "Ollie Gordon II",
+       "s": "away",
+       "pos": "RB",
+       "sh": 23.4,
+       "p": 0.3391
+      },
+      {
+       "n": "Caleb Douglas",
+       "s": "away",
+       "pos": "WR",
+       "sh": 10.6,
+       "p": 0.1711
+      },
+      {
+       "n": "Malik Willis",
+       "s": "away",
+       "pos": "QB",
+       "sh": 10.6,
+       "p": 0.1711
+      },
+      {
+       "n": "Malik Washington",
+       "s": "away",
+       "pos": "WR",
+       "sh": 9.0,
+       "p": 0.1473
+      },
+      {
+       "n": "Kevin Coleman Jr.",
+       "s": "away",
+       "pos": "WR",
+       "sh": 6.1,
+       "p": 0.1023
+      },
+      {
+       "n": "J.K. Dobbins",
+       "s": "home",
+       "pos": "RB",
+       "sh": 18.7,
+       "p": 0.3459
+      },
+      {
+       "n": "Jonah Coleman",
+       "s": "home",
+       "pos": "RB",
+       "sh": 17.7,
+       "p": 0.3309
+      },
+      {
+       "n": "Courtland Sutton",
+       "s": "home",
+       "pos": "WR",
+       "sh": 8.7,
+       "p": 0.1792
+      },
+      {
+       "n": "Bo Nix",
+       "s": "home",
+       "pos": "QB",
+       "sh": 8.4,
+       "p": 0.1736
+      },
+      {
+       "n": "Nate Adkins",
+       "s": "home",
+       "pos": "TE",
+       "sh": 6.3,
+       "p": 0.1332
+      }
+     ],
+     "awayRec": "1-10",
+     "homeRec": "8-3"
     },
     {
      "away": "CAR",
-     "home": "TB",
-     "date": "2026-11-30",
-     "time": "8:15 PM",
+     "home": "MIN",
+     "date": "2026-12-06",
+     "time": "4:25 PM",
      "players": [
       {
        "n": "Chuba Hubbard",
        "s": "away",
        "pos": "RB",
-       "sh": 40.5,
-       "p": 0.6728
+       "sh": 45.2,
+       "p": 0.7298
       },
       {
        "n": "Tetairoa McMillan",
        "s": "away",
        "pos": "WR",
-       "sh": 9.8,
-       "p": 0.2369
+       "sh": 8.4,
+       "p": 0.2159
       },
       {
        "n": "Tommy Tremble",
        "s": "away",
        "pos": "TE",
-       "sh": 9.2,
-       "p": 0.2241
+       "sh": 8.3,
+       "p": 0.2136
       },
       {
        "n": "Jalen Coker",
        "s": "away",
        "pos": "WR",
-       "sh": 7.7,
-       "p": 0.1914
+       "sh": 7.3,
+       "p": 0.1905
       },
       {
        "n": "Darren Waller",
        "s": "away",
        "pos": "TE",
-       "sh": 6.2,
-       "p": 0.1572
+       "sh": 5.1,
+       "p": 0.1373
       },
       {
-       "n": "Bucky Irving",
+       "n": "Aaron Jones",
        "s": "home",
        "pos": "RB",
-       "sh": 36.8,
-       "p": 0.5481
+       "sh": 20.2,
+       "p": 0.318
       },
       {
-       "n": "Emeka Egbuka",
+       "n": "Justin Jefferson",
        "s": "home",
        "pos": "WR",
-       "sh": 15.8,
-       "p": 0.289
+       "sh": 16.1,
+       "p": 0.2629
       },
       {
-       "n": "Ted Hurst III",
+       "n": "T.J. Hockenson",
+       "s": "home",
+       "pos": "TE",
+       "sh": 12.0,
+       "p": 0.2034
+      },
+      {
+       "n": "Myles Price",
        "s": "home",
        "pos": "WR",
-       "sh": 10.9,
-       "p": 0.2096
+       "sh": 10.7,
+       "p": 0.1835
       },
       {
-       "n": "Sean Tucker",
+       "n": "Jordan Mason",
        "s": "home",
        "pos": "RB",
-       "sh": 6.7,
-       "p": 0.1346
-      },
-      {
-       "n": "Kenny Gainwell",
-       "s": "home",
-       "pos": "RB",
-       "sh": 4.9,
-       "p": 0.1004
+       "sh": 8.7,
+       "p": 0.152
       }
      ],
-     "awayRec": "5-5",
-     "homeRec": "3-7"
+     "awayRec": "6-5",
+     "homeRec": "8-3"
+    },
+    {
+     "away": "BUF",
+     "home": "NE",
+     "date": "2026-12-06",
+     "time": "4:25 PM",
+     "players": [
+      {
+       "n": "James Cook",
+       "s": "away",
+       "pos": "RB",
+       "sh": 30.9,
+       "p": 0.6067
+      },
+      {
+       "n": "Josh Allen",
+       "s": "away",
+       "pos": "QB",
+       "sh": 28.6,
+       "p": 0.5784
+      },
+      {
+       "n": "Keleki Latu",
+       "s": "away",
+       "pos": "TE",
+       "sh": 6.3,
+       "p": 0.1733
+      },
+      {
+       "n": "Khalil Shakir",
+       "s": "away",
+       "pos": "WR",
+       "sh": 5.1,
+       "p": 0.1427
+      },
+      {
+       "n": "Dalton Kincaid",
+       "s": "away",
+       "pos": "TE",
+       "sh": 4.3,
+       "p": 0.1218
+      },
+      {
+       "n": "Rhamondre Stevenson",
+       "s": "home",
+       "pos": "RB",
+       "sh": 18.5,
+       "p": 0.394
+      },
+      {
+       "n": "DeMario Douglas",
+       "s": "home",
+       "pos": "WR",
+       "sh": 8.9,
+       "p": 0.2141
+      },
+      {
+       "n": "Eli Raridon",
+       "s": "home",
+       "pos": "TE",
+       "sh": 7.7,
+       "p": 0.1882
+      },
+      {
+       "n": "Hunter Henry",
+       "s": "home",
+       "pos": "TE",
+       "sh": 4.9,
+       "p": 0.1242
+      },
+      {
+       "n": "Mack Hollins",
+       "s": "home",
+       "pos": "WR",
+       "sh": 4.7,
+       "p": 0.1195
+      }
+     ],
+     "awayRec": "10-1",
+     "homeRec": "6-5"
+    },
+    {
+     "away": "HOU",
+     "home": "PIT",
+     "date": "2026-12-06",
+     "time": "8:20 PM",
+     "players": [
+      {
+       "n": "Nico Collins",
+       "s": "away",
+       "pos": "WR",
+       "sh": 20.8,
+       "p": 0.4231
+      },
+      {
+       "n": "David Montgomery",
+       "s": "away",
+       "pos": "RB",
+       "sh": 15.3,
+       "p": 0.3328
+      },
+      {
+       "n": "Xavier Hutchinson",
+       "s": "away",
+       "pos": "WR",
+       "sh": 10.1,
+       "p": 0.2344
+      },
+      {
+       "n": "Woody Marks",
+       "s": "away",
+       "pos": "RB",
+       "sh": 9.8,
+       "p": 0.2283
+      },
+      {
+       "n": "Foster Moreau",
+       "s": "away",
+       "pos": "TE",
+       "sh": 9.1,
+       "p": 0.2139
+      },
+      {
+       "n": "Jaylen Warren",
+       "s": "home",
+       "pos": "RB",
+       "sh": 18.5,
+       "p": 0.3197
+      },
+      {
+       "n": "DK Metcalf",
+       "s": "home",
+       "pos": "WR",
+       "sh": 12.4,
+       "p": 0.2276
+      },
+      {
+       "n": "Pat Freiermuth",
+       "s": "home",
+       "pos": "TE",
+       "sh": 12.4,
+       "p": 0.2276
+      },
+      {
+       "n": "Roman Wilson",
+       "s": "home",
+       "pos": "WR",
+       "sh": 12.3,
+       "p": 0.226
+      },
+      {
+       "n": "Darnell Washington",
+       "s": "home",
+       "pos": "TE",
+       "sh": 11.1,
+       "p": 0.2064
+      }
+     ],
+     "awayRec": "5-6",
+     "homeRec": "7-4"
+    },
+    {
+     "away": "DAL",
+     "home": "SEA",
+     "date": "2026-12-07",
+     "time": "8:15 PM",
+     "players": [
+      {
+       "n": "Javonte Williams",
+       "s": "away",
+       "pos": "RB",
+       "sh": 37.5,
+       "p": 0.7113
+      },
+      {
+       "n": "CeeDee Lamb",
+       "s": "away",
+       "pos": "WR",
+       "sh": 14.5,
+       "p": 0.3814
+      },
+      {
+       "n": "George Pickens",
+       "s": "away",
+       "pos": "WR",
+       "sh": 8.1,
+       "p": 0.2354
+      },
+      {
+       "n": "James Mitchell",
+       "s": "away",
+       "pos": "TE",
+       "sh": 5.0,
+       "p": 0.1527
+      },
+      {
+       "n": "Dak Prescott",
+       "s": "away",
+       "pos": "QB",
+       "sh": 3.9,
+       "p": 0.1212
+      },
+      {
+       "n": "Jaxon Smith-Njigba",
+       "s": "home",
+       "pos": "WR",
+       "sh": 25.8,
+       "p": 0.4695
+      },
+      {
+       "n": "Emanuel Wilson",
+       "s": "home",
+       "pos": "RB",
+       "sh": 17.0,
+       "p": 0.3415
+      },
+      {
+       "n": "AJ Barner",
+       "s": "home",
+       "pos": "TE",
+       "sh": 10.8,
+       "p": 0.2331
+      },
+      {
+       "n": "Cooper Kupp",
+       "s": "home",
+       "pos": "WR",
+       "sh": 9.9,
+       "p": 0.216
+      },
+      {
+       "n": "Jadarian Price",
+       "s": "home",
+       "pos": "RB",
+       "sh": 5.6,
+       "p": 0.1286
+      }
+     ],
+     "awayRec": "5-7",
+     "homeRec": "6-5"
     }
    ]
   },
@@ -35392,10 +35854,1050 @@
        "hit": true
       }
      ]
+    },
+    {
+     "week": 12,
+     "scored_at": "2026-12-02",
+     "games": [
+      {
+       "g": "ATL@MIN",
+       "d": "2026-11-29",
+       "p": [
+        [
+         "Bijan Robinson",
+         "ATL",
+         0.4624
+        ],
+        [
+         "Aaron Jones",
+         "MIN",
+         0.3109
+        ],
+        [
+         "Justin Jefferson",
+         "MIN",
+         0.2905
+        ],
+        [
+         "Kyle Pitts",
+         "ATL",
+         0.2544
+        ],
+        [
+         "T.J. Hockenson",
+         "MIN",
+         0.1819
+        ],
+        [
+         "Bijan Robinson",
+         "ATL",
+         0.1741
+        ],
+        [
+         "Charlie Woerner",
+         "ATL",
+         0.148
+        ],
+        [
+         "Jordan Mason",
+         "MIN",
+         0.1311
+        ],
+        [
+         "Myles Price",
+         "MIN",
+         0.1247
+        ],
+        [
+         "Drake London",
+         "ATL",
+         0.0912
+        ]
+       ],
+       "pred": "Bijan Robinson",
+       "pred_p": 0.4624,
+       "act": [
+        "T.J. Hockenson",
+        "Bijan Robinson",
+        "Michael Penix Jr.",
+        "Aaron Jones",
+        "Jordan Mason"
+       ],
+       "hit": true
+      },
+      {
+       "g": "BAL@HOU",
+       "d": "2026-11-29",
+       "p": [
+        [
+         "Derrick Henry",
+         "BAL",
+         0.5922
+        ],
+        [
+         "Nico Collins",
+         "HOU",
+         0.4423
+        ],
+        [
+         "David Montgomery",
+         "HOU",
+         0.3464
+        ],
+        [
+         "Woody Marks",
+         "HOU",
+         0.2522
+        ],
+        [
+         "Xavier Hutchinson",
+         "HOU",
+         0.2522
+        ],
+        [
+         "Foster Moreau",
+         "HOU",
+         0.2339
+        ],
+        [
+         "Zay Flowers",
+         "BAL",
+         0.2189
+        ],
+        [
+         "Rashod Bateman",
+         "BAL",
+         0.1566
+        ],
+        [
+         "Josh Cuevas",
+         "BAL",
+         0.134
+        ],
+        [
+         "Justice Hill",
+         "BAL",
+         0.1088
+        ]
+       ],
+       "pred": "Derrick Henry",
+       "pred_p": 0.5922,
+       "act": [
+        "Justice Hill",
+        "Zay Flowers",
+        "Dalton Schultz",
+        "Marvin Harrison Jr."
+       ],
+       "hit": false
+      },
+      {
+       "g": "CAR@TB",
+       "d": "2026-11-30",
+       "p": [
+        [
+         "Chuba Hubbard",
+         "CAR",
+         0.6728
+        ],
+        [
+         "Bucky Irving",
+         "TB",
+         0.5481
+        ],
+        [
+         "Emeka Egbuka",
+         "TB",
+         0.289
+        ],
+        [
+         "Tetairoa McMillan",
+         "CAR",
+         0.2369
+        ],
+        [
+         "Tommy Tremble",
+         "CAR",
+         0.2241
+        ],
+        [
+         "Ted Hurst III",
+         "TB",
+         0.2096
+        ],
+        [
+         "Jalen Coker",
+         "CAR",
+         0.1914
+        ],
+        [
+         "Darren Waller",
+         "CAR",
+         0.1572
+        ],
+        [
+         "Sean Tucker",
+         "TB",
+         0.1346
+        ],
+        [
+         "Kenny Gainwell",
+         "TB",
+         0.1004
+        ]
+       ],
+       "pred": "Chuba Hubbard",
+       "pred_p": 0.6728,
+       "act": [
+        "Chuba Hubbard",
+        "Mitchell Evans",
+        "Emeka Egbuka",
+        "Bucky Irving",
+        "Jalen Coker"
+       ],
+       "hit": true
+      },
+      {
+       "g": "CHI@DET",
+       "d": "2026-11-26",
+       "p": [
+        [
+         "Jahmyr Gibbs",
+         "DET",
+         0.6931
+        ],
+        [
+         "D'Andre Swift",
+         "CHI",
+         0.5898
+        ],
+        [
+         "Amon-Ra St. Brown",
+         "DET",
+         0.4612
+        ],
+        [
+         "Luther Burden III",
+         "CHI",
+         0.3388
+        ],
+        [
+         "Jameson Williams",
+         "DET",
+         0.3078
+        ],
+        [
+         "Kyle Monangai",
+         "CHI",
+         0.3013
+        ],
+        [
+         "Colston Loveland",
+         "CHI",
+         0.2263
+        ],
+        [
+         "Sam LaPorta",
+         "DET",
+         0.1795
+        ],
+        [
+         "Rome Odunze",
+         "CHI",
+         0.1733
+        ],
+        [
+         "Isaac TeSlaa",
+         "DET",
+         0.0829
+        ]
+       ],
+       "pred": "Jahmyr Gibbs",
+       "pred_p": 0.6931,
+       "act": [
+        "Jahmyr Gibbs",
+        "Kyle Monangai",
+        "Sam LaPorta",
+        "D'Andre Swift",
+        "Rome Odunze"
+       ],
+       "hit": true
+      },
+      {
+       "g": "DEN@PIT",
+       "d": "2026-11-27",
+       "p": [
+        [
+         "J.K. Dobbins",
+         "DEN",
+         0.3569
+        ],
+        [
+         "Jonah Coleman",
+         "DEN",
+         0.349
+        ],
+        [
+         "Jaylen Warren",
+         "PIT",
+         0.3175
+        ],
+        [
+         "Pat Freiermuth",
+         "PIT",
+         0.2592
+        ],
+        [
+         "Roman Wilson",
+         "PIT",
+         0.2398
+        ],
+        [
+         "Darnell Washington",
+         "PIT",
+         0.2282
+        ],
+        [
+         "Rico Dowdle",
+         "PIT",
+         0.2131
+        ],
+        [
+         "Bo Nix",
+         "DEN",
+         0.2
+        ],
+        [
+         "Courtland Sutton",
+         "DEN",
+         0.1922
+        ],
+        [
+         "Nate Adkins",
+         "DEN",
+         0.15
+        ]
+       ],
+       "pred": "J.K. Dobbins",
+       "pred_p": 0.3569,
+       "act": [
+        "DK Metcalf"
+       ],
+       "hit": false
+      },
+      {
+       "g": "GB@LA",
+       "d": "2026-11-25",
+       "p": [
+        [
+         "Kyren Williams",
+         "LA",
+         0.5076
+        ],
+        [
+         "Christian Watson",
+         "GB",
+         0.4405
+        ],
+        [
+         "Blake Corum",
+         "LA",
+         0.3884
+        ],
+        [
+         "Matthew Golden",
+         "GB",
+         0.3674
+        ],
+        [
+         "Davante Adams",
+         "LA",
+         0.3557
+        ],
+        [
+         "MarShawn Lloyd",
+         "GB",
+         0.2884
+        ],
+        [
+         "Puka Nacua",
+         "LA",
+         0.2767
+        ],
+        [
+         "Tyler Higbee",
+         "LA",
+         0.2767
+        ],
+        [
+         "Josh Jacobs",
+         "GB",
+         0.2453
+        ],
+        [
+         "Tucker Kraft",
+         "GB",
+         0.2453
+        ]
+       ],
+       "pred": "Kyren Williams",
+       "pred_p": 0.5076,
+       "act": [
+        "Kyren Williams",
+        "Christian Watson",
+        "Blake Corum"
+       ],
+       "hit": true
+      },
+      {
+       "g": "KC@BUF",
+       "d": "2026-11-26",
+       "p": [
+        [
+         "Josh Allen",
+         "BUF",
+         0.5727
+        ],
+        [
+         "James Cook",
+         "BUF",
+         0.5011
+        ],
+        [
+         "Emmett Johnson",
+         "KC",
+         0.3171
+        ],
+        [
+         "Travis Kelce",
+         "KC",
+         0.2832
+        ],
+        [
+         "Rashee Rice",
+         "KC",
+         0.2127
+        ],
+        [
+         "Keleki Latu",
+         "BUF",
+         0.1754
+        ],
+        [
+         "Patrick Mahomes",
+         "KC",
+         0.1508
+        ],
+        [
+         "Xavier Worthy",
+         "KC",
+         0.1431
+        ],
+        [
+         "Dalton Kincaid",
+         "BUF",
+         0.116
+        ],
+        [
+         "Khalil Shakir",
+         "BUF",
+         0.1104
+        ]
+       ],
+       "pred": "Josh Allen",
+       "pred_p": 0.5727,
+       "act": [
+        "James Cook",
+        "Emmett Johnson"
+       ],
+       "hit": false
+      },
+      {
+       "g": "LV@CLE",
+       "d": "2026-11-29",
+       "p": [
+        [
+         "Ashton Jeanty",
+         "LV",
+         0.4053
+        ],
+        [
+         "Quinshon Judkins",
+         "CLE",
+         0.349
+        ],
+        [
+         "Brock Bowers",
+         "LV",
+         0.3162
+        ],
+        [
+         "Harold Fannin Jr.",
+         "CLE",
+         0.2529
+        ],
+        [
+         "Tre Tucker",
+         "LV",
+         0.2198
+        ],
+        [
+         "KC Concepcion",
+         "CLE",
+         0.1899
+        ],
+        [
+         "Jack Bech",
+         "LV",
+         0.1847
+        ],
+        [
+         "Denzel Boston",
+         "CLE",
+         0.175
+        ],
+        [
+         "Mike Washington Jr.",
+         "LV",
+         0.1634
+        ],
+        [
+         "Deshaun Watson",
+         "CLE",
+         0.1374
+        ]
+       ],
+       "pred": "Ashton Jeanty",
+       "pred_p": 0.4053,
+       "act": [
+        "Jerry Jeudy",
+        "Michael Mayer"
+       ],
+       "hit": false
+      },
+      {
+       "g": "NE@LAC",
+       "d": "2026-11-29",
+       "p": [
+        [
+         "Omarion Hampton",
+         "LAC",
+         0.3058
+        ],
+        [
+         "Rhamondre Stevenson",
+         "NE",
+         0.2884
+        ],
+        [
+         "DeMario Douglas",
+         "NE",
+         0.2296
+        ],
+        [
+         "Eli Raridon",
+         "NE",
+         0.1995
+        ],
+        [
+         "Ladd McConkey",
+         "LAC",
+         0.1629
+        ],
+        [
+         "Kimani Vidal",
+         "LAC",
+         0.1355
+        ],
+        [
+         "Hunter Henry",
+         "NE",
+         0.12
+        ],
+        [
+         "Efton Chism III",
+         "NE",
+         0.1133
+        ],
+        [
+         "Oronde Gadsden II",
+         "LAC",
+         0.0746
+        ],
+        [
+         "Quentin Johnston",
+         "LAC",
+         0.0587
+        ]
+       ],
+       "pred": "Omarion Hampton",
+       "pred_p": 0.3058,
+       "act": [
+        "Omarion Hampton",
+        "Rhamondre Stevenson",
+        "Mack Hollins"
+       ],
+       "hit": true
+      },
+      {
+       "g": "NO@CIN",
+       "d": "2026-11-29",
+       "p": [
+        [
+         "Mike Gesicki",
+         "CIN",
+         0.387
+        ],
+        [
+         "Ja'Marr Chase",
+         "CIN",
+         0.387
+        ],
+        [
+         "Tee Higgins",
+         "CIN",
+         0.3283
+        ],
+        [
+         "Chase Brown",
+         "CIN",
+         0.324
+        ],
+        [
+         "Alvin Kamara",
+         "NO",
+         0.2826
+        ],
+        [
+         "Lamar Miller",
+         "NO",
+         0.2578
+        ],
+        [
+         "Samaje Perine",
+         "CIN",
+         0.2059
+        ],
+        [
+         "Devaughn Vele",
+         "NO",
+         0.1622
+        ],
+        [
+         "Tyler Shough",
+         "NO",
+         0.1622
+        ],
+        [
+         "Chris Olave",
+         "NO",
+         0.1458
+        ]
+       ],
+       "pred": "Mike Gesicki",
+       "pred_p": 0.387,
+       "act": [
+        "Joe Burrow",
+        "Colbie Young",
+        "Devaughn Vele"
+       ],
+       "hit": false
+      },
+      {
+       "g": "NYG@IND",
+       "d": "2026-11-29",
+       "p": [
+        [
+         "Jonathan Taylor",
+         "IND",
+         0.5234
+        ],
+        [
+         "Cam Skattebo",
+         "NYG",
+         0.4159
+        ],
+        [
+         "Tyrone Tracy Jr.",
+         "NYG",
+         0.3078
+        ],
+        [
+         "Isaiah Likely",
+         "NYG",
+         0.3029
+        ],
+        [
+         "Jameis Winston",
+         "NYG",
+         0.2082
+        ],
+        [
+         "Tyler Warren",
+         "IND",
+         0.2081
+        ],
+        [
+         "Malik Nabers",
+         "NYG",
+         0.1893
+        ],
+        [
+         "Josh Downs",
+         "IND",
+         0.0844
+        ],
+        [
+         "Daniel Jones",
+         "IND",
+         0.0736
+        ],
+        [
+         "Laquon Treadwell",
+         "IND",
+         0.059
+        ]
+       ],
+       "pred": "Jonathan Taylor",
+       "pred_p": 0.5234,
+       "act": [
+        "Jonathan Taylor",
+        "Malachi Fields",
+        "Xavier Gipson",
+        "Anthony Richardson",
+        "Jameis Winston"
+       ],
+       "hit": true
+      },
+      {
+       "g": "NYJ@MIA",
+       "d": "2026-11-29",
+       "p": [
+        [
+         "Ollie Gordon II",
+         "MIA",
+         0.3698
+        ],
+        [
+         "Breece Hall",
+         "NYJ",
+         0.2809
+        ],
+        [
+         "Braelon Allen",
+         "NYJ",
+         0.2405
+        ],
+        [
+         "Kenyon Sadiq",
+         "NYJ",
+         0.2203
+        ],
+        [
+         "Garrett Wilson",
+         "NYJ",
+         0.2187
+        ],
+        [
+         "Caleb Douglas",
+         "MIA",
+         0.1804
+        ],
+        [
+         "Malik Willis",
+         "MIA",
+         0.1789
+        ],
+        [
+         "Malik Washington",
+         "MIA",
+         0.1546
+        ],
+        [
+         "Kevin Coleman Jr.",
+         "MIA",
+         0.1086
+        ],
+        [
+         "Sterling Shepard",
+         "NYJ",
+         0.1017
+        ]
+       ],
+       "pred": "Ollie Gordon II",
+       "pred_p": 0.3698,
+       "act": [
+        "Adonai Mitchell",
+        "Andrew Beck",
+        "Greg Dulcich"
+       ],
+       "hit": false
+      },
+      {
+       "g": "PHI@DAL",
+       "d": "2026-11-26",
+       "p": [
+        [
+         "Javonte Williams",
+         "DAL",
+         0.6525
+        ],
+        [
+         "Saquon Barkley",
+         "PHI",
+         0.4661
+        ],
+        [
+         "CeeDee Lamb",
+         "DAL",
+         0.402
+        ],
+        [
+         "George Pickens",
+         "DAL",
+         0.2511
+        ],
+        [
+         "Darius Cooper",
+         "PHI",
+         0.2444
+        ],
+        [
+         "Dameon Pierce",
+         "PHI",
+         0.1871
+        ],
+        [
+         "Dallas Goedert",
+         "PHI",
+         0.1699
+        ],
+        [
+         "James Mitchell",
+         "DAL",
+         0.1457
+        ],
+        [
+         "Ryan Flournoy",
+         "DAL",
+         0.1346
+        ],
+        [
+         "DeVonta Smith",
+         "PHI",
+         0.1235
+        ]
+       ],
+       "pred": "Javonte Williams",
+       "pred_p": 0.6525,
+       "act": [
+        "Javonte Williams",
+        "KaVontae Turpin",
+        "DeVonta Smith",
+        "Dak Prescott",
+        "Joe Milton III",
+        "Makai Lemon"
+       ],
+       "hit": true
+      },
+      {
+       "g": "SEA@SF",
+       "d": "2026-11-29",
+       "p": [
+        [
+         "Christian McCaffrey",
+         "SF",
+         0.6942
+        ],
+        [
+         "Jaxon Smith-Njigba",
+         "SEA",
+         0.4703
+        ],
+        [
+         "Deebo Samuel Sr.",
+         "SF",
+         0.4545
+        ],
+        [
+         "George Kittle",
+         "SF",
+         0.4317
+        ],
+        [
+         "Emanuel Wilson",
+         "SEA",
+         0.3709
+        ],
+        [
+         "Mike Evans",
+         "SF",
+         0.337
+        ],
+        [
+         "AJ Barner",
+         "SEA",
+         0.251
+        ],
+        [
+         "Kaelon Black",
+         "SF",
+         0.1829
+        ],
+        [
+         "George Holani",
+         "SEA",
+         0.1346
+        ],
+        [
+         "Cooper Kupp",
+         "SEA",
+         0.1324
+        ]
+       ],
+       "pred": "Christian McCaffrey",
+       "pred_p": 0.6942,
+       "act": [
+        "Cooper Kupp",
+        "Jaxon Smith-Njigba",
+        "George Kittle",
+        "Christian McCaffrey"
+       ],
+       "hit": true
+      },
+      {
+       "g": "TEN@JAX",
+       "d": "2026-11-29",
+       "p": [
+        [
+         "Tony Pollard",
+         "TEN",
+         0.509
+        ],
+        [
+         "Brian Thomas Jr.",
+         "JAX",
+         0.2952
+        ],
+        [
+         "Cam Ward",
+         "TEN",
+         0.2365
+        ],
+        [
+         "Chris Rodriguez Jr.",
+         "JAX",
+         0.2358
+        ],
+        [
+         "Wan'Dale Robinson",
+         "TEN",
+         0.2269
+        ],
+        [
+         "Josh Cameron",
+         "JAX",
+         0.2111
+        ],
+        [
+         "Jakobi Meyers",
+         "JAX",
+         0.1519
+        ],
+        [
+         "Brenton Strange",
+         "JAX",
+         0.122
+        ],
+        [
+         "Carnell Tate",
+         "TEN",
+         0.1087
+        ],
+        [
+         "Elic Ayomanor",
+         "TEN",
+         0.0879
+        ]
+       ],
+       "pred": "Tony Pollard",
+       "pred_p": 0.509,
+       "act": [
+        "Cam Ward",
+        "Chris Rodriguez Jr.",
+        "Trevor Lawrence",
+        "Elic Ayomanor"
+       ],
+       "hit": false
+      },
+      {
+       "g": "WAS@ARI",
+       "d": "2026-11-29",
+       "p": [
+        [
+         "Jacory Croskey-Merritt",
+         "WAS",
+         0.2917
+        ],
+        [
+         "Rachaad White",
+         "WAS",
+         0.2901
+        ],
+        [
+         "Stefon Diggs",
+         "WAS",
+         0.2774
+        ],
+        [
+         "Trey McBride",
+         "ARI",
+         0.2392
+        ],
+        [
+         "Jeremiyah Love",
+         "ARI",
+         0.2363
+        ],
+        [
+         "Tyler Allgeier",
+         "ARI",
+         0.1946
+        ],
+        [
+         "Teagan Quitoriano",
+         "ARI",
+         0.1761
+        ],
+        [
+         "Michael Wilson",
+         "ARI",
+         0.1634
+        ],
+        [
+         "Van Jefferson",
+         "WAS",
+         0.1461
+        ],
+        [
+         "Jayden Daniels",
+         "WAS",
+         0.1404
+        ]
+       ],
+       "pred": "Jacory Croskey-Merritt",
+       "pred_p": 0.2917,
+       "act": [
+        "Jacory Croskey-Merritt",
+        "Tyler Allgeier",
+        "Trey McBride"
+       ],
+       "hit": true
+      }
+     ]
     }
    ]
   },
-  "dst_share": 0.0185
+  "dst_share": 0.0225
  },
  "props": {
   "as_of": "2026-12-01",
