@@ -3,31 +3,31 @@
   "BOS": 5,
   "MIA": 6,
   "DEN": 6,
-  "IND": 6,
-  "MEM": 5,
+  "IND": 7,
+  "MEM": 6,
   "CLE": 10,
   "WAS": 5,
   "DET": 5,
   "GSW": 6,
   "HOU": 5,
-  "LAL": 6,
-  "NYK": 6,
+  "LAL": 7,
+  "NYK": 7,
   "OKC": 5,
-  "ORL": 6,
+  "ORL": 7,
   "PHI": 8,
   "SAS": 10,
   "POR": 4,
-  "SAC": 6,
-  "CHA": 5,
+  "SAC": 7,
+  "CHA": 6,
   "PHX": 3,
   "BKN": 6,
-  "TOR": 7,
+  "TOR": 8,
   "ATL": 4,
   "MIN": 5,
   "UTA": 5,
   "CHI": 1,
   "NOP": 4,
-  "LAC": 5,
+  "LAC": 6,
   "MIL": 4,
   "DAL": 3
  },
@@ -52,12 +52,12 @@
   "IND": {
    "aaron nesmith": 1,
    "pascal siakam": 2,
-   "andrew nembhard": 2,
+   "andrew nembhard": 3,
    "quenton jackson": 1
   },
   "MEM": {
    "cedric coward": 2,
-   "zach edey": 1,
+   "zach edey": 2,
    "jaylen wells": 1,
    "cameron boozer": 1
   },
@@ -94,12 +94,12 @@
   },
   "LAL": {
    "matisse thybulle": 1,
-   "luka doncic": 3,
+   "luka doncic": 4,
    "ziaire williams": 1,
    "austin reaves": 1
   },
   "NYK": {
-   "jalen brunson": 4,
+   "jalen brunson": 5,
    "karl-anthony towns": 1,
    "og anunoby": 1
   },
@@ -113,7 +113,8 @@
    "wendell carter": 2,
    "anthony black": 2,
    "alex morales": 1,
-   "tristan da silva": 1
+   "tristan da silva": 1,
+   "desmond bane": 1
   },
   "PHI": {
    "vj edgecombe": 2,
@@ -138,13 +139,13 @@
    "deandre hunter": 2,
    "zach lavine": 1,
    "precious achiuwa": 2,
-   "domantas sabonis": 1
+   "domantas sabonis": 2
   },
   "CHA": {
    "dennis schroder": 1,
    "naz reid": 1,
    "coby white": 1,
-   "grayson allen": 1,
+   "grayson allen": 2,
    "grant williams": 1
   },
   "PHX": {
@@ -159,7 +160,8 @@
   "TOR": {
    "scottie barnes": 3,
    "jakobe walter": 3,
-   "rj barrett": 1
+   "rj barrett": 1,
+   "jakob poeltl": 1
   },
   "ATL": {
    "onyeka okongwu": 1,
@@ -186,7 +188,7 @@
    "jeremiah fears": 1
   },
   "LAC": {
-   "kobe sanders": 1,
+   "kobe sanders": 2,
    "rui hachimura": 1,
    "darius garland": 2,
    "brook lopez": 1
@@ -383,7 +385,18 @@
   "2026-11-30:NOP@SAC",
   "2026-11-30:OKC@BKN",
   "2026-11-30:SAS@MIL",
-  "2026-11-30:WAS@CHA"
+  "2026-11-30:WAS@CHA",
+  "2026-12-02:BKN@OKC",
+  "2026-12-02:CHA@BOS",
+  "2026-12-02:DEN@PHI",
+  "2026-12-02:IND@ATL",
+  "2026-12-02:LAL@NOP",
+  "2026-12-02:MEM@DET",
+  "2026-12-02:MIN@LAC",
+  "2026-12-02:NYK@MIL",
+  "2026-12-02:ORL@DAL",
+  "2026-12-02:SAC@PHX",
+  "2026-12-02:TOR@SAS"
  ],
  "events": [
   {
@@ -1195,6 +1208,51 @@
    "d": "2026-11-30",
    "t": "MIL",
    "p": "tyler herro"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "CHA",
+   "p": "grayson allen"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "IND",
+   "p": "andrew nembhard"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "LAL",
+   "p": "luka doncic"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "MEM",
+   "p": "zach edey"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "LAC",
+   "p": "kobe sanders"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "NYK",
+   "p": "jalen brunson"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "ORL",
+   "p": "desmond bane"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "SAC",
+   "p": "domantas sabonis"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "TOR",
+   "p": "jakob poeltl"
   }
  ]
 }

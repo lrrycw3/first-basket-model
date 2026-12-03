@@ -3,18 +3,18 @@
   "HOU": 3,
   "BOS": 5,
   "MIA": 4,
-  "DEN": 5,
+  "DEN": 6,
   "MIL": 6,
-  "MEM": 3,
+  "MEM": 4,
   "WAS": 4,
   "DET": 4,
   "MIN": 7,
-  "LAL": 8,
-  "NYK": 5,
+  "LAL": 9,
+  "NYK": 6,
   "OKC": 5,
-  "ORL": 6,
+  "ORL": 7,
   "PHI": 7,
-  "SAS": 9,
+  "SAS": 10,
   "CLE": 11,
   "POR": 8,
   "SAC": 4,
@@ -27,8 +27,8 @@
   "NOP": 5,
   "PHX": 2,
   "LAC": 2,
-  "CHA": 4,
-  "IND": 4,
+  "CHA": 5,
+  "IND": 5,
   "UTA": 1
  },
  "c": {
@@ -47,7 +47,7 @@
   "DEN": {
    "aaron gordon": 2,
    "christian braun": 2,
-   "jamal murray": 1
+   "jamal murray": 2
   },
   "MIL": {
    "tyler herro": 1,
@@ -57,7 +57,7 @@
    "ryan rollins": 1
   },
   "MEM": {
-   "ty jerome": 3
+   "ty jerome": 4
   },
   "WAS": {
    "trae young": 3,
@@ -75,12 +75,12 @@
   },
   "LAL": {
    "walker kessler": 2,
-   "luka doncic": 3,
+   "luka doncic": 4,
    "jake laravia": 1,
    "quentin grimes": 2
   },
   "NYK": {
-   "josh hart": 4,
+   "josh hart": 5,
    "jalen brunson": 1
   },
   "OKC": {
@@ -90,7 +90,8 @@
   "ORL": {
    "anthony black": 3,
    "jase richardson": 2,
-   "franz wagner": 1
+   "franz wagner": 1,
+   "goga bitadze": 1
   },
   "PHI": {
    "jaylen brown": 1,
@@ -102,7 +103,7 @@
   "SAS": {
    "dylan harper": 2,
    "stephon castle": 5,
-   "deaaron fox": 1,
+   "deaaron fox": 2,
    "devin vassell": 1
   },
   "CLE": {
@@ -166,11 +167,13 @@
   },
   "CHA": {
    "coby white": 3,
-   "grayson allen": 1
+   "grayson allen": 1,
+   "naz reid": 1
   },
   "IND": {
    "pascal siakam": 3,
-   "andrew nembhard": 1
+   "andrew nembhard": 1,
+   "braden smith": 1
   },
   "UTA": {
    "josh okogie": 1
@@ -358,7 +361,18 @@
   "2026-11-30:NOP@SAC",
   "2026-11-30:OKC@BKN",
   "2026-11-30:SAS@MIL",
-  "2026-11-30:WAS@CHA"
+  "2026-11-30:WAS@CHA",
+  "2026-12-02:BKN@OKC",
+  "2026-12-02:CHA@BOS",
+  "2026-12-02:DEN@PHI",
+  "2026-12-02:IND@ATL",
+  "2026-12-02:LAL@NOP",
+  "2026-12-02:MEM@DET",
+  "2026-12-02:MIN@LAC",
+  "2026-12-02:NYK@MIL",
+  "2026-12-02:ORL@DAL",
+  "2026-12-02:SAC@PHX",
+  "2026-12-02:TOR@SAS"
  ],
  "events": [
   {
@@ -1130,6 +1144,46 @@
    "d": "2026-11-30",
    "t": "CHA",
    "p": "grayson allen"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "CHA",
+   "p": "naz reid"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "DEN",
+   "p": "jamal murray"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "IND",
+   "p": "braden smith"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "LAL",
+   "p": "luka doncic"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "MEM",
+   "p": "ty jerome"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "NYK",
+   "p": "josh hart"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "ORL",
+   "p": "goga bitadze"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "SAS",
+   "p": "deaaron fox"
   }
  ]
 }
