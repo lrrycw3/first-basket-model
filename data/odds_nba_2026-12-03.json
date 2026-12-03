@@ -1,0 +1,38 @@
+{
+ "CLE@CHI": {
+  "Buddy Hield": "+1100",
+  "Donovan Mitchell": "+480",
+  "Isaac Okoro": "+1400",
+  "Jalen Smith": "+700",
+  "James Harden": "+700",
+  "Jarrett Allen": "+490",
+  "Jaylon Tyson": "+850",
+  "Josh Giddey": "+950",
+  "Matas Buzelis": "+950",
+  "Peyton Watson": "+700"
+ },
+ "UTA@POR": {
+  "Ace Bailey": "+750",
+  "Brice Sensabaugh": "+850",
+  "Darryn Peterson": "+800",
+  "Deni Avdija": "+500",
+  "Donovan Clingan": "+850",
+  "Ja Morant": "+650",
+  "Jusuf Nurkic": "+750",
+  "Keyonte George": "+650",
+  "Sidy Cissoko": "+1100",
+  "Toumani Camara": "+1000"
+ },
+ "WAS@MIA": {
+  "AJ Dybantsa": "+900",
+  "Alex Sarr": "+850",
+  "Anthony Davis": "+650",
+  "Bam Adebayo": "+500",
+  "Davion Mitchell": "+900",
+  "Giannis Antetokounmpo": "+480",
+  "Klay Thompson": "+950",
+  "Kyshawn George": "+950",
+  "Pelle Larsson": "+950",
+  "Trae Young": "+1000"
+ }
+}
