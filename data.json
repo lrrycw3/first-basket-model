@@ -19,7 +19,7 @@
   ],
   "_src": "NBA.com 2025-26 post-All-Star per game",
   "players": {
-   "Luka Don\u010di\u0107": [
+   "Luka Dončić": [
     "LAL",
     22,
     11.6,
@@ -99,7 +99,7 @@
     5.7,
     5.4
    ],
-   "Nikola Joki\u0107": [
+   "Nikola Jokić": [
     "DEN",
     26,
     9.7,
@@ -667,7 +667,7 @@
     9.5,
     1.8
    ],
-   "Kristaps Porzi\u0146\u0123is": [
+   "Kristaps Porziņģis": [
     "GSW",
     15,
     5.1,
@@ -2075,7 +2075,7 @@
     2.6,
     1.4
    ],
-   "Nikola Vu\u010devi\u0107": [
+   "Nikola Vučević": [
     "BOS",
     13,
     3.5,
@@ -2243,7 +2243,7 @@
     7.7,
     1.3
    ],
-   "Dennis Schr\u00f6der": [
+   "Dennis Schröder": [
     "CLE",
     26,
     2.8,
@@ -2467,7 +2467,7 @@
     5.0,
     1.6
    ],
-   "Karlo Matkovi\u0107": [
+   "Karlo Matković": [
     "NOP",
     19,
     2.8,
@@ -2539,7 +2539,7 @@
     4.4,
     2.8
    ],
-   "Yanic Konan Niederh\u00e4user": [
+   "Yanic Konan Niederhäuser": [
     "LAC",
     7,
     2.3,
@@ -2563,7 +2563,7 @@
     8.0,
     0.8
    ],
-   "Moussa Diabat\u00e9": [
+   "Moussa Diabaté": [
     "CHA",
     23,
     3.0,
@@ -2619,7 +2619,7 @@
     8.5,
     0.7
    ],
-   "Kasparas Jaku\u010dionis": [
+   "Kasparas Jakučionis": [
     "MIA",
     24,
     2.1,
@@ -2627,7 +2627,7 @@
     2.8,
     2.8
    ],
-   "Bogdan Bogdanovi\u0107": [
+   "Bogdan Bogdanović": [
     "LAC",
     6,
     2.3,
@@ -2699,7 +2699,7 @@
     1.6,
     1.1
    ],
-   "Egor D\u00ebmin": [
+   "Egor Dëmin": [
     "BKN",
     6,
     2.3,
@@ -2859,7 +2859,7 @@
     2.1,
     0.9
    ],
-   "V\u00edt Krej\u010d\u00ed": [
+   "Vít Krejčí": [
     "POR",
     13,
     2.1,
@@ -2995,7 +2995,7 @@
     3.1,
     1.2
    ],
-   "Nikola Topi\u0107": [
+   "Nikola Topić": [
     "OKC",
     9,
     2.3,
@@ -3323,7 +3323,7 @@
     2.9,
     0.9
    ],
-   "Tidjane Sala\u00fcn": [
+   "Tidjane Salaün": [
     "CHA",
     5,
     1.4,
@@ -3347,7 +3347,7 @@
     0.8,
     1.3
    ],
-   "Hugo Gonz\u00e1lez": [
+   "Hugo González": [
     "BOS",
     25,
     1.7,
@@ -3427,7 +3427,7 @@
     0.7,
     0.9
    ],
-   "Pac\u00f4me Dadiet": [
+   "Pacôme Dadiet": [
     "NYK",
     9,
     1.4,
@@ -3899,7 +3899,7 @@
     1.0,
     0.0
    ],
-   "Nikola Jovi\u0107": [
+   "Nikola Jović": [
     "MIA",
     3,
     0.7,
@@ -4075,7 +4075,7 @@
     1.3,
     0.2
    ],
-   "Chris Ma\u00f1on": [
+   "Chris Mañon": [
     "LAL",
     4,
     0.5,
@@ -6853,7 +6853,7 @@
     "Julius Randle": 11,
     "Day'Ron Sharpe": 11,
     "Terance Mann": 6,
-    "Egor D\u00ebmin": 8,
+    "Egor Dëmin": 8,
     "Mikel Brown Jr.": 14
    },
    "BOS": {
@@ -7017,7 +7017,7 @@
     "Herbert Jones": 12,
     "Trey Murphy": 10,
     "Zion Williamson": 13,
-    "Karlo Matkovi\u0107": 9,
+    "Karlo Matković": 9,
     "Saddiq Bey": 14,
     "Yves Missi": 16
    },
@@ -7113,7 +7113,7 @@
     "Isaiah Collier": 7,
     "Josh Green": 13,
     "Mo Bamba": 12,
-    "Jusuf Nurki\u0107": 19,
+    "Jusuf Nurkić": 19,
     "Brice Sensabaugh": 18
    },
    "WAS": {
@@ -7127,7 +7127,7 @@
  },
  "slate": {
   "date": "2026-12-03",
-  "note": "3 games \u00b7 post-All-Star '25-26 + '26-27 blend, first-basket history, first-shot tendency, Covers lines, tip records",
+  "note": "3 games · post-All-Star '25-26 + '26-27 blend, first-basket history, first-shot tendency, Covers lines, tip records",
   "games": [
    {
     "away": "CLE",
@@ -7199,7 +7199,7 @@
     "awayTip": 51.1,
     "awayRate": 42.9,
     "homeRate": 47.1,
-    "tipNote": "Jusuf Nurki\u0107 vs Donovan Clingan",
+    "tipNote": "Jusuf Nurkić vs Donovan Clingan",
     "line": "POR -10.5, total 226.0",
     "time": "22:00",
     "players": [
@@ -7224,7 +7224,7 @@
       "sh": 24.0
      },
      {
-      "n": "Jusuf Nurki\u0107",
+      "n": "Jusuf Nurkić",
       "s": "away",
       "sh": 14.5
      },
@@ -7379,7 +7379,7 @@
     "p_cop": 0.419
    },
    {
-    "n": "Jusuf Nurki\u0107",
+    "n": "Jusuf Nurkić",
     "t": "UTA",
     "pts": 10.4,
     "reb": 10.1,
@@ -10676,7 +10676,7 @@
         0.0692
        ],
        [
-        "Karlo Matkovi\u0107",
+        "Karlo Matković",
         "NOP",
         0.0588
        ],
@@ -11855,12 +11855,12 @@
         0.0661
        ],
        [
-        "Karlo Matkovi\u0107",
+        "Karlo Matković",
         "NOP",
         0.0651
        ],
        [
-        "Egor D\u00ebmin",
+        "Egor Dëmin",
         "BKN",
         0.0563
        ],
@@ -12005,7 +12005,7 @@
         0.1385
        ],
        [
-        "Nikola Joki\u0107",
+        "Nikola Jokić",
         "DEN",
         0.1306
        ],
@@ -12120,7 +12120,7 @@
       "pa": 0.5723,
       "p": [
        [
-        "Luka Don\u010di\u0107",
+        "Luka Dončić",
         "LAL",
         0.214
        ],
@@ -12418,7 +12418,7 @@
     ],
     "dd": [
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "p": 0.925,
       "pts": 25.0,
@@ -12516,7 +12516,7 @@
       }
      },
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "p": 0.455,
       "pts": 36.5,
@@ -12797,7 +12797,7 @@
         0.0987
        ],
        [
-        "Moussa Diabat\u00e9",
+        "Moussa Diabaté",
         "CHA",
         0.0855
        ],
@@ -13141,7 +13141,7 @@
       }
      },
      {
-      "n": "Moussa Diabat\u00e9",
+      "n": "Moussa Diabaté",
       "t": "CHA",
       "p": 0.1413,
       "pts": 7.8,
@@ -14891,7 +14891,7 @@
         0.0723
        ],
        [
-        "Egor D\u00ebmin",
+        "Egor Dëmin",
         "BKN",
         0.0659
        ],
@@ -14916,7 +14916,7 @@
       "pa": 0.445,
       "p": [
        [
-        "Nikola Joki\u0107",
+        "Nikola Jokić",
         "DEN",
         0.1641
        ],
@@ -15034,7 +15034,7 @@
     ],
     "dd": [
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "p": 0.9137,
       "pts": 25.1,
@@ -15469,7 +15469,7 @@
       }
      },
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "mkt": "pts",
       "line": 23.5,
@@ -15480,7 +15480,7 @@
       }
      },
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "mkt": "fg3",
       "line": 1.5,
@@ -16264,7 +16264,7 @@
       "pa": 0.4705,
       "p": [
        [
-        "Luka Don\u010di\u0107",
+        "Luka Dončić",
         "LAL",
         0.2456
        ],
@@ -16284,7 +16284,7 @@
         0.098
        ],
        [
-        "Moussa Diabat\u00e9",
+        "Moussa Diabaté",
         "CHA",
         0.0827
        ],
@@ -16618,7 +16618,7 @@
       }
      },
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "p": 0.2769,
       "pts": 36.6,
@@ -16711,7 +16711,7 @@
       }
      },
      {
-      "n": "Moussa Diabat\u00e9",
+      "n": "Moussa Diabaté",
       "t": "CHA",
       "p": 0.0954,
       "pts": 7.9,
@@ -16909,7 +16909,7 @@
     ],
     "props": [
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "mkt": "pts",
       "line": 39.5,
@@ -16920,7 +16920,7 @@
       }
      },
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "mkt": "fg3",
       "line": 5.5,
@@ -17830,7 +17830,7 @@
       "pa": 0.4752,
       "p": [
        [
-        "Nikola Joki\u0107",
+        "Nikola Jokić",
         "DEN",
         0.1502
        ],
@@ -17920,7 +17920,7 @@
         0.0785
        ],
        [
-        "Egor D\u00ebmin",
+        "Egor Dëmin",
         "BKN",
         0.0725
        ],
@@ -18370,7 +18370,7 @@
       "pa": 0.4042,
       "p": [
        [
-        "Luka Don\u010di\u0107",
+        "Luka Dončić",
         "LAL",
         0.257
        ],
@@ -18488,7 +18488,7 @@
     ],
     "dd": [
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "p": 0.8637,
       "pts": 25.3,
@@ -18623,7 +18623,7 @@
       }
      },
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "p": 0.402,
       "pts": 36.6,
@@ -18835,7 +18835,7 @@
     ],
     "props": [
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "mkt": "pts",
       "line": 36.5,
@@ -18846,7 +18846,7 @@
       }
      },
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "mkt": "fg3",
       "line": 5.5,
@@ -18983,7 +18983,7 @@
       }
      },
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "mkt": "pts",
       "line": 24.5,
@@ -18994,7 +18994,7 @@
       }
      },
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "mkt": "fg3",
       "line": 1.5,
@@ -21299,7 +21299,7 @@
         0.0485
        ],
        [
-        "Hugo Gonz\u00e1lez",
+        "Hugo González",
         "BOS",
         0.0359
        ]
@@ -21546,7 +21546,7 @@
       "act": null
      },
      {
-      "n": "Hugo Gonz\u00e1lez",
+      "n": "Hugo González",
       "t": "BOS",
       "p": 0.0,
       "p_cop": 0.0003,
@@ -21856,7 +21856,7 @@
       "act": null
      },
      {
-      "n": "Hugo Gonz\u00e1lez",
+      "n": "Hugo González",
       "t": "BOS",
       "mkt": "pts",
       "line": 4.5,
@@ -21864,7 +21864,7 @@
       "act": null
      },
      {
-      "n": "Hugo Gonz\u00e1lez",
+      "n": "Hugo González",
       "t": "BOS",
       "mkt": "fg3",
       "line": 0.5,
@@ -21926,7 +21926,7 @@
         0.0568
        ],
        [
-        "Hugo Gonz\u00e1lez",
+        "Hugo González",
         "BOS",
         0.0303
        ]
@@ -21941,7 +21941,7 @@
       "pa": 0.4168,
       "p": [
        [
-        "Nikola Joki\u0107",
+        "Nikola Jokić",
         "DEN",
         0.1864
        ],
@@ -22059,7 +22059,7 @@
     ],
     "dd": [
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "p": 0.9577,
       "p_cop": 0.9298,
@@ -22431,7 +22431,7 @@
     ],
     "props": [
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "mkt": "pts",
       "line": 26.5,
@@ -22442,7 +22442,7 @@
       }
      },
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "mkt": "fg3",
       "line": 1.5,
@@ -23052,7 +23052,7 @@
       }
      },
      {
-      "n": "Hugo Gonz\u00e1lez",
+      "n": "Hugo González",
       "t": "BOS",
       "mkt": "pts",
       "line": 4.5,
@@ -23063,7 +23063,7 @@
       }
      },
      {
-      "n": "Hugo Gonz\u00e1lez",
+      "n": "Hugo González",
       "t": "BOS",
       "mkt": "fg3",
       "line": 0.5,
@@ -24248,7 +24248,7 @@
         0.0384
        ],
        [
-        "Hugo Gonz\u00e1lez",
+        "Hugo González",
         "BOS",
         0.0231
        ]
@@ -24265,7 +24265,7 @@
         0.1892
        ],
        [
-        "Nikola Joki\u0107",
+        "Nikola Jokić",
         "DEN",
         0.1543
        ],
@@ -24374,7 +24374,7 @@
       "pa": 0.6148,
       "p": [
        [
-        "Luka Don\u010di\u0107",
+        "Luka Dončić",
         "LAL",
         0.2703
        ],
@@ -24694,7 +24694,7 @@
         0.0826
        ],
        [
-        "Jusuf Nurki\u0107",
+        "Jusuf Nurkić",
         "UTA",
         0.0631
        ],
@@ -24714,7 +24714,7 @@
     ],
     "dd": [
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "p": 0.8382,
       "p_cop": 0.7993,
@@ -24804,7 +24804,7 @@
       "act": null
      },
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "p": 0.4277,
       "p_cop": 0.4248,
@@ -24824,7 +24824,7 @@
       "act": null
      },
      {
-      "n": "Jusuf Nurki\u0107",
+      "n": "Jusuf Nurkić",
       "t": "UTA",
       "p": 0.3136,
       "p_cop": 0.3223,
@@ -24966,7 +24966,7 @@
     ],
     "props": [
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "mkt": "pts",
       "line": 37.5,
@@ -24974,7 +24974,7 @@
       "act": null
      },
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "mkt": "fg3",
       "line": 4.5,
@@ -25062,7 +25062,7 @@
       "act": null
      },
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "mkt": "pts",
       "line": 24.5,
@@ -25070,7 +25070,7 @@
       "act": null
      },
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "mkt": "fg3",
       "line": 1.5,
@@ -26065,7 +26065,7 @@
         0.0688
        ],
        [
-        "Jusuf Nurki\u0107",
+        "Jusuf Nurkić",
         "UTA",
         0.0643
        ],
@@ -26173,7 +26173,7 @@
       "act": null
      },
      {
-      "n": "Jusuf Nurki\u0107",
+      "n": "Jusuf Nurkić",
       "t": "UTA",
       "p": 0.286,
       "p_cop": 0.2997,
@@ -27084,7 +27084,7 @@
         0.0832
        ],
        [
-        "Moussa Diabat\u00e9",
+        "Moussa Diabaté",
         "CHA",
         0.069
        ],
@@ -27119,7 +27119,7 @@
         0.1859
        ],
        [
-        "Nikola Joki\u0107",
+        "Nikola Jokić",
         "DEN",
         0.162
        ],
@@ -27234,7 +27234,7 @@
       "pa": 0.6211,
       "p": [
        [
-        "Luka Don\u010di\u0107",
+        "Luka Dončić",
         "LAL",
         0.2819
        ],
@@ -27652,7 +27652,7 @@
     ],
     "dd": [
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "p": 0.8586,
       "p_cop": 0.8194,
@@ -27762,7 +27762,7 @@
       }
      },
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "p": 0.4446,
       "p_cop": 0.4413,
@@ -27847,7 +27847,7 @@
       }
      },
      {
-      "n": "Moussa Diabat\u00e9",
+      "n": "Moussa Diabaté",
       "t": "CHA",
       "p": 0.2119,
       "p_cop": 0.2191,
@@ -28009,7 +28009,7 @@
     ],
     "props": [
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "mkt": "pts",
       "line": 35.5,
@@ -28020,7 +28020,7 @@
       }
      },
      {
-      "n": "Luka Don\u010di\u0107",
+      "n": "Luka Dončić",
       "t": "LAL",
       "mkt": "fg3",
       "line": 4.5,
@@ -28163,7 +28163,7 @@
       }
      },
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "mkt": "pts",
       "line": 24.5,
@@ -28174,7 +28174,7 @@
       }
      },
      {
-      "n": "Nikola Joki\u0107",
+      "n": "Nikola Jokić",
       "t": "DEN",
       "mkt": "fg3",
       "line": 1.5,
@@ -28965,7 +28965,7 @@
         0.0612
        ],
        [
-        "Jusuf Nurki\u0107",
+        "Jusuf Nurkić",
         "UTA",
         0.0497
        ],
@@ -29087,7 +29087,7 @@
       "act": null
      },
      {
-      "n": "Jusuf Nurki\u0107",
+      "n": "Jusuf Nurkić",
       "t": "UTA",
       "p": 0.3524,
       "p_cop": 0.3571,
@@ -29689,7 +29689,7 @@
       "act": null
      },
      {
-      "n": "Jusuf Nurki\u0107",
+      "n": "Jusuf Nurkić",
       "t": "UTA",
       "mkt": "pts",
       "line": 7.5,
@@ -29697,7 +29697,7 @@
       "act": null
      },
      {
-      "n": "Jusuf Nurki\u0107",
+      "n": "Jusuf Nurkić",
       "t": "UTA",
       "mkt": "fg3",
       "line": 1.5,
@@ -29775,9 +29775,9 @@
  "nfl": {
   "week": 13,
   "season": 2026,
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "poff": 0.9775,
-  "note": "Week 13 First TD \u2014 team first-TD prob blends the raw-rate log5 (weight 0.3) with a matchup race from offensive TDs/drive x opponent defensive TDs allowed/drive x red-zone efficiency (rz_exp=1.0), plus 0.15 weight on the spread-implied prob when a line is available, then the fitted home-field shift (+0.467 logit). Player shares 0.5*TD share + 0.5*usage share (usage = 0.335*red-zone value share + 0.335*first-4-drive share + 0.33*drive-1 share, opponent position multipliers gamma=0.0), history blend K=20. Lines: ESPN/DraftKings. Poff (first TD offensive) = 0.9775.",
+  "note": "Week 13 First TD — team first-TD prob blends the raw-rate log5 (weight 0.3) with a matchup race from offensive TDs/drive x opponent defensive TDs allowed/drive x red-zone efficiency (rz_exp=1.0), plus 0.15 weight on the spread-implied prob when a line is available, then the fitted home-field shift (+0.467 logit). Player shares 0.5*TD share + 0.5*usage share (usage = 0.335*red-zone value share + 0.335*first-4-drive share + 0.33*drive-1 share, opponent position multipliers gamma=0.0), history blend K=20. Lines: ESPN/DraftKings. Poff (first TD offensive) = 0.9775.",
   "games": [
    {
     "away": "KC",
@@ -29957,7 +29957,7 @@
     "date": "2026-12-06",
     "time": "1:00 PM",
     "awayFirstTD": 51.4,
-    "line": "DET -5.5, total 54.5",
+    "line": "DET -6.5, total 53.5",
     "players": [
      {
       "n": "Jahmyr Gibbs",
@@ -30129,7 +30129,7 @@
     "date": "2026-12-06",
     "time": "1:00 PM",
     "awayFirstTD": 44.2,
-    "line": "CHI -3, total 44.5",
+    "line": "CHI -3, total 43.5",
     "players": [
      {
       "n": "Bhayshul Tuten",
@@ -30301,7 +30301,7 @@
     "date": "2026-12-06",
     "time": "1:00 PM",
     "awayFirstTD": 62.8,
-    "line": "CIN -7, total 41.5",
+    "line": "CIN -7, total 40.5",
     "players": [
      {
       "n": "Ja'Marr Chase",
@@ -30645,7 +30645,7 @@
     "date": "2026-12-06",
     "time": "1:00 PM",
     "awayFirstTD": 57.6,
-    "line": "SF -6.5, total 46.5",
+    "line": "SF -7, total 46.5",
     "players": [
      {
       "n": "Christian McCaffrey",
@@ -30817,7 +30817,7 @@
     "date": "2026-12-06",
     "time": "1:00 PM",
     "awayFirstTD": 27.6,
-    "line": "TB -6, total 40.5",
+    "line": "TB -6, total 41.5",
     "players": [
      {
       "n": "Omarion Hampton",
@@ -30989,7 +30989,7 @@
     "date": "2026-12-06",
     "time": "1:00 PM",
     "awayFirstTD": 39.7,
-    "line": "WAS -3.5, total 44.5",
+    "line": "WAS -3.5, total 43.5",
     "players": [
      {
       "n": "Jacory Croskey-Merritt",
@@ -31677,7 +31677,7 @@
     "date": "2026-12-06",
     "time": "4:25 PM",
     "awayFirstTD": 45.4,
-    "line": "BUF -8.5, total 43.5",
+    "line": "BUF -8.5, total 44.5",
     "players": [
      {
       "n": "James Cook",
@@ -31849,7 +31849,7 @@
     "date": "2026-12-06",
     "time": "8:20 PM",
     "awayFirstTD": 39.3,
-    "line": "HOU -2.5, total 38.5",
+    "line": "HOU -2.5, total 37.5",
     "players": [
      {
       "n": "Nico Collins",
@@ -32088,20 +32088,20 @@
       "sh": 5.0
      },
      {
-      "n": "Dak Prescott",
+      "n": "Jake Ferguson",
       "s": "away",
-      "pos": "QB",
-      "td": 3,
-      "g": 12,
+      "pos": "TE",
+      "td": 4,
+      "g": 8,
       "c": 0,
-      "trials": 12,
-      "d1": 4,
-      "d4": 12,
-      "rz10": 2,
-      "rz5": 4,
-      "gtg": 5,
-      "qb_gl": 4,
-      "sh": 3.9
+      "trials": 8,
+      "d1": 0,
+      "d4": 7,
+      "rz10": 3,
+      "rz5": 1,
+      "gtg": 2,
+      "qb_gl": 0,
+      "sh": 4.1
      },
      {
       "n": "Jaxon Smith-Njigba",
@@ -32424,7 +32424,7 @@
          0.0257
         ],
         [
-         "Audric Estim\u00e9",
+         "Audric Estimé",
          "CLE",
          0.0169
         ]
@@ -35639,7 +35639,7 @@
   "anytime": {
    "week": 13,
    "season": 2026,
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "note": "Week 13 Anytime TD -- P = 1-exp(-lam), lam = team expected offensive TDs x player share of team TDs. Team rate shrunk 5 games toward league average (lam_league = 2.464 off TDs/team-game). Same top-5 players and shares as First TD.",
    "games": [
     {
@@ -36693,35 +36693,35 @@
        "s": "away",
        "pos": "RB",
        "sh": 37.5,
-       "p": 0.7113
+       "p": 0.711
       },
       {
        "n": "CeeDee Lamb",
        "s": "away",
        "pos": "WR",
        "sh": 14.5,
-       "p": 0.3814
+       "p": 0.3812
       },
       {
        "n": "George Pickens",
        "s": "away",
        "pos": "WR",
        "sh": 8.1,
-       "p": 0.2354
+       "p": 0.2352
       },
       {
        "n": "James Mitchell",
        "s": "away",
        "pos": "TE",
        "sh": 5.0,
-       "p": 0.1527
+       "p": 0.1525
       },
       {
-       "n": "Dak Prescott",
+       "n": "Jake Ferguson",
        "s": "away",
-       "pos": "QB",
-       "sh": 3.9,
-       "p": 0.1212
+       "pos": "TE",
+       "sh": 4.1,
+       "p": 0.1269
       },
       {
        "n": "Jaxon Smith-Njigba",
@@ -39964,7 +39964,7 @@
     "p_fg3": 0.3374
    },
    {
-    "n": "Jusuf Nurki\u0107",
+    "n": "Jusuf Nurkić",
     "t": "UTA",
     "pts": 8.0,
     "sd": 2.6,
