@@ -1,6 +1,6 @@
 {
  "games": {
-  "ATL": 12,
+  "ATL": 13,
   "HOU": 10,
   "GSW": 11,
   "DEN": 11,
@@ -12,17 +12,17 @@
   "LAL": 20,
   "LAC": 7,
   "OKC": 13,
-  "DAL": 16,
+  "DAL": 17,
   "ORL": 14,
   "TOR": 15,
-  "SAS": 13,
+  "SAS": 14,
   "CLE": 12,
   "MEM": 11,
   "POR": 13,
   "SAC": 13,
   "BKN": 13,
   "NYK": 10,
-  "PHI": 12,
+  "PHI": 13,
   "MIL": 15,
   "BOS": 12,
   "PHX": 7,
@@ -32,7 +32,7 @@
  },
  "jumps": {
   "ATL": {
-   "onyeka okongwu": 12
+   "onyeka okongwu": 13
   },
   "HOU": {
    "alperen sengun": 9,
@@ -82,7 +82,7 @@
    "aday mara": 5
   },
   "DAL": {
-   "daniel gafford": 16
+   "daniel gafford": 17
   },
   "ORL": {
    "wendell carter": 14
@@ -93,7 +93,7 @@
    "collin murray-boyles": 4
   },
   "SAS": {
-   "victor wembanyama": 12,
+   "victor wembanyama": 13,
    "luke kornet": 1
   },
   "CLE": {
@@ -120,7 +120,7 @@
    "james wiseman": 1
   },
   "PHI": {
-   "joel embiid": 10,
+   "joel embiid": 11,
    "adem bona": 2
   },
   "MIL": {
@@ -198,7 +198,7 @@
    "dayron sharpe": 8
   },
   "DAL": {
-   "daniel gafford": 7
+   "daniel gafford": 8
   },
   "GSW": {
    "draymond green": 2,
@@ -216,7 +216,7 @@
    "collin murray-boyles": 3
   },
   "ATL": {
-   "onyeka okongwu": 4
+   "onyeka okongwu": 5
   },
   "NOP": {
    "karlo matkovic": 3,
@@ -478,6 +478,8 @@
   "2026-12-02:NYK@MIL",
   "2026-12-02:ORL@DAL",
   "2026-12-02:SAC@PHX",
-  "2026-12-02:TOR@SAS"
+  "2026-12-02:TOR@SAS",
+  "2026-12-04:PHI@ATL",
+  "2026-12-04:SAS@DAL"
  ]
 }

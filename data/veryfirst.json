@@ -22,14 +22,14 @@
   "PHX": 3,
   "BKN": 6,
   "TOR": 8,
-  "ATL": 4,
+  "ATL": 5,
   "MIN": 5,
   "UTA": 5,
   "CHI": 1,
   "NOP": 4,
   "LAC": 6,
   "MIL": 4,
-  "DAL": 3
+  "DAL": 4
  },
  "c": {
   "BOS": {
@@ -166,7 +166,7 @@
   "ATL": {
    "onyeka okongwu": 1,
    "nickeil alexander-walker": 1,
-   "kingston flemings": 2
+   "kingston flemings": 3
   },
   "MIN": {
    "jonathan kuminga": 3,
@@ -200,7 +200,8 @@
   },
   "DAL": {
    "cooper flagg": 2,
-   "kyrie irving": 1
+   "kyrie irving": 1,
+   "pj washington": 1
   }
  },
  "seen": [
@@ -396,7 +397,9 @@
   "2026-12-02:NYK@MIL",
   "2026-12-02:ORL@DAL",
   "2026-12-02:SAC@PHX",
-  "2026-12-02:TOR@SAS"
+  "2026-12-02:TOR@SAS",
+  "2026-12-04:PHI@ATL",
+  "2026-12-04:SAS@DAL"
  ],
  "events": [
   {
@@ -1253,6 +1256,16 @@
    "d": "2026-12-02",
    "t": "TOR",
    "p": "jakob poeltl"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "ATL",
+   "p": "kingston flemings"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "DAL",
+   "p": "pj washington"
   }
  ]
 }
