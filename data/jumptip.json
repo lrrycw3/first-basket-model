@@ -17,8 +17,8 @@
   "TOR": 15,
   "SAS": 14,
   "CLE": 12,
-  "MEM": 11,
-  "POR": 13,
+  "MEM": 12,
+  "POR": 14,
   "SAC": 13,
   "BKN": 13,
   "NYK": 10,
@@ -102,10 +102,10 @@
    "evan mobley": 2
   },
   "MEM": {
-   "zach edey": 11
+   "zach edey": 12
   },
   "POR": {
-   "donovan clingan": 13
+   "donovan clingan": 14
   },
   "SAC": {
    "domantas sabonis": 11,
@@ -230,7 +230,7 @@
    "brook lopez": 3
   },
   "MEM": {
-   "zach edey": 3
+   "zach edey": 4
   },
   "MIL": {
    "myles turner": 5,
@@ -480,6 +480,8 @@
   "2026-12-02:SAC@PHX",
   "2026-12-02:TOR@SAS",
   "2026-12-04:PHI@ATL",
-  "2026-12-04:SAS@DAL"
+  "2026-12-04:SAS@DAL",
+  "2026-12-05:BOS@DET",
+  "2026-12-05:MEM@POR"
  ]
 }

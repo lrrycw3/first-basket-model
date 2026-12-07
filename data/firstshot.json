@@ -1,7 +1,7 @@
 {
  "games": {
   "ATL": 13,
-  "BOS": 13,
+  "BOS": 14,
   "CHI": 8,
   "MIA": 9,
   "DAL": 15,
@@ -9,13 +9,13 @@
   "GSW": 10,
   "IND": 13,
   "MIL": 14,
-  "MEM": 13,
+  "MEM": 14,
   "CLE": 13,
   "MIN": 13,
   "OKC": 14,
   "WAS": 11,
   "CHA": 12,
-  "DET": 10,
+  "DET": 11,
   "NOP": 15,
   "HOU": 10,
   "LAL": 14,
@@ -25,7 +25,7 @@
   "TOR": 13,
   "PHI": 13,
   "SAS": 14,
-  "POR": 11,
+  "POR": 12,
   "SAC": 11,
   "PHX": 7,
   "BKN": 10,
@@ -41,7 +41,7 @@
    "jalen johnson": 1
   },
   "BOS": {
-   "paul george": 5,
+   "paul george": 6,
    "jayson tatum": 3,
    "baylor scheierman": 1,
    "sam hauser": 1,
@@ -102,7 +102,7 @@
    "ryan rollins": 1
   },
   "MEM": {
-   "cedric coward": 2,
+   "cedric coward": 3,
    "zach edey": 3,
    "cam spencer": 1,
    "jaylen wells": 2,
@@ -151,7 +151,7 @@
    "duncan robinson": 2,
    "daniss jenkins": 2,
    "kevin huerter": 1,
-   "isaiah joe": 1
+   "isaiah joe": 2
   },
   "NOP": {
    "dejounte murray": 2,
@@ -219,7 +219,7 @@
    "scoot henderson": 3,
    "damian lillard": 2,
    "donovan clingan": 2,
-   "deni avdija": 2,
+   "deni avdija": 3,
    "sidy cissoko": 1
   },
   "SAC": {
@@ -443,7 +443,9 @@
   "2026-12-02:SAC@PHX",
   "2026-12-02:TOR@SAS",
   "2026-12-04:PHI@ATL",
-  "2026-12-04:SAS@DAL"
+  "2026-12-04:SAS@DAL",
+  "2026-12-05:BOS@DET",
+  "2026-12-05:MEM@POR"
  ],
  "events": [
   {
@@ -2195,6 +2197,26 @@
    "d": "2026-12-04",
    "t": "SAS",
    "p": "stephon castle"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "DET",
+   "p": "isaiah joe"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "BOS",
+   "p": "paul george"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "MEM",
+   "p": "cedric coward"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "POR",
+   "p": "deni avdija"
   }
  ]
 }

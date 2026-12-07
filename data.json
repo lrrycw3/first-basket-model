@@ -4,9 +4,9 @@
   "built_from": "first-basket-model artifact 2026-11-05 (frozen Nov 5 slate + track)",
   "built_at": "2026-11-05T21:00:00-05:00",
   "note": "Initial data.json. postasb/fblog/slate/track carried over from the page. fblog.g starts empty for all teams (fallback = team games handles existing history); the pipeline writes explicit g entries for slate starters nightly, 0 for first-timers. Pipeline refreshes slate/track/fblog nightly.",
-  "g_increment_date": "2026-12-05",
-  "updated": "2026-12-05T20:51:38-05:00",
-  "as_of": "2026-12-05"
+  "g_increment_date": "2026-12-06",
+  "updated": "2026-12-06T20:59:44-05:00",
+  "as_of": "2026-12-06"
  },
  "postasb": {
   "_cols": [
@@ -19,7 +19,7 @@
   ],
   "_src": "NBA.com 2025-26 post-All-Star per game",
   "players": {
-   "Luka Dončić": [
+   "Luka Don\u010di\u0107": [
     "LAL",
     22,
     11.6,
@@ -99,7 +99,7 @@
     5.7,
     5.4
    ],
-   "Nikola Jokić": [
+   "Nikola Joki\u0107": [
     "DEN",
     26,
     9.7,
@@ -667,7 +667,7 @@
     9.5,
     1.8
    ],
-   "Kristaps Porziņģis": [
+   "Kristaps Porzi\u0146\u0123is": [
     "GSW",
     15,
     5.1,
@@ -2075,7 +2075,7 @@
     2.6,
     1.4
    ],
-   "Nikola Vučević": [
+   "Nikola Vu\u010devi\u0107": [
     "BOS",
     13,
     3.5,
@@ -2243,7 +2243,7 @@
     7.7,
     1.3
    ],
-   "Dennis Schröder": [
+   "Dennis Schr\u00f6der": [
     "CLE",
     26,
     2.8,
@@ -2467,7 +2467,7 @@
     5.0,
     1.6
    ],
-   "Karlo Matković": [
+   "Karlo Matkovi\u0107": [
     "NOP",
     19,
     2.8,
@@ -2539,7 +2539,7 @@
     4.4,
     2.8
    ],
-   "Yanic Konan Niederhäuser": [
+   "Yanic Konan Niederh\u00e4user": [
     "LAC",
     7,
     2.3,
@@ -2563,7 +2563,7 @@
     8.0,
     0.8
    ],
-   "Moussa Diabaté": [
+   "Moussa Diabat\u00e9": [
     "CHA",
     23,
     3.0,
@@ -2619,7 +2619,7 @@
     8.5,
     0.7
    ],
-   "Kasparas Jakučionis": [
+   "Kasparas Jaku\u010dionis": [
     "MIA",
     24,
     2.1,
@@ -2627,7 +2627,7 @@
     2.8,
     2.8
    ],
-   "Bogdan Bogdanović": [
+   "Bogdan Bogdanovi\u0107": [
     "LAC",
     6,
     2.3,
@@ -2699,7 +2699,7 @@
     1.6,
     1.1
    ],
-   "Egor Dëmin": [
+   "Egor D\u00ebmin": [
     "BKN",
     6,
     2.3,
@@ -2859,7 +2859,7 @@
     2.1,
     0.9
    ],
-   "Vít Krejčí": [
+   "V\u00edt Krej\u010d\u00ed": [
     "POR",
     13,
     2.1,
@@ -2995,7 +2995,7 @@
     3.1,
     1.2
    ],
-   "Nikola Topić": [
+   "Nikola Topi\u0107": [
     "OKC",
     9,
     2.3,
@@ -3323,7 +3323,7 @@
     2.9,
     0.9
    ],
-   "Tidjane Salaün": [
+   "Tidjane Sala\u00fcn": [
     "CHA",
     5,
     1.4,
@@ -3347,7 +3347,7 @@
     0.8,
     1.3
    ],
-   "Hugo González": [
+   "Hugo Gonz\u00e1lez": [
     "BOS",
     25,
     1.7,
@@ -3427,7 +3427,7 @@
     0.7,
     0.9
    ],
-   "Pacôme Dadiet": [
+   "Pac\u00f4me Dadiet": [
     "NYK",
     9,
     1.4,
@@ -3899,7 +3899,7 @@
     1.0,
     0.0
    ],
-   "Nikola Jović": [
+   "Nikola Jovi\u0107": [
     "MIA",
     3,
     0.7,
@@ -4075,7 +4075,7 @@
     1.3,
     0.2
    ],
-   "Chris Mañon": [
+   "Chris Ma\u00f1on": [
     "LAL",
     4,
     0.5,
@@ -6855,6 +6855,26 @@
     "d": "2026-12-04",
     "t": "PHI",
     "fg": "VJ Edgecombe"
+   },
+   {
+    "d": "2026-12-05",
+    "t": "MEM",
+    "fg": "Cedric Coward"
+   },
+   {
+    "d": "2026-12-05",
+    "t": "POR",
+    "fg": "Deni Avdija"
+   },
+   {
+    "d": "2026-12-05",
+    "t": "BOS",
+    "fg": "Paul George"
+   },
+   {
+    "d": "2026-12-05",
+    "t": "DET",
+    "fg": "Ausar Thompson"
    }
   ],
   "g": {
@@ -6873,7 +6893,7 @@
     "Julius Randle": 11,
     "Day'Ron Sharpe": 11,
     "Terance Mann": 6,
-    "Egor Dëmin": 8,
+    "Egor D\u00ebmin": 8,
     "Mikel Brown Jr.": 14
    },
    "BOS": {
@@ -6928,11 +6948,11 @@
     "Zaccharie Risacher": 19
    },
    "DEN": {
-    "Jamal Murray": 14,
-    "Christian Braun": 14,
-    "Cameron Johnson": 14,
-    "Aaron Gordon": 14,
-    "Nikola Jokic": 14
+    "Jamal Murray": 15,
+    "Christian Braun": 15,
+    "Cameron Johnson": 15,
+    "Aaron Gordon": 15,
+    "Nikola Jokic": 15
    },
    "DET": {
     "Cade Cunningham": 14,
@@ -7038,7 +7058,7 @@
     "Herbert Jones": 12,
     "Trey Murphy": 10,
     "Zion Williamson": 13,
-    "Karlo Matković": 9,
+    "Karlo Matkovi\u0107": 9,
     "Saddiq Bey": 14,
     "Yves Missi": 16
    },
@@ -7100,12 +7120,12 @@
     "Ja Morant": 17
    },
    "SAC": {
-    "Darius Acuff Jr.": 13,
+    "Darius Acuff Jr.": 14,
     "Zach LaVine": 12,
-    "De'Andre Hunter": 13,
-    "Precious Achiuwa": 6,
-    "Domantas Sabonis": 13,
-    "Keegan Murray": 13
+    "De'Andre Hunter": 14,
+    "Precious Achiuwa": 7,
+    "Domantas Sabonis": 14,
+    "Keegan Murray": 14
    },
    "SAS": {
     "De'Aaron Fox": 16,
@@ -7134,7 +7154,7 @@
     "Isaiah Collier": 7,
     "Josh Green": 13,
     "Mo Bamba": 12,
-    "Jusuf Nurkić": 19,
+    "Jusuf Nurki\u0107": 19,
     "Brice Sensabaugh": 18
    },
    "WAS": {
@@ -7147,184 +7167,184 @@
   }
  },
  "slate": {
-  "date": "2026-12-05",
-  "note": "1 games · post-All-Star '25-26 + '26-27 blend, first-basket history, first-shot tendency, Covers lines, tip records",
+  "date": "2026-12-06",
+  "note": "1 games \u00b7 post-All-Star '25-26 + '26-27 blend, first-basket history, first-shot tendency, Covers lines, tip records",
   "games": [
    {
-    "away": "MEM",
-    "home": "POR",
-    "awayTip": 53.6,
-    "awayRate": 44.1,
-    "homeRate": 45.9,
-    "tipNote": "Zach Edey vs Donovan Clingan",
-    "line": "POR -4.5, total 222.5",
-    "time": "22:00",
+    "away": "SAC",
+    "home": "DEN",
+    "awayTip": 31.5,
+    "awayRate": 42.4,
+    "homeRate": 47.6,
+    "tipNote": "Domantas Sabonis vs Nikola Joki\u0107",
+    "line": "DEN -13.5, total 231.0",
+    "time": "21:00",
     "players": [
      {
-      "n": "Ty Jerome",
+      "n": "Darius Acuff Jr.",
       "s": "away",
-      "sh": 24.7
+      "sh": 23.9
      },
      {
-      "n": "Jaylen Wells",
+      "n": "De'Andre Hunter",
       "s": "away",
-      "sh": 18.4
+      "sh": 13.5
      },
      {
-      "n": "Cedric Coward",
+      "n": "Keegan Murray",
       "s": "away",
-      "sh": 22.2
+      "sh": 14.1
      },
      {
-      "n": "Kris Murray",
+      "n": "Precious Achiuwa",
       "s": "away",
-      "sh": 8.3
+      "sh": 20.6
      },
      {
-      "n": "Zach Edey",
+      "n": "Domantas Sabonis",
       "s": "away",
-      "sh": 22.3
+      "sh": 24.0
      },
      {
-      "n": "Ja Morant",
+      "n": "Jamal Murray",
       "s": "home",
-      "sh": 21.3
+      "sh": 23.7
      },
      {
-      "n": "Sidy Cissoko",
+      "n": "Christian Braun",
       "s": "home",
-      "sh": 10.0
+      "sh": 16.4
      },
      {
-      "n": "Toumani Camara",
+      "n": "Cameron Johnson",
       "s": "home",
-      "sh": 18.0
+      "sh": 13.3
      },
      {
-      "n": "Deni Avdija",
+      "n": "Aaron Gordon",
       "s": "home",
-      "sh": 26.5
+      "sh": 14.5
      },
      {
-      "n": "Donovan Clingan",
+      "n": "Nikola Joki\u0107",
       "s": "home",
-      "sh": 20.2
+      "sh": 28.2
      }
     ],
-    "awayRec": "15-8",
-    "homeRec": "15-7"
+    "awayRec": "2-19",
+    "homeRec": "11-9"
    }
   ],
   "dd": [
    {
-    "n": "Donovan Clingan",
-    "t": "POR",
-    "pts": 12.2,
-    "reb": 12.3,
-    "ast": 1.7,
+    "n": "Nikola Joki\u0107",
+    "t": "DEN",
+    "pts": 25.0,
+    "reb": 12.0,
+    "ast": 9.4,
     "matchup_n": 4,
-    "matchup_reb": 13.2,
-    "matchup_ast": 1.2,
-    "p_cop": 0.5256
+    "matchup_reb": 11.8,
+    "matchup_ast": 9.0,
+    "p_cop": 0.8111
    },
    {
-    "n": "Zach Edey",
-    "t": "MEM",
-    "pts": 10.9,
-    "reb": 8.8,
-    "ast": 1.1,
-    "matchup_n": 2,
-    "matchup_reb": 8.5,
-    "matchup_ast": 1.5,
-    "p_cop": 0.2536
-   },
-   {
-    "n": "Deni Avdija",
-    "t": "POR",
-    "pts": 23.1,
-    "reb": 7.1,
-    "ast": 6.6,
-    "matchup_n": 2,
-    "matchup_reb": 8.0,
-    "matchup_ast": 7.0,
-    "p_cop": 0.2897
-   },
-   {
-    "n": "Ja Morant",
-    "t": "POR",
-    "pts": 17.9,
-    "reb": 2.8,
-    "ast": 6.3,
-    "matchup_n": 1,
-    "matchup_reb": 2.0,
-    "matchup_ast": 3.0,
-    "p_cop": 0.1094
-   },
-   {
-    "n": "Cedric Coward",
-    "t": "MEM",
+    "n": "Domantas Sabonis",
+    "t": "SAC",
     "pts": 15.3,
-    "reb": 6.8,
-    "ast": 2.8,
-    "matchup_n": 3,
-    "matchup_reb": 7.0,
-    "matchup_ast": 2.7,
-    "p_cop": 0.1476
-   },
-   {
-    "n": "Ty Jerome",
-    "t": "MEM",
-    "pts": 21.1,
-    "reb": 2.7,
-    "ast": 4.3,
+    "reb": 12.4,
+    "ast": 4.7,
     "matchup_n": 2,
-    "matchup_reb": 1.5,
-    "matchup_ast": 2.0,
-    "p_cop": 0.0196
+    "matchup_reb": 12.5,
+    "matchup_ast": 4.5,
+    "p_cop": 0.6386
    },
    {
-    "n": "Toumani Camara",
-    "t": "POR",
-    "pts": 13.2,
-    "reb": 4.8,
-    "ast": 1.8,
-    "matchup_n": 5,
-    "matchup_reb": 5.2,
-    "matchup_ast": 1.8,
-    "p_cop": 0.0317
+    "n": "Darius Acuff Jr.",
+    "t": "SAC",
+    "pts": 25.0,
+    "reb": 3.5,
+    "ast": 7.0,
+    "matchup_n": 0,
+    "matchup_reb": null,
+    "matchup_ast": null,
+    "p_cop": 0.1811
    },
    {
-    "n": "Jaylen Wells",
-    "t": "MEM",
-    "pts": 12.2,
-    "reb": 3.0,
-    "ast": 1.7,
+    "n": "Precious Achiuwa",
+    "t": "SAC",
+    "pts": 12.4,
+    "reb": 6.1,
+    "ast": 1.3,
+    "matchup_n": 3,
+    "matchup_reb": 4.3,
+    "matchup_ast": 1.0,
+    "p_cop": 0.0867
+   },
+   {
+    "n": "Jamal Murray",
+    "t": "DEN",
+    "pts": 25.8,
+    "reb": 4.2,
+    "ast": 6.8,
     "matchup_n": 4,
-    "matchup_reb": 3.0,
+    "matchup_reb": 3.8,
+    "matchup_ast": 8.2,
+    "p_cop": 0.1712
+   },
+   {
+    "n": "Aaron Gordon",
+    "t": "DEN",
+    "pts": 12.2,
+    "reb": 5.6,
+    "ast": 2.4,
+    "matchup_n": 2,
+    "matchup_reb": 7.0,
+    "matchup_ast": 2.0,
+    "p_cop": 0.06
+   },
+   {
+    "n": "Christian Braun",
+    "t": "DEN",
+    "pts": 13.6,
+    "reb": 4.2,
+    "ast": 2.5,
+    "matchup_n": 2,
+    "matchup_reb": 2.5,
+    "matchup_ast": 2.0,
+    "p_cop": 0.0168
+   },
+   {
+    "n": "Keegan Murray",
+    "t": "SAC",
+    "pts": 12.0,
+    "reb": 5.1,
+    "ast": 1.5,
+    "matchup_n": 2,
+    "matchup_reb": 5.5,
+    "matchup_ast": 1.0,
+    "p_cop": 0.0396
+   },
+   {
+    "n": "Cameron Johnson",
+    "t": "DEN",
+    "pts": 13.0,
+    "reb": 3.5,
+    "ast": 2.4,
+    "matchup_n": 4,
+    "matchup_reb": 3.2,
     "matchup_ast": 2.2,
-    "p_cop": 0.0028
+    "p_cop": 0.0068
    },
    {
-    "n": "Sidy Cissoko",
-    "t": "POR",
-    "pts": 5.8,
-    "reb": 3.7,
-    "ast": 1.7,
-    "matchup_n": 5,
-    "matchup_reb": 4.6,
-    "matchup_ast": 1.8,
-    "p_cop": 0.0028
-   },
-   {
-    "n": "Kris Murray",
-    "t": "MEM",
-    "pts": 4.3,
-    "reb": 2.3,
-    "ast": 1.1,
+    "n": "De'Andre Hunter",
+    "t": "SAC",
+    "pts": 11.1,
+    "reb": 3.4,
+    "ast": 1.8,
     "matchup_n": 1,
-    "matchup_reb": 1.0,
-    "matchup_ast": 0.0,
-    "p_cop": 0.0001
+    "matchup_reb": 5.0,
+    "matchup_ast": 4.0,
+    "p_cop": 0.005
    }
   ]
  },
@@ -10404,7 +10424,7 @@
         0.0692
        ],
        [
-        "Karlo Matković",
+        "Karlo Matkovi\u0107",
         "NOP",
         0.0588
        ],
@@ -11583,12 +11603,12 @@
         0.0661
        ],
        [
-        "Karlo Matković",
+        "Karlo Matkovi\u0107",
         "NOP",
         0.0651
        ],
        [
-        "Egor Dëmin",
+        "Egor D\u00ebmin",
         "BKN",
         0.0563
        ],
@@ -11733,7 +11753,7 @@
         0.1385
        ],
        [
-        "Nikola Jokić",
+        "Nikola Joki\u0107",
         "DEN",
         0.1306
        ],
@@ -11848,7 +11868,7 @@
       "pa": 0.5723,
       "p": [
        [
-        "Luka Dončić",
+        "Luka Don\u010di\u0107",
         "LAL",
         0.214
        ],
@@ -12146,7 +12166,7 @@
     ],
     "dd": [
      {
-      "n": "Nikola Jokić",
+      "n": "Nikola Joki\u0107",
       "t": "DEN",
       "p": 0.925,
       "pts": 25.0,
@@ -12244,7 +12264,7 @@
       }
      },
      {
-      "n": "Luka Dončić",
+      "n": "Luka Don\u010di\u0107",
       "t": "LAL",
       "p": 0.455,
       "pts": 36.5,
@@ -12525,7 +12545,7 @@
         0.0987
        ],
        [
-        "Moussa Diabaté",
+        "Moussa Diabat\u00e9",
         "CHA",
         0.0855
        ],
@@ -12869,7 +12889,7 @@
       }
      },
      {
-      "n": "Moussa Diabaté",
+      "n": "Moussa Diabat\u00e9",
       "t": "CHA",
       "p": 0.1413,
       "pts": 7.8,
@@ -14619,7 +14639,7 @@
         0.0723
        ],
        [
-        "Egor Dëmin",
+        "Egor D\u00ebmin",
         "BKN",
         0.0659
        ],
@@ -14644,7 +14664,7 @@
       "pa": 0.445,
       "p": [
        [
-        "Nikola Jokić",
+        "Nikola Joki\u0107",
         "DEN",
         0.1641
        ],
@@ -14762,7 +14782,7 @@
     ],
     "dd": [
      {
-      "n": "Nikola Jokić",
+      "n": "Nikola Joki\u0107",
       "t": "DEN",
       "p": 0.9137,
       "pts": 25.1,
@@ -15197,7 +15217,7 @@
       }
      },
      {
-      "n": "Nikola Jokić",
+      "n": "Nikola Joki\u0107",
       "t": "DEN",
       "mkt": "pts",
       "line": 23.5,
@@ -15208,7 +15228,7 @@
       }
      },
      {
-      "n": "Nikola Jokić",
+      "n": "Nikola Joki\u0107",
       "t": "DEN",
       "mkt": "fg3",
       "line": 1.5,
@@ -15992,7 +16012,7 @@
       "pa": 0.4705,
       "p": [
        [
-        "Luka Dončić",
+        "Luka Don\u010di\u0107",
         "LAL",
         0.2456
        ],
@@ -16012,7 +16032,7 @@
         0.098
        ],
        [
-        "Moussa Diabaté",
+        "Moussa Diabat\u00e9",
         "CHA",
         0.0827
        ],
@@ -16346,7 +16366,7 @@
       }
      },
      {
-      "n": "Luka Dončić",
+      "n": "Luka Don\u010di\u0107",
       "t": "LAL",
       "p": 0.2769,
       "pts": 36.6,
@@ -16439,7 +16459,7 @@
       }
      },
      {
-      "n": "Moussa Diabaté",
+      "n": "Moussa Diabat\u00e9",
       "t": "CHA",
       "p": 0.0954,
       "pts": 7.9,
@@ -16637,7 +16657,7 @@
     ],
     "props": [
      {
-      "n": "Luka Dončić",
+      "n": "Luka Don\u010di\u0107",
       "t": "LAL",
       "mkt": "pts",
       "line": 39.5,
@@ -16648,7 +16668,7 @@
       }
      },
      {
-      "n": "Luka Dončić",
+      "n": "Luka Don\u010di\u0107",
       "t": "LAL",
       "mkt": "fg3",
       "line": 5.5,
@@ -17558,7 +17578,7 @@
       "pa": 0.4752,
       "p": [
        [
-        "Nikola Jokić",
+        "Nikola Joki\u0107",
         "DEN",
         0.1502
        ],
@@ -17648,7 +17668,7 @@
         0.0785
        ],
        [
-        "Egor Dëmin",
+        "Egor D\u00ebmin",
         "BKN",
         0.0725
        ],
@@ -18098,7 +18118,7 @@
       "pa": 0.4042,
       "p": [
        [
-        "Luka Dončić",
+        "Luka Don\u010di\u0107",
         "LAL",
         0.257
        ],
@@ -18216,7 +18236,7 @@
     ],
     "dd": [
      {
-      "n": "Nikola Jokić",
+      "n": "Nikola Joki\u0107",
       "t": "DEN",
       "p": 0.8637,
       "pts": 25.3,
@@ -18351,7 +18371,7 @@
       }
      },
      {
-      "n": "Luka Dončić",
+      "n": "Luka Don\u010di\u0107",
       "t": "LAL",
       "p": 0.402,
       "pts": 36.6,
@@ -18563,7 +18583,7 @@
     ],
     "props": [
      {
-      "n": "Luka Dončić",
+      "n": "Luka Don\u010di\u0107",
       "t": "LAL",
       "mkt": "pts",
       "line": 36.5,
@@ -18574,7 +18594,7 @@
       }
      },
      {
-      "n": "Luka Dončić",
+      "n": "Luka Don\u010di\u0107",
       "t": "LAL",
       "mkt": "fg3",
       "line": 5.5,
@@ -18711,7 +18731,7 @@
       }
      },
      {
-      "n": "Nikola Jokić",
+      "n": "Nikola Joki\u0107",
       "t": "DEN",
       "mkt": "pts",
       "line": 24.5,
@@ -18722,7 +18742,7 @@
       }
      },
      {
-      "n": "Nikola Jokić",
+      "n": "Nikola Joki\u0107",
       "t": "DEN",
       "mkt": "fg3",
       "line": 1.5,
@@ -21027,7 +21047,7 @@
         0.0485
        ],
        [
-        "Hugo González",
+        "Hugo Gonz\u00e1lez",
         "BOS",
         0.0359
        ]
@@ -21274,7 +21294,7 @@
       "act": null
      },
      {
-      "n": "Hugo González",
+      "n": "Hugo Gonz\u00e1lez",
       "t": "BOS",
       "p": 0.0,
       "p_cop": 0.0003,
@@ -21584,7 +21604,7 @@
       "act": null
      },
      {
-      "n": "Hugo González",
+      "n": "Hugo Gonz\u00e1lez",
       "t": "BOS",
       "mkt": "pts",
       "line": 4.5,
@@ -21592,7 +21612,7 @@
       "act": null
      },
      {
-      "n": "Hugo González",
+      "n": "Hugo Gonz\u00e1lez",
       "t": "BOS",
       "mkt": "fg3",
       "line": 0.5,
@@ -21654,7 +21674,7 @@
         0.0568
        ],
        [
-        "Hugo González",
+        "Hugo Gonz\u00e1lez",
         "BOS",
         0.0303
        ]
@@ -21669,7 +21689,7 @@
       "pa": 0.4168,
       "p": [
        [
-        "Nikola Jokić",
+        "Nikola Joki\u0107",
         "DEN",
         0.1864
        ],
@@ -21787,7 +21807,7 @@
     ],
     "dd": [
      {
-      "n": "Nikola Jokić",
+      "n": "Nikola Joki\u0107",
       "t": "DEN",
       "p": 0.9577,
       "p_cop": 0.9298,
@@ -22159,7 +22179,7 @@
     ],
     "props": [
      {
-      "n": "Nikola Jokić",
+      "n": "Nikola Joki\u0107",
       "t": "DEN",
       "mkt": "pts",
       "line": 26.5,
@@ -22170,7 +22190,7 @@
       }
      },
      {
-      "n": "Nikola Jokić",
+      "n": "Nikola Joki\u0107",
       "t": "DEN",
       "mkt": "fg3",
       "line": 1.5,
@@ -22780,7 +22800,7 @@
       }
      },
      {
-      "n": "Hugo González",
+      "n": "Hugo Gonz\u00e1lez",
       "t": "BOS",
       "mkt": "pts",
       "line": 4.5,
@@ -22791,7 +22811,7 @@
       }
      },
      {
-      "n": "Hugo González",
+      "n": "Hugo Gonz\u00e1lez",
       "t": "BOS",
       "mkt": "fg3",
       "line": 0.5,
@@ -23976,7 +23996,7 @@
         0.0384
        ],
        [
-        "Hugo González",
+        "Hugo Gonz\u00e1lez",
         "BOS",
         0.0231
        ]
@@ -23993,7 +24013,7 @@
         0.1892
        ],
        [
-        "Nikola Jokić",
+        "Nikola Joki\u0107",
         "DEN",
         0.1543
        ],
@@ -24102,7 +24122,7 @@
       "pa": 0.6148,
       "p": [
        [
-        "Luka Dončić",
+        "Luka Don\u010di\u0107",
         "LAL",
         0.2703
        ],
@@ -24422,7 +24442,7 @@
         0.0826
        ],
        [
-        "Jusuf Nurkić",
+        "Jusuf Nurki\u0107",
         "UTA",
         0.0631
        ],
@@ -24442,7 +24462,7 @@
     ],
     "dd": [
      {
-      "n": "Nikola Jokić",
+      "n": "Nikola Joki\u0107",
       "t": "DEN",
       "p": 0.8382,
       "p_cop": 0.7993,
@@ -24532,7 +24552,7 @@
       "act": null
      },
      {
-      "n": "Luka Dončić",
+      "n": "Luka Don\u010di\u0107",
       "t": "LAL",
       "p": 0.4277,
       "p_cop": 0.4248,
@@ -24552,7 +24572,7 @@
       "act": null
      },
      {
-      "n": "Jusuf Nurkić",
+      "n": "Jusuf Nurki\u0107",
       "t": "UTA",
       "p": 0.3136,
       "p_cop": 0.3223,
@@ -24694,7 +24714,7 @@
     ],
     "props": [
      {
-      "n": "Luka Dončić",
+      "n": "Luka Don\u010di\u0107",
       "t": "LAL",
       "mkt": "pts",
       "line": 37.5,
@@ -24702,7 +24722,7 @@
       "act": null
      },
      {
-      "n": "Luka Dončić",
+      "n": "Luka Don\u010di\u0107",
       "t": "LAL",
       "mkt": "fg3",
       "line": 4.5,
@@ -24790,7 +24810,7 @@
       "act": null
      },
      {
-      "n": "Nikola Jokić",
+      "n": "Nikola Joki\u0107",
       "t": "DEN",
       "mkt": "pts",
       "line": 24.5,
@@ -24798,7 +24818,7 @@
       "act": null
      },
      {
-      "n": "Nikola Jokić",
+      "n": "Nikola Joki\u0107",
       "t": "DEN",
       "mkt": "fg3",
       "line": 1.5,
@@ -25793,7 +25813,7 @@
         0.0688
        ],
        [
-        "Jusuf Nurkić",
+        "Jusuf Nurki\u0107",
         "UTA",
         0.0643
        ],
@@ -25901,7 +25921,7 @@
       "act": null
      },
      {
-      "n": "Jusuf Nurkić",
+      "n": "Jusuf Nurki\u0107",
       "t": "UTA",
       "p": 0.286,
       "p_cop": 0.2997,
@@ -26812,7 +26832,7 @@
         0.0832
        ],
        [
-        "Moussa Diabaté",
+        "Moussa Diabat\u00e9",
         "CHA",
         0.069
        ],
@@ -26847,7 +26867,7 @@
         0.1859
        ],
        [
-        "Nikola Jokić",
+        "Nikola Joki\u0107",
         "DEN",
         0.162
        ],
@@ -26962,7 +26982,7 @@
       "pa": 0.6211,
       "p": [
        [
-        "Luka Dončić",
+        "Luka Don\u010di\u0107",
         "LAL",
         0.2819
        ],
@@ -27380,7 +27400,7 @@
     ],
     "dd": [
      {
-      "n": "Nikola Jokić",
+      "n": "Nikola Joki\u0107",
       "t": "DEN",
       "p": 0.8586,
       "p_cop": 0.8194,
@@ -27490,7 +27510,7 @@
       }
      },
      {
-      "n": "Luka Dončić",
+      "n": "Luka Don\u010di\u0107",
       "t": "LAL",
       "p": 0.4446,
       "p_cop": 0.4413,
@@ -27575,7 +27595,7 @@
       }
      },
      {
-      "n": "Moussa Diabaté",
+      "n": "Moussa Diabat\u00e9",
       "t": "CHA",
       "p": 0.2119,
       "p_cop": 0.2191,
@@ -27737,7 +27757,7 @@
     ],
     "props": [
      {
-      "n": "Luka Dončić",
+      "n": "Luka Don\u010di\u0107",
       "t": "LAL",
       "mkt": "pts",
       "line": 35.5,
@@ -27748,7 +27768,7 @@
       }
      },
      {
-      "n": "Luka Dončić",
+      "n": "Luka Don\u010di\u0107",
       "t": "LAL",
       "mkt": "fg3",
       "line": 4.5,
@@ -27891,7 +27911,7 @@
       }
      },
      {
-      "n": "Nikola Jokić",
+      "n": "Nikola Joki\u0107",
       "t": "DEN",
       "mkt": "pts",
       "line": 24.5,
@@ -27902,7 +27922,7 @@
       }
      },
      {
-      "n": "Nikola Jokić",
+      "n": "Nikola Joki\u0107",
       "t": "DEN",
       "mkt": "fg3",
       "line": 1.5,
@@ -28693,7 +28713,7 @@
         0.0612
        ],
        [
-        "Jusuf Nurkić",
+        "Jusuf Nurki\u0107",
         "UTA",
         0.0497
        ],
@@ -28815,7 +28835,7 @@
       "act": null
      },
      {
-      "n": "Jusuf Nurkić",
+      "n": "Jusuf Nurki\u0107",
       "t": "UTA",
       "p": 0.3524,
       "p_cop": 0.3571,
@@ -29417,7 +29437,7 @@
       "act": null
      },
      {
-      "n": "Jusuf Nurkić",
+      "n": "Jusuf Nurki\u0107",
       "t": "UTA",
       "mkt": "pts",
       "line": 7.5,
@@ -29425,7 +29445,7 @@
       "act": null
      },
      {
-      "n": "Jusuf Nurkić",
+      "n": "Jusuf Nurki\u0107",
       "t": "UTA",
       "mkt": "fg3",
       "line": 1.5,
@@ -29556,7 +29576,10 @@
         0.0304
        ]
       ],
-      "act": null
+      "act": {
+       "t": "MEM",
+       "fg": "Cedric Coward"
+      }
      }
     ],
     "dd": [
@@ -29568,7 +29591,12 @@
       "pts": 12.2,
       "reb": 12.3,
       "ast": 1.7,
-      "act": null
+      "act": {
+       "pts": 12,
+       "reb": 6,
+       "ast": 2,
+       "hit": false
+      }
      },
      {
       "n": "Zach Edey",
@@ -29578,7 +29606,12 @@
       "pts": 10.9,
       "reb": 8.8,
       "ast": 1.1,
-      "act": null
+      "act": {
+       "pts": 9,
+       "reb": 7,
+       "ast": 1,
+       "hit": false
+      }
      },
      {
       "n": "Deni Avdija",
@@ -29588,7 +29621,12 @@
       "pts": 23.1,
       "reb": 7.1,
       "ast": 6.6,
-      "act": null
+      "act": {
+       "pts": 23,
+       "reb": 9,
+       "ast": 5,
+       "hit": false
+      }
      },
      {
       "n": "Ja Morant",
@@ -29598,7 +29636,12 @@
       "pts": 17.9,
       "reb": 2.8,
       "ast": 6.3,
-      "act": null
+      "act": {
+       "pts": 26,
+       "reb": 3,
+       "ast": 1,
+       "hit": false
+      }
      },
      {
       "n": "Cedric Coward",
@@ -29608,7 +29651,12 @@
       "pts": 15.3,
       "reb": 6.8,
       "ast": 2.8,
-      "act": null
+      "act": {
+       "pts": 9,
+       "reb": 8,
+       "ast": 2,
+       "hit": false
+      }
      },
      {
       "n": "Ty Jerome",
@@ -29618,7 +29666,12 @@
       "pts": 21.1,
       "reb": 2.7,
       "ast": 4.3,
-      "act": null
+      "act": {
+       "pts": 15,
+       "reb": 3,
+       "ast": 3,
+       "hit": false
+      }
      },
      {
       "n": "Toumani Camara",
@@ -29628,7 +29681,12 @@
       "pts": 13.2,
       "reb": 4.8,
       "ast": 1.8,
-      "act": null
+      "act": {
+       "pts": 5,
+       "reb": 6,
+       "ast": 3,
+       "hit": false
+      }
      },
      {
       "n": "Jaylen Wells",
@@ -29638,7 +29696,12 @@
       "pts": 12.2,
       "reb": 3.0,
       "ast": 1.7,
-      "act": null
+      "act": {
+       "pts": 9,
+       "reb": 6,
+       "ast": 1,
+       "hit": false
+      }
      },
      {
       "n": "Sidy Cissoko",
@@ -29648,7 +29711,12 @@
       "pts": 5.8,
       "reb": 3.7,
       "ast": 1.7,
-      "act": null
+      "act": {
+       "pts": 2,
+       "reb": 4,
+       "ast": 3,
+       "hit": false
+      }
      },
      {
       "n": "Kris Murray",
@@ -29658,7 +29726,12 @@
       "pts": 4.3,
       "reb": 2.3,
       "ast": 1.1,
-      "act": null
+      "act": {
+       "pts": 9,
+       "reb": 7,
+       "ast": 4,
+       "hit": false
+      }
      }
     ],
     "props": [
@@ -29668,7 +29741,10 @@
       "mkt": "pts",
       "line": 23.5,
       "p": 0.4744,
-      "act": null
+      "act": {
+       "val": 23,
+       "hit": false
+      }
      },
      {
       "n": "Deni Avdija",
@@ -29676,7 +29752,10 @@
       "mkt": "fg3",
       "line": 2.5,
       "p": 0.3504,
-      "act": null
+      "act": {
+       "val": 4,
+       "hit": true
+      }
      },
      {
       "n": "Ty Jerome",
@@ -29684,7 +29763,10 @@
       "mkt": "pts",
       "line": 20.5,
       "p": 0.5032,
-      "act": null
+      "act": {
+       "val": 15,
+       "hit": false
+      }
      },
      {
       "n": "Ty Jerome",
@@ -29692,7 +29774,10 @@
       "mkt": "fg3",
       "line": 2.5,
       "p": 0.4274,
-      "act": null
+      "act": {
+       "val": 1,
+       "hit": false
+      }
      },
      {
       "n": "Ja Morant",
@@ -29700,7 +29785,10 @@
       "mkt": "pts",
       "line": 16.5,
       "p": 0.5075,
-      "act": null
+      "act": {
+       "val": 26,
+       "hit": true
+      }
      },
      {
       "n": "Ja Morant",
@@ -29708,7 +29796,10 @@
       "mkt": "fg3",
       "line": 1.5,
       "p": 0.4658,
-      "act": null
+      "act": {
+       "val": 4,
+       "hit": true
+      }
      },
      {
       "n": "Cedric Coward",
@@ -29716,7 +29807,10 @@
       "mkt": "pts",
       "line": 16.5,
       "p": 0.4713,
-      "act": null
+      "act": {
+       "val": 9,
+       "hit": false
+      }
      },
      {
       "n": "Cedric Coward",
@@ -29724,7 +29818,10 @@
       "mkt": "fg3",
       "line": 2.5,
       "p": 0.4088,
-      "act": null
+      "act": {
+       "val": 1,
+       "hit": false
+      }
      },
      {
       "n": "Toumani Camara",
@@ -29732,7 +29829,10 @@
       "mkt": "pts",
       "line": 13.5,
       "p": 0.5174,
-      "act": null
+      "act": {
+       "val": 5,
+       "hit": false
+      }
      },
      {
       "n": "Toumani Camara",
@@ -29740,7 +29840,10 @@
       "mkt": "fg3",
       "line": 2.5,
       "p": 0.4793,
-      "act": null
+      "act": {
+       "val": 1,
+       "hit": false
+      }
      },
      {
       "n": "Jaylen Wells",
@@ -29748,7 +29851,10 @@
       "mkt": "pts",
       "line": 10.5,
       "p": 0.5316,
-      "act": null
+      "act": {
+       "val": 9,
+       "hit": false
+      }
      },
      {
       "n": "Jaylen Wells",
@@ -29756,7 +29862,10 @@
       "mkt": "fg3",
       "line": 2.5,
       "p": 0.3233,
-      "act": null
+      "act": {
+       "val": 2,
+       "hit": false
+      }
      },
      {
       "n": "Donovan Clingan",
@@ -29764,7 +29873,10 @@
       "mkt": "pts",
       "line": 13.5,
       "p": 0.4677,
-      "act": null
+      "act": {
+       "val": 12,
+       "hit": false
+      }
      },
      {
       "n": "Donovan Clingan",
@@ -29772,7 +29884,10 @@
       "mkt": "fg3",
       "line": 0.5,
       "p": 0.5971,
-      "act": null
+      "act": {
+       "val": 2,
+       "hit": true
+      }
      },
      {
       "n": "Zach Edey",
@@ -29780,7 +29895,10 @@
       "mkt": "pts",
       "line": 7.5,
       "p": 0.5161,
-      "act": null
+      "act": {
+       "val": 9,
+       "hit": true
+      }
      },
      {
       "n": "Zach Edey",
@@ -29788,7 +29906,10 @@
       "mkt": "fg3",
       "line": 0.5,
       "p": 0.0571,
-      "act": null
+      "act": {
+       "val": 0,
+       "hit": false
+      }
      },
      {
       "n": "Sidy Cissoko",
@@ -29796,7 +29917,10 @@
       "mkt": "pts",
       "line": 9.5,
       "p": 0.4875,
-      "act": null
+      "act": {
+       "val": 2,
+       "hit": false
+      }
      },
      {
       "n": "Sidy Cissoko",
@@ -29804,7 +29928,10 @@
       "mkt": "fg3",
       "line": 1.5,
       "p": 0.3955,
-      "act": null
+      "act": {
+       "val": 0,
+       "hit": false
+      }
      },
      {
       "n": "Kris Murray",
@@ -29812,7 +29939,10 @@
       "mkt": "pts",
       "line": 6.5,
       "p": 0.5441,
-      "act": null
+      "act": {
+       "val": 9,
+       "hit": true
+      }
      },
      {
       "n": "Kris Murray",
@@ -29820,6 +29950,335 @@
       "mkt": "fg3",
       "line": 0.5,
       "p": 0.3082,
+      "act": {
+       "val": 1,
+       "hit": true
+      }
+     }
+    ]
+   },
+   {
+    "d": "2026-12-06",
+    "games": [
+     {
+      "g": "SAC@DEN",
+      "pa": 0.4093,
+      "p": [
+       [
+        "Nikola Joki\u0107",
+        "DEN",
+        0.1763
+       ],
+       [
+        "Jamal Murray",
+        "DEN",
+        0.1278
+       ],
+       [
+        "Christian Braun",
+        "DEN",
+        0.1126
+       ],
+       [
+        "Domantas Sabonis",
+        "SAC",
+        0.1072
+       ],
+       [
+        "Cameron Johnson",
+        "DEN",
+        0.0983
+       ],
+       [
+        "Darius Acuff Jr.",
+        "SAC",
+        0.0906
+       ],
+       [
+        "Precious Achiuwa",
+        "SAC",
+        0.0899
+       ],
+       [
+        "Aaron Gordon",
+        "DEN",
+        0.0854
+       ],
+       [
+        "De'Andre Hunter",
+        "SAC",
+        0.0633
+       ],
+       [
+        "Keegan Murray",
+        "SAC",
+        0.0523
+       ]
+      ],
+      "act": null
+     }
+    ],
+    "dd": [
+     {
+      "n": "Nikola Joki\u0107",
+      "t": "DEN",
+      "p": 0.8483,
+      "p_cop": 0.8111,
+      "pts": 25.0,
+      "reb": 12.0,
+      "ast": 9.4,
+      "act": null
+     },
+     {
+      "n": "Domantas Sabonis",
+      "t": "SAC",
+      "p": 0.657,
+      "p_cop": 0.6386,
+      "pts": 15.3,
+      "reb": 12.4,
+      "ast": 4.7,
+      "act": null
+     },
+     {
+      "n": "Darius Acuff Jr.",
+      "t": "SAC",
+      "p": 0.165,
+      "p_cop": 0.1811,
+      "pts": 25.0,
+      "reb": 3.5,
+      "ast": 7.0,
+      "act": null
+     },
+     {
+      "n": "Precious Achiuwa",
+      "t": "SAC",
+      "p": 0.0639,
+      "p_cop": 0.0867,
+      "pts": 12.4,
+      "reb": 6.1,
+      "ast": 1.3,
+      "act": null
+     },
+     {
+      "n": "Jamal Murray",
+      "t": "DEN",
+      "p": 0.1532,
+      "p_cop": 0.1712,
+      "pts": 25.8,
+      "reb": 4.2,
+      "ast": 6.8,
+      "act": null
+     },
+     {
+      "n": "Aaron Gordon",
+      "t": "DEN",
+      "p": 0.041,
+      "p_cop": 0.06,
+      "pts": 12.2,
+      "reb": 5.6,
+      "ast": 2.4,
+      "act": null
+     },
+     {
+      "n": "Christian Braun",
+      "t": "DEN",
+      "p": 0.0087,
+      "p_cop": 0.0168,
+      "pts": 13.6,
+      "reb": 4.2,
+      "ast": 2.5,
+      "act": null
+     },
+     {
+      "n": "Keegan Murray",
+      "t": "SAC",
+      "p": 0.0242,
+      "p_cop": 0.0396,
+      "pts": 12.0,
+      "reb": 5.1,
+      "ast": 1.5,
+      "act": null
+     },
+     {
+      "n": "Cameron Johnson",
+      "t": "DEN",
+      "p": 0.0026,
+      "p_cop": 0.0068,
+      "pts": 13.0,
+      "reb": 3.5,
+      "ast": 2.4,
+      "act": null
+     },
+     {
+      "n": "De'Andre Hunter",
+      "t": "SAC",
+      "p": 0.0017,
+      "p_cop": 0.005,
+      "pts": 11.1,
+      "reb": 3.4,
+      "ast": 1.8,
+      "act": null
+     }
+    ],
+    "props": [
+     {
+      "n": "Jamal Murray",
+      "t": "DEN",
+      "mkt": "pts",
+      "line": 27.5,
+      "p": 0.4826,
+      "act": null
+     },
+     {
+      "n": "Jamal Murray",
+      "t": "DEN",
+      "mkt": "fg3",
+      "line": 3.5,
+      "p": 0.4115,
+      "act": null
+     },
+     {
+      "n": "Darius Acuff Jr.",
+      "t": "SAC",
+      "mkt": "pts",
+      "line": 24.5,
+      "p": 0.5151,
+      "act": null
+     },
+     {
+      "n": "Darius Acuff Jr.",
+      "t": "SAC",
+      "mkt": "fg3",
+      "line": 2.5,
+      "p": 0.5551,
+      "act": null
+     },
+     {
+      "n": "Nikola Joki\u0107",
+      "t": "DEN",
+      "mkt": "pts",
+      "line": 23.5,
+      "p": 0.516,
+      "act": null
+     },
+     {
+      "n": "Nikola Joki\u0107",
+      "t": "DEN",
+      "mkt": "fg3",
+      "line": 1.5,
+      "p": 0.3732,
+      "act": null
+     },
+     {
+      "n": "Domantas Sabonis",
+      "t": "SAC",
+      "mkt": "pts",
+      "line": 13.5,
+      "p": 0.504,
+      "act": null
+     },
+     {
+      "n": "Domantas Sabonis",
+      "t": "SAC",
+      "mkt": "fg3",
+      "line": 0.5,
+      "p": 0.2212,
+      "act": null
+     },
+     {
+      "n": "Christian Braun",
+      "t": "DEN",
+      "mkt": "pts",
+      "line": 13.5,
+      "p": 0.4923,
+      "act": null
+     },
+     {
+      "n": "Christian Braun",
+      "t": "DEN",
+      "mkt": "fg3",
+      "line": 1.5,
+      "p": 0.5018,
+      "act": null
+     },
+     {
+      "n": "Cameron Johnson",
+      "t": "DEN",
+      "mkt": "pts",
+      "line": 13.5,
+      "p": 0.5102,
+      "act": null
+     },
+     {
+      "n": "Cameron Johnson",
+      "t": "DEN",
+      "mkt": "fg3",
+      "line": 2.5,
+      "p": 0.3392,
+      "act": null
+     },
+     {
+      "n": "Precious Achiuwa",
+      "t": "SAC",
+      "mkt": "pts",
+      "line": 7.5,
+      "p": 0.5056,
+      "act": null
+     },
+     {
+      "n": "Precious Achiuwa",
+      "t": "SAC",
+      "mkt": "fg3",
+      "line": 0.5,
+      "p": 0.2835,
+      "act": null
+     },
+     {
+      "n": "Aaron Gordon",
+      "t": "DEN",
+      "mkt": "pts",
+      "line": 10.5,
+      "p": 0.489,
+      "act": null
+     },
+     {
+      "n": "Aaron Gordon",
+      "t": "DEN",
+      "mkt": "fg3",
+      "line": 0.5,
+      "p": 0.6122,
+      "act": null
+     },
+     {
+      "n": "Keegan Murray",
+      "t": "SAC",
+      "mkt": "pts",
+      "line": 11.5,
+      "p": 0.4856,
+      "act": null
+     },
+     {
+      "n": "Keegan Murray",
+      "t": "SAC",
+      "mkt": "fg3",
+      "line": 0.5,
+      "p": 0.6049,
+      "act": null
+     },
+     {
+      "n": "De'Andre Hunter",
+      "t": "SAC",
+      "mkt": "pts",
+      "line": 14.5,
+      "p": 0.4997,
+      "act": null
+     },
+     {
+      "n": "De'Andre Hunter",
+      "t": "SAC",
+      "mkt": "fg3",
+      "line": 1.5,
+      "p": 0.5648,
       "act": null
      }
     ]
@@ -29831,7 +30290,7 @@
   "season": 2026,
   "as_of": "2026-12-06",
   "poff": 0.9775,
-  "note": "Week 13 First TD — team first-TD prob blends the raw-rate log5 (weight 0.3) with a matchup race from offensive TDs/drive x opponent defensive TDs allowed/drive x red-zone efficiency (rz_exp=1.0), plus 0.15 weight on the spread-implied prob when a line is available, then the fitted home-field shift (+0.467 logit). Player shares 0.5*TD share + 0.5*usage share (usage = 0.335*red-zone value share + 0.335*first-4-drive share + 0.33*drive-1 share, opponent position multipliers gamma=0.0), history blend K=20. Lines: ESPN/DraftKings. Poff (first TD offensive) = 0.9775.",
+  "note": "Week 13 First TD \u2014 team first-TD prob blends the raw-rate log5 (weight 0.3) with a matchup race from offensive TDs/drive x opponent defensive TDs allowed/drive x red-zone efficiency (rz_exp=1.0), plus 0.15 weight on the spread-implied prob when a line is available, then the fitted home-field shift (+0.467 logit). Player shares 0.5*TD share + 0.5*usage share (usage = 0.335*red-zone value share + 0.335*first-4-drive share + 0.33*drive-1 share, opponent position multipliers gamma=0.0), history blend K=20. Lines: ESPN/DraftKings. Poff (first TD offensive) = 0.9775.",
   "games": [
    {
     "away": "KC",
@@ -32478,7 +32937,7 @@
          0.0257
         ],
         [
-         "Audric Estimé",
+         "Audric Estim\u00e9",
          "CLE",
          0.0169
         ]
@@ -39639,158 +40098,158 @@
   "dst_share": 0.0225
  },
  "props": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "note": "Points: Normal(mean, sd) from season game logs. Threes: Poisson(mean 3PM). Reference line = nearest .5 to the mean (the model's median line, NOT a book line). Book lines are entered by hand on the page; the pipeline never copies a book line.",
   "players": [
    {
-    "n": "Deni Avdija",
-    "t": "POR",
-    "pts": 23.1,
-    "sd": 6.2,
+    "n": "Jamal Murray",
+    "t": "DEN",
+    "pts": 27.0,
+    "sd": 11.2,
+    "g": 19,
+    "mp": 37.2,
+    "ppm": 0.73,
+    "fg3": 3.26,
+    "fg3g": 19,
+    "line_pts": 27.5,
+    "p_pts": 0.4826,
+    "line_fg3": 3.5,
+    "p_fg3": 0.4115
+   },
+   {
+    "n": "Darius Acuff Jr.",
+    "t": "SAC",
+    "pts": 24.8,
+    "sd": 7.5,
+    "g": 21,
+    "mp": 36.3,
+    "ppm": 0.68,
+    "fg3": 2.9,
+    "fg3g": 21,
+    "line_pts": 24.5,
+    "p_pts": 0.5151,
+    "line_fg3": 2.5,
+    "p_fg3": 0.5551
+   },
+   {
+    "n": "Nikola Joki\u0107",
+    "t": "DEN",
+    "pts": 23.8,
+    "sd": 6.3,
     "g": 20,
-    "mp": 31.1,
-    "ppm": 0.74,
-    "fg3": 2.1,
+    "mp": 36.5,
+    "ppm": 0.65,
+    "fg3": 1.3,
     "fg3g": 20,
     "line_pts": 23.5,
-    "p_pts": 0.4744,
-    "line_fg3": 2.5,
-    "p_fg3": 0.3504
-   },
-   {
-    "n": "Ty Jerome",
-    "t": "MEM",
-    "pts": 20.6,
-    "sd": 9.6,
-    "g": 18,
-    "mp": 27.1,
-    "ppm": 0.76,
-    "fg3": 2.39,
-    "fg3g": 18,
-    "line_pts": 20.5,
-    "p_pts": 0.5032,
-    "line_fg3": 2.5,
-    "p_fg3": 0.4274
-   },
-   {
-    "n": "Ja Morant",
-    "t": "POR",
-    "pts": 16.6,
-    "sd": 5.1,
-    "g": 7,
-    "mp": 27.4,
-    "ppm": 0.61,
-    "fg3": 1.57,
-    "fg3g": 7,
-    "line_pts": 16.5,
-    "p_pts": 0.5075,
+    "p_pts": 0.516,
     "line_fg3": 1.5,
-    "p_fg3": 0.4658
+    "p_fg3": 0.3732
    },
    {
-    "n": "Cedric Coward",
-    "t": "MEM",
-    "pts": 16.1,
-    "sd": 5.6,
-    "g": 22,
+    "n": "Domantas Sabonis",
+    "t": "SAC",
+    "pts": 13.6,
+    "sd": 6.9,
+    "g": 20,
     "mp": 29.4,
-    "ppm": 0.55,
-    "fg3": 2.32,
-    "fg3g": 22,
-    "line_pts": 16.5,
-    "p_pts": 0.4713,
-    "line_fg3": 2.5,
-    "p_fg3": 0.4088
-   },
-   {
-    "n": "Toumani Camara",
-    "t": "POR",
-    "pts": 13.8,
-    "sd": 6.0,
-    "g": 22,
-    "mp": 33.4,
-    "ppm": 0.41,
-    "fg3": 2.59,
-    "fg3g": 22,
+    "ppm": 0.46,
+    "fg3": 0.25,
+    "fg3g": 20,
     "line_pts": 13.5,
-    "p_pts": 0.5174,
-    "line_fg3": 2.5,
-    "p_fg3": 0.4793
-   },
-   {
-    "n": "Jaylen Wells",
-    "t": "MEM",
-    "pts": 11.0,
-    "sd": 5.8,
-    "g": 23,
-    "mp": 25.8,
-    "ppm": 0.42,
-    "fg3": 2.0,
-    "fg3g": 23,
-    "line_pts": 10.5,
-    "p_pts": 0.5316,
-    "line_fg3": 2.5,
-    "p_fg3": 0.3233
-   },
-   {
-    "n": "Donovan Clingan",
-    "t": "POR",
-    "pts": 13.1,
-    "sd": 5.4,
-    "g": 22,
-    "mp": 30.8,
-    "ppm": 0.42,
-    "fg3": 0.91,
-    "fg3g": 22,
-    "line_pts": 13.5,
-    "p_pts": 0.4677,
+    "p_pts": 0.504,
     "line_fg3": 0.5,
-    "p_fg3": 0.5971
+    "p_fg3": 0.2212
    },
    {
-    "n": "Zach Edey",
-    "t": "MEM",
-    "pts": 7.7,
-    "sd": 4.9,
-    "g": 17,
-    "mp": 17.8,
-    "ppm": 0.43,
-    "fg3": 0.06,
-    "fg3g": 17,
-    "line_pts": 7.5,
-    "p_pts": 0.5161,
-    "line_fg3": 0.5,
-    "p_fg3": 0.0571
-   },
-   {
-    "n": "Sidy Cissoko",
-    "t": "POR",
-    "pts": 9.3,
-    "sd": 5.7,
-    "g": 22,
-    "mp": 29.7,
-    "ppm": 0.31,
-    "fg3": 1.36,
-    "fg3g": 22,
-    "line_pts": 9.5,
-    "p_pts": 0.4875,
-    "line_fg3": 1.5,
-    "p_fg3": 0.3955
-   },
-   {
-    "n": "Kris Murray",
-    "t": "MEM",
-    "pts": 7.0,
-    "sd": 4.1,
+    "n": "Christian Braun",
+    "t": "DEN",
+    "pts": 13.4,
+    "sd": 6.4,
     "g": 19,
-    "mp": 31.0,
-    "ppm": 0.22,
-    "fg3": 0.37,
+    "mp": 32.8,
+    "ppm": 0.41,
+    "fg3": 1.68,
     "fg3g": 19,
-    "line_pts": 6.5,
-    "p_pts": 0.5441,
+    "line_pts": 13.5,
+    "p_pts": 0.4923,
+    "line_fg3": 1.5,
+    "p_fg3": 0.5018
+   },
+   {
+    "n": "Cameron Johnson",
+    "t": "DEN",
+    "pts": 13.6,
+    "sd": 5.0,
+    "g": 17,
+    "mp": 31.2,
+    "ppm": 0.44,
+    "fg3": 2.06,
+    "fg3g": 17,
+    "line_pts": 13.5,
+    "p_pts": 0.5102,
+    "line_fg3": 2.5,
+    "p_fg3": 0.3392
+   },
+   {
+    "n": "Precious Achiuwa",
+    "t": "SAC",
+    "pts": 7.6,
+    "sd": 5.9,
+    "g": 18,
+    "mp": 17.9,
+    "ppm": 0.42,
+    "fg3": 0.33,
+    "fg3g": 18,
+    "line_pts": 7.5,
+    "p_pts": 0.5056,
     "line_fg3": 0.5,
-    "p_fg3": 0.3082
+    "p_fg3": 0.2835
+   },
+   {
+    "n": "Aaron Gordon",
+    "t": "DEN",
+    "pts": 10.3,
+    "sd": 5.6,
+    "g": 19,
+    "mp": 27.5,
+    "ppm": 0.38,
+    "fg3": 0.95,
+    "fg3g": 19,
+    "line_pts": 10.5,
+    "p_pts": 0.489,
+    "line_fg3": 0.5,
+    "p_fg3": 0.6122
+   },
+   {
+    "n": "Keegan Murray",
+    "t": "SAC",
+    "pts": 11.3,
+    "sd": 5.0,
+    "g": 14,
+    "mp": 32.6,
+    "ppm": 0.35,
+    "fg3": 0.93,
+    "fg3g": 14,
+    "line_pts": 11.5,
+    "p_pts": 0.4856,
+    "line_fg3": 0.5,
+    "p_fg3": 0.6049
+   },
+   {
+    "n": "De'Andre Hunter",
+    "t": "SAC",
+    "pts": 14.5,
+    "sd": 7.9,
+    "g": 19,
+    "mp": 35.5,
+    "ppm": 0.41,
+    "fg3": 1.89,
+    "fg3g": 19,
+    "line_pts": 14.5,
+    "p_pts": 0.4997,
+    "line_fg3": 1.5,
+    "p_fg3": 0.5648
    }
   ]
  }

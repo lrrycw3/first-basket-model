@@ -4,10 +4,10 @@
   "MIA": 6,
   "DEN": 6,
   "IND": 7,
-  "MEM": 6,
+  "MEM": 7,
   "CLE": 10,
   "WAS": 5,
-  "DET": 5,
+  "DET": 6,
   "GSW": 6,
   "HOU": 5,
   "LAL": 7,
@@ -56,7 +56,7 @@
    "quenton jackson": 1
   },
   "MEM": {
-   "cedric coward": 2,
+   "cedric coward": 3,
    "zach edey": 2,
    "jaylen wells": 1,
    "cameron boozer": 1
@@ -79,7 +79,8 @@
    "duncan robinson": 1,
    "cade cunningham": 1,
    "daniss jenkins": 1,
-   "kevin huerter": 1
+   "kevin huerter": 1,
+   "isaiah joe": 1
   },
   "GSW": {
    "draymond green": 1,
@@ -399,7 +400,9 @@
   "2026-12-02:SAC@PHX",
   "2026-12-02:TOR@SAS",
   "2026-12-04:PHI@ATL",
-  "2026-12-04:SAS@DAL"
+  "2026-12-04:SAS@DAL",
+  "2026-12-05:BOS@DET",
+  "2026-12-05:MEM@POR"
  ],
  "events": [
   {
@@ -1266,6 +1269,16 @@
    "d": "2026-12-04",
    "t": "DAL",
    "p": "pj washington"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "DET",
+   "p": "isaiah joe"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "MEM",
+   "p": "cedric coward"
   }
  ]
 }
