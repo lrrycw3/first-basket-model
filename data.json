@@ -31145,7 +31145,7 @@
  "nfl": {
   "week": 14,
   "season": 2026,
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "poff": 0.9792,
   "note": "Week 14 First TD — team first-TD prob blends the raw-rate log5 (weight 0.3) with a matchup race from offensive TDs/drive x opponent defensive TDs allowed/drive x red-zone efficiency (rz_exp=1.0), plus 0.15 weight on the spread-implied prob when a line is available, then the fitted home-field shift (+0.467 logit). Player shares 0.5*TD share + 0.5*usage share (usage = 0.335*red-zone value share + 0.335*first-4-drive share + 0.33*drive-1 share, opponent position multipliers gamma=0.0), history blend K=20. Lines: ESPN/DraftKings. Poff (first TD offensive) = 0.9792.",
   "games": [
@@ -31671,7 +31671,7 @@
     "date": "2026-12-13",
     "time": "1:00 PM",
     "awayFirstTD": 35.0,
-    "line": "CLE -4.5, total 35.5",
+    "line": "CLE -3.5, total 36.5",
     "players": [
      {
       "n": "Bijan Robinson",
@@ -32359,7 +32359,7 @@
     "date": "2026-12-13",
     "time": "1:00 PM",
     "awayFirstTD": 40.8,
-    "line": "PHI -3, total 41.5",
+    "line": "PHI -2.5, total 41.5",
     "players": [
      {
       "n": "Jonathan Taylor",
