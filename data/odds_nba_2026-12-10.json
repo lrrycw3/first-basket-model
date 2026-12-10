@@ -1,0 +1,129 @@
+{
+ "CHI@ORL": {
+  "Josh Giddey": "+1000"
+ },
+ "CLE@MIA": {
+  "Bam Adebayo": "+700",
+  "Davion Mitchell": "+950",
+  "Donovan Mitchell": "+550",
+  "Evan Mobley": "+750",
+  "Giannis Antetokounmpo": "+550",
+  "James Harden": "+850",
+  "Jarrett Allen": "+650",
+  "Klay Thompson": "+900",
+  "Pelle Larsson": "+1100",
+  "Peyton Watson": "+1000"
+ },
+ "DEN@GSW": {
+  "Aaron Gordon": "+850",
+  "Brandin Podziemski": "+850",
+  "Cameron Johnson": "+850",
+  "Christian Braun": "+1000",
+  "Draymond Green": "+1600",
+  "Gui Santos": "+1200",
+  "Jamal Murray": "+470",
+  "Nikola Jokic": "+490",
+  "Stephen Curry": "+550",
+  "Yaxel Lendeborg": "+750"
+ },
+ "DET@PHI": {
+  "Ausar Thompson": "+1100",
+  "Daniss Jenkins": "+850",
+  "Dominick Barlow": "+850",
+  "Duncan Robinson": "+850",
+  "Isaiah Joe": "+850",
+  "Joel Embiid": "+600",
+  "John Collins": "+700",
+  "LeBron James": "+700",
+  "Tyrese Maxey": "+550",
+  "VJ Edgecombe": "+800"
+ },
+ "IND@WAS": {
+  "AJ Dybantsa": "+650",
+  "Aaron Nesmith": "+1100",
+  "Alex Sarr": "+750",
+  "Andrew Nembhard": "+900",
+  "Anthony Davis": "+500",
+  "Ivica Zubac": "+750",
+  "Kyshawn George": "+850",
+  "Pascal Siakam": "+700",
+  "Trae Young": "+900",
+  "Tyrese Haliburton": "+700"
+ },
+ "MIN@SAC": {
+  "Ayo Dosunmu": "+550",
+  "Darius Acuff Jr.": "+650",
+  "De'Andre Hunter": "+1100",
+  "Domantas Sabonis": "+650",
+  "Jaden McDaniels": "+650",
+  "Jonathan Kuminga": "+700",
+  "Keegan Murray": "+1000",
+  "Precious Achiuwa": "+1200",
+  "Rudy Gobert": "+800",
+  "Terrence Shannon Jr.": "+750"
+ },
+ "NOP@BKN": {
+  "Danny Wolf": "+1200",
+  "Day'Ron Sharpe": "+950",
+  "Herb Jones": "+1000",
+  "Jeremiah Fears": "+650",
+  "Julius Randle": "+550",
+  "Michael Porter Jr": "+550",
+  "Mikel Brown Jr.": "+1000",
+  "Trey Murphy III": "+650",
+  "Yves Missi": "+1100",
+  "Zion Williamson": "+600"
+ },
+ "NYK@CHA": {
+  "Brandon Miller": "+800",
+  "Coby White": "+1100",
+  "Grayson Allen": "+950",
+  "Jalen Brunson": "+440",
+  "Josh Hart": "+900",
+  "Karl-Anthony Towns": "+500",
+  "Landry Shamet": "+800",
+  "Mikal Bridges": "+750",
+  "Moussa Diabate": "+1100",
+  "Naz Reid": "+850"
+ },
+ "OKC@PHX": {
+  "Devin Booker": "+500",
+  "Miles Bridges": "+750"
+ },
+ "POR@DAL": {
+  "Cooper Flagg": "+700",
+  "Daniel Gafford": "+800",
+  "Deni Avdija": "+500",
+  "Donovan Clingan": "+700",
+  "Ja Morant": "+650",
+  "Kyrie Irving": "+950",
+  "P.J. Washington": "+900",
+  "Sidy Cissoko": "+750",
+  "Toumani Camara": "+850",
+  "Zaccharie Risacher": "+1100"
+ },
+ "TOR@MIL": {
+  "Immanuel Quickley": "+650",
+  "Ja'Kobe Walter": "+950",
+  "Jaime Jaquez Jr": "+900",
+  "Jakob Poeltl": "+600",
+  "Kel'el Ware": "+1000",
+  "Kyle Kuzma": "+1100",
+  "R.J. Barrett": "+650",
+  "Ryan Rollins": "+950",
+  "Scottie Barnes": "+500",
+  "Tyler Herro": "+800"
+ },
+ "UTA@LAL": {
+  "Ace Bailey": "+1000",
+  "Austin Reaves": "+450",
+  "Darryn Peterson": "+1000",
+  "Jake LaRavia": "+900",
+  "Jusuf Nurkic": "+1200",
+  "Keyonte George": "+750",
+  "Lauri Markkanen": "+750",
+  "Matisse Thybulle": "+1000",
+  "Quentin Grimes": "+700",
+  "Walker Kessler": "+500"
+ }
+}
