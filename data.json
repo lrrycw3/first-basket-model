@@ -31145,7 +31145,7 @@
  "nfl": {
   "week": 14,
   "season": 2026,
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "poff": 0.9792,
   "note": "Week 14 First TD — team first-TD prob blends the raw-rate log5 (weight 0.3) with a matchup race from offensive TDs/drive x opponent defensive TDs allowed/drive x red-zone efficiency (rz_exp=1.0), plus 0.15 weight on the spread-implied prob when a line is available, then the fitted home-field shift (+0.467 logit). Player shares 0.5*TD share + 0.5*usage share (usage = 0.335*red-zone value share + 0.335*first-4-drive share + 0.33*drive-1 share, opponent position multipliers gamma=0.0), history blend K=20. Lines: ESPN/DraftKings. Poff (first TD offensive) = 0.9792.",
   "games": [
@@ -31302,20 +31302,20 @@
       "sh": 8.4
      },
      {
-      "n": "Hunter Henry",
+      "n": "Drake Maye",
       "s": "home",
-      "pos": "TE",
+      "pos": "QB",
       "td": 3,
-      "g": 12,
+      "g": 10,
       "c": 0,
-      "trials": 12,
-      "d1": 8,
+      "trials": 10,
+      "d1": 5,
       "d4": 19,
-      "rz10": 3,
-      "rz5": 0,
-      "gtg": 1,
-      "qb_gl": 0,
-      "sh": 5.4
+      "rz10": 1,
+      "rz5": 4,
+      "gtg": 4,
+      "qb_gl": 4,
+      "sh": 6.5
      }
     ],
     "awayRec": "9-3",
@@ -31671,7 +31671,7 @@
     "date": "2026-12-13",
     "time": "1:00 PM",
     "awayFirstTD": 35.0,
-    "line": "CLE -3.5, total 36.5",
+    "line": "CLE -3, total 35.5",
     "players": [
      {
       "n": "Bijan Robinson",
@@ -31843,7 +31843,7 @@
     "date": "2026-12-13",
     "time": "1:00 PM",
     "awayFirstTD": 26.3,
-    "line": "DET -7.5, total 54.5",
+    "line": "DET -9.5, total 54.5",
     "players": [
      {
       "n": "Tony Pollard",
@@ -32015,7 +32015,7 @@
     "date": "2026-12-13",
     "time": "1:00 PM",
     "awayFirstTD": 61.4,
-    "line": "CHI -16.5, total 43.5",
+    "line": "CHI -15.5, total 40.5",
     "players": [
      {
       "n": "D'Andre Swift",
@@ -32359,7 +32359,7 @@
     "date": "2026-12-13",
     "time": "1:00 PM",
     "awayFirstTD": 40.8,
-    "line": "PHI -2.5, total 41.5",
+    "line": "PHI -2.5, total 42.5",
     "players": [
      {
       "n": "Jonathan Taylor",
@@ -32531,7 +32531,7 @@
     "date": "2026-12-13",
     "time": "1:00 PM",
     "awayFirstTD": 52.6,
-    "line": "HOU -2.5, total 44.5",
+    "line": "HOU -3, total 44.5",
     "players": [
      {
       "n": "Nico Collins",
@@ -32703,7 +32703,7 @@
     "date": "2026-12-13",
     "time": "1:00 PM",
     "awayFirstTD": 42.1,
-    "line": "KC -2.5, total 47.5",
+    "line": "KC -2.5, total 46.5",
     "players": [
      {
       "n": "Kenneth Walker III",
@@ -33047,7 +33047,7 @@
     "date": "2026-12-13",
     "time": "4:25 PM",
     "awayFirstTD": 35.6,
-    "line": "SEA -7, total 40.5",
+    "line": "SEA -7.5, total 40.5",
     "players": [
      {
       "n": "Tyrone Tracy Jr.",
@@ -33563,7 +33563,7 @@
     "date": "2026-12-14",
     "time": "8:15 PM",
     "awayFirstTD": 28.3,
-    "line": "JAX -6.5, total 39.5",
+    "line": "JAX -6.5, total 38.5",
     "players": [
      {
       "n": "Jaylen Warren",
@@ -38027,7 +38027,7 @@
   "anytime": {
    "week": 14,
    "season": 2026,
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-10",
    "note": "Week 14 Anytime TD -- P = 1-exp(-lam), lam = team expected offensive TDs x player share of team TDs. Team rate shrunk 5 games toward league average (lam_league = 2.448 off TDs/team-game). Same top-5 players and shares as First TD.",
    "games": [
     {
@@ -38100,11 +38100,11 @@
        "p": 0.2003
       },
       {
-       "n": "Hunter Henry",
+       "n": "Drake Maye",
        "s": "home",
-       "pos": "TE",
-       "sh": 5.4,
-       "p": 0.1339
+       "pos": "QB",
+       "sh": 6.5,
+       "p": 0.1588
       }
      ],
      "awayRec": "9-3",
