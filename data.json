@@ -31145,7 +31145,7 @@
  "nfl": {
   "week": 14,
   "season": 2026,
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "poff": 0.9792,
   "note": "Week 14 First TD — team first-TD prob blends the raw-rate log5 (weight 0.3) with a matchup race from offensive TDs/drive x opponent defensive TDs allowed/drive x red-zone efficiency (rz_exp=1.0), plus 0.15 weight on the spread-implied prob when a line is available, then the fitted home-field shift (+0.467 logit). Player shares 0.5*TD share + 0.5*usage share (usage = 0.335*red-zone value share + 0.335*first-4-drive share + 0.33*drive-1 share, opponent position multipliers gamma=0.0), history blend K=20. Lines: ESPN/DraftKings. Poff (first TD offensive) = 0.9792.",
   "games": [
@@ -31843,7 +31843,7 @@
     "date": "2026-12-13",
     "time": "1:00 PM",
     "awayFirstTD": 26.3,
-    "line": "DET -9.5, total 54.5",
+    "line": "DET -9.5, total 53.5",
     "players": [
      {
       "n": "Tony Pollard",
@@ -32082,20 +32082,20 @@
       "sh": 9.6
      },
      {
-      "n": "Roschon Johnson",
+      "n": "Colston Loveland",
       "s": "away",
-      "pos": "RB",
-      "td": 1,
-      "g": 5,
-      "c": 0,
-      "trials": 5,
-      "d1": 5,
-      "d4": 11,
-      "rz10": 0,
-      "rz5": 5,
-      "gtg": 3,
+      "pos": "TE",
+      "td": 3,
+      "g": 11,
+      "c": 1,
+      "trials": 11,
+      "d1": 13,
+      "d4": 23,
+      "rz10": 2,
+      "rz5": 2,
+      "gtg": 4,
       "qb_gl": 0,
-      "sh": 3.6
+      "sh": 8.6
      },
      {
       "n": "Ollie Gordon II",
@@ -32359,7 +32359,7 @@
     "date": "2026-12-13",
     "time": "1:00 PM",
     "awayFirstTD": 40.8,
-    "line": "PHI -2.5, total 42.5",
+    "line": "PHI -3, total 42.5",
     "players": [
      {
       "n": "Jonathan Taylor",
@@ -32376,6 +32376,22 @@
       "gtg": 20,
       "qb_gl": 0,
       "sh": 42.8
+     },
+     {
+      "n": "Seth McGowan",
+      "s": "away",
+      "pos": "RB",
+      "td": 2,
+      "g": 11,
+      "c": 2,
+      "trials": 11,
+      "d1": 3,
+      "d4": 23,
+      "rz10": 2,
+      "rz5": 2,
+      "gtg": 2,
+      "qb_gl": 0,
+      "sh": 12.2
      },
      {
       "n": "Tyler Warren",
@@ -32426,22 +32442,6 @@
       "sh": 4.1
      },
      {
-      "n": "Matt Jones",
-      "s": "away",
-      "pos": "RB",
-      "td": 1,
-      "g": 11,
-      "c": 0,
-      "trials": 11,
-      "d1": 2,
-      "d4": 13,
-      "rz10": 1,
-      "rz5": 2,
-      "gtg": 1,
-      "qb_gl": 0,
-      "sh": 3.3
-     },
-     {
       "n": "Saquon Barkley",
       "s": "home",
       "pos": "RB",
@@ -32490,6 +32490,22 @@
       "sh": 10.3
      },
      {
+      "n": "Dallas Goedert",
+      "s": "home",
+      "pos": "TE",
+      "td": 2,
+      "g": 9,
+      "c": 1,
+      "trials": 9,
+      "d1": 7,
+      "d4": 18,
+      "rz10": 0,
+      "rz5": 0,
+      "gtg": 1,
+      "qb_gl": 0,
+      "sh": 8.4
+     },
+     {
       "n": "Will Shipley",
       "s": "home",
       "pos": "RB",
@@ -32504,22 +32520,6 @@
       "gtg": 4,
       "qb_gl": 0,
       "sh": 6.0
-     },
-     {
-      "n": "Makai Lemon",
-      "s": "home",
-      "pos": "WR",
-      "td": 2,
-      "g": 12,
-      "c": 0,
-      "trials": 12,
-      "d1": 7,
-      "d4": 25,
-      "rz10": 0,
-      "rz5": 1,
-      "gtg": 1,
-      "qb_gl": 0,
-      "sh": 5.0
      }
     ],
     "awayRec": "3-9",
@@ -32703,7 +32703,7 @@
     "date": "2026-12-13",
     "time": "1:00 PM",
     "awayFirstTD": 42.1,
-    "line": "KC -2.5, total 46.5",
+    "line": "KC -2.5, total 47.5",
     "players": [
      {
       "n": "Kenneth Walker III",
@@ -32942,20 +32942,20 @@
       "sh": 8.1
      },
      {
-      "n": "Oronde Gadsden II",
+      "n": "Kimani Vidal",
       "s": "away",
-      "pos": "TE",
-      "td": 1,
-      "g": 11,
+      "pos": "RB",
+      "td": 2,
+      "g": 9,
       "c": 0,
-      "trials": 11,
-      "d1": 1,
-      "d4": 10,
-      "rz10": 4,
+      "trials": 9,
+      "d1": 5,
+      "d4": 33,
+      "rz10": 2,
       "rz5": 0,
-      "gtg": 2,
+      "gtg": 3,
       "qb_gl": 0,
-      "sh": 3.5
+      "sh": 7.1
      },
      {
       "n": "Ashton Jeanty",
@@ -33047,8 +33047,24 @@
     "date": "2026-12-13",
     "time": "4:25 PM",
     "awayFirstTD": 35.6,
-    "line": "SEA -7.5, total 40.5",
+    "line": "SEA -8.5, total 39.5",
     "players": [
+     {
+      "n": "Cam Skattebo",
+      "s": "away",
+      "pos": "RB",
+      "td": 4,
+      "g": 9,
+      "c": 2,
+      "trials": 9,
+      "d1": 22,
+      "d4": 62,
+      "rz10": 3,
+      "rz5": 5,
+      "gtg": 8,
+      "qb_gl": 0,
+      "sh": 20.1
+     },
      {
       "n": "Tyrone Tracy Jr.",
       "s": "away",
@@ -33112,22 +33128,6 @@
       "gtg": 3,
       "qb_gl": 0,
       "sh": 7.4
-     },
-     {
-      "n": "Malik Nabers",
-      "s": "away",
-      "pos": "WR",
-      "td": 3,
-      "g": 12,
-      "c": 0,
-      "trials": 12,
-      "d1": 7,
-      "d4": 34,
-      "rz10": 2,
-      "rz5": 2,
-      "gtg": 3,
-      "qb_gl": 0,
-      "sh": 6.7
      },
      {
       "n": "Jaxon Smith-Njigba",
@@ -33318,6 +33318,22 @@
       "sh": 33.1
      },
      {
+      "n": "Deebo Samuel Sr.",
+      "s": "home",
+      "pos": "WR",
+      "td": 4,
+      "g": 8,
+      "c": 3,
+      "trials": 8,
+      "d1": 12,
+      "d4": 26,
+      "rz10": 2,
+      "rz5": 2,
+      "gtg": 4,
+      "qb_gl": 0,
+      "sh": 17.2
+     },
+     {
       "n": "George Kittle",
       "s": "home",
       "pos": "TE",
@@ -33364,22 +33380,6 @@
       "gtg": 4,
       "qb_gl": 0,
       "sh": 5.1
-     },
-     {
-      "n": "Luke Farrell",
-      "s": "home",
-      "pos": "TE",
-      "td": 1,
-      "g": 8,
-      "c": 1,
-      "trials": 8,
-      "d1": 1,
-      "d4": 4,
-      "rz10": 0,
-      "rz5": 1,
-      "gtg": 1,
-      "qb_gl": 0,
-      "sh": 5.0
      }
     ],
     "awayRec": "7-5",
@@ -33391,7 +33391,7 @@
     "date": "2026-12-13",
     "time": "8:20 PM",
     "awayFirstTD": 44.3,
-    "line": "BUF -2.5, total 49.5",
+    "line": "BUF -2.5, total 50.5",
     "players": [
      {
       "n": "James Cook",
@@ -33646,6 +33646,38 @@
       "sh": 10.6
      },
      {
+      "n": "Bhayshul Tuten",
+      "s": "home",
+      "pos": "RB",
+      "td": 8,
+      "g": 10,
+      "c": 2,
+      "trials": 10,
+      "d1": 21,
+      "d4": 73,
+      "rz10": 6,
+      "rz5": 10,
+      "gtg": 14,
+      "qb_gl": 0,
+      "sh": 23.4
+     },
+     {
+      "n": "Parker Washington",
+      "s": "home",
+      "pos": "WR",
+      "td": 6,
+      "g": 10,
+      "c": 3,
+      "trials": 10,
+      "d1": 9,
+      "d4": 39,
+      "rz10": 5,
+      "rz5": 1,
+      "gtg": 8,
+      "qb_gl": 0,
+      "sh": 19.5
+     },
+     {
       "n": "Chris Rodriguez Jr.",
       "s": "home",
       "pos": "RB",
@@ -33692,38 +33724,6 @@
       "gtg": 3,
       "qb_gl": 0,
       "sh": 8.0
-     },
-     {
-      "n": "Trevor Lawrence",
-      "s": "home",
-      "pos": "QB",
-      "td": 2,
-      "g": 12,
-      "c": 1,
-      "trials": 12,
-      "d1": 3,
-      "d4": 12,
-      "rz10": 2,
-      "rz5": 1,
-      "gtg": 2,
-      "qb_gl": 1,
-      "sh": 6.3
-     },
-     {
-      "n": "Jakobi Meyers",
-      "s": "home",
-      "pos": "WR",
-      "td": 2,
-      "g": 12,
-      "c": 0,
-      "trials": 12,
-      "d1": 5,
-      "d4": 28,
-      "rz10": 6,
-      "rz5": 4,
-      "gtg": 10,
-      "qb_gl": 0,
-      "sh": 5.2
      }
     ],
     "awayRec": "8-4",
@@ -38027,7 +38027,7 @@
   "anytime": {
    "week": 14,
    "season": 2026,
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "note": "Week 14 Anytime TD -- P = 1-exp(-lam), lam = team expected offensive TDs x player share of team TDs. Team rate shrunk 5 games toward league average (lam_league = 2.448 off TDs/team-game). Same top-5 players and shares as First TD.",
    "games": [
     {
@@ -38441,35 +38441,35 @@
        "s": "away",
        "pos": "RB",
        "sh": 28.5,
-       "p": 0.562
+       "p": 0.5616
       },
       {
        "n": "Luther Burden III",
        "s": "away",
        "pos": "WR",
        "sh": 13.4,
-       "p": 0.3217
+       "p": 0.3214
       },
       {
        "n": "Kyle Monangai",
        "s": "away",
        "pos": "RB",
        "sh": 13.1,
-       "p": 0.3158
+       "p": 0.3155
       },
       {
        "n": "Rome Odunze",
        "s": "away",
        "pos": "WR",
        "sh": 9.6,
-       "p": 0.2428
+       "p": 0.2425
       },
       {
-       "n": "Roschon Johnson",
+       "n": "Colston Loveland",
        "s": "away",
-       "pos": "RB",
-       "sh": 3.6,
-       "p": 0.099
+       "pos": "TE",
+       "sh": 8.6,
+       "p": 0.2203
       },
       {
        "n": "Ollie Gordon II",
@@ -38601,70 +38601,70 @@
        "s": "away",
        "pos": "RB",
        "sh": 42.8,
-       "p": 0.5777
+       "p": 0.5772
+      },
+      {
+       "n": "Seth McGowan",
+       "s": "away",
+       "pos": "RB",
+       "sh": 12.2,
+       "p": 0.2176
       },
       {
        "n": "Tyler Warren",
        "s": "away",
        "pos": "TE",
        "sh": 11.0,
-       "p": 0.1987
+       "p": 0.1985
       },
       {
        "n": "Josh Downs",
        "s": "away",
        "pos": "WR",
        "sh": 4.5,
-       "p": 0.0867
+       "p": 0.0865
       },
       {
        "n": "Anthony Richardson",
        "s": "away",
        "pos": "QB",
        "sh": 4.1,
-       "p": 0.0793
-      },
-      {
-       "n": "Matt Jones",
-       "s": "away",
-       "pos": "RB",
-       "sh": 3.3,
-       "p": 0.0643
+       "p": 0.0792
       },
       {
        "n": "Saquon Barkley",
        "s": "home",
        "pos": "RB",
        "sh": 31.0,
-       "p": 0.5111
+       "p": 0.5106
       },
       {
        "n": "Darius Cooper",
        "s": "home",
        "pos": "WR",
        "sh": 12.1,
-       "p": 0.2437
+       "p": 0.2434
       },
       {
        "n": "DeVonta Smith",
        "s": "home",
        "pos": "WR",
        "sh": 10.3,
-       "p": 0.2116
+       "p": 0.2114
+      },
+      {
+       "n": "Dallas Goedert",
+       "s": "home",
+       "pos": "TE",
+       "sh": 8.4,
+       "p": 0.1761
       },
       {
        "n": "Will Shipley",
        "s": "home",
        "pos": "RB",
        "sh": 6.0,
-       "p": 0.1293
-      },
-      {
-       "n": "Makai Lemon",
-       "s": "home",
-       "pos": "WR",
-       "sh": 5.0,
-       "p": 0.109
+       "p": 0.1292
       }
      ],
      "awayRec": "3-9",
@@ -38841,35 +38841,35 @@
        "s": "away",
        "pos": "RB",
        "sh": 24.7,
-       "p": 0.3461
+       "p": 0.3457
       },
       {
        "n": "Justin Herbert",
        "s": "away",
        "pos": "QB",
        "sh": 10.9,
-       "p": 0.171
+       "p": 0.1707
       },
       {
        "n": "Ladd McConkey",
        "s": "away",
        "pos": "WR",
        "sh": 9.3,
-       "p": 0.1478
+       "p": 0.1476
       },
       {
        "n": "Keaton Mitchell",
        "s": "away",
        "pos": "RB",
        "sh": 8.1,
-       "p": 0.1301
+       "p": 0.1298
       },
       {
-       "n": "Oronde Gadsden II",
+       "n": "Kimani Vidal",
        "s": "away",
-       "pos": "TE",
-       "sh": 3.5,
-       "p": 0.0584
+       "pos": "RB",
+       "sh": 7.1,
+       "p": 0.1148
       },
       {
        "n": "Ashton Jeanty",
@@ -38917,39 +38917,39 @@
      "time": "4:25 PM",
      "players": [
       {
+       "n": "Cam Skattebo",
+       "s": "away",
+       "pos": "RB",
+       "sh": 20.1,
+       "p": 0.3855
+      },
+      {
        "n": "Tyrone Tracy Jr.",
        "s": "away",
        "pos": "RB",
        "sh": 13.8,
-       "p": 0.2845
+       "p": 0.2842
       },
       {
        "n": "Isaiah Likely",
        "s": "away",
        "pos": "TE",
        "sh": 13.2,
-       "p": 0.274
+       "p": 0.2737
       },
       {
        "n": "Jameis Winston",
        "s": "away",
        "pos": "QB",
        "sh": 10.7,
-       "p": 0.2286
+       "p": 0.2284
       },
       {
        "n": "Devin Singletary",
        "s": "away",
        "pos": "RB",
        "sh": 7.4,
-       "p": 0.1643
-      },
-      {
-       "n": "Malik Nabers",
-       "s": "away",
-       "pos": "WR",
-       "sh": 6.7,
-       "p": 0.15
+       "p": 0.1641
       },
       {
        "n": "Jaxon Smith-Njigba",
@@ -39036,35 +39036,35 @@
        "s": "home",
        "pos": "RB",
        "sh": 33.1,
-       "p": 0.6719
+       "p": 0.6716
+      },
+      {
+       "n": "Deebo Samuel Sr.",
+       "s": "home",
+       "pos": "WR",
+       "sh": 17.2,
+       "p": 0.4393
       },
       {
        "n": "George Kittle",
        "s": "home",
        "pos": "TE",
        "sh": 16.9,
-       "p": 0.4339
+       "p": 0.4337
       },
       {
        "n": "Mike Evans",
        "s": "home",
        "pos": "WR",
        "sh": 11.1,
-       "p": 0.3119
+       "p": 0.3116
       },
       {
        "n": "Kaelon Black",
        "s": "home",
        "pos": "RB",
        "sh": 5.1,
-       "p": 0.1578
-      },
-      {
-       "n": "Luke Farrell",
-       "s": "home",
-       "pos": "TE",
-       "sh": 5.0,
-       "p": 0.1549
+       "p": 0.1577
       }
      ],
      "awayRec": "7-5",
@@ -39192,39 +39192,39 @@
        "p": 0.1922
       },
       {
+       "n": "Bhayshul Tuten",
+       "s": "home",
+       "pos": "RB",
+       "sh": 23.4,
+       "p": 0.4849
+      },
+      {
+       "n": "Parker Washington",
+       "s": "home",
+       "pos": "WR",
+       "sh": 19.5,
+       "p": 0.4246
+      },
+      {
        "n": "Chris Rodriguez Jr.",
        "s": "home",
        "pos": "RB",
        "sh": 11.9,
-       "p": 0.2866
+       "p": 0.2863
       },
       {
        "n": "Brian Thomas Jr.",
        "s": "home",
        "pos": "WR",
        "sh": 10.7,
-       "p": 0.2619
+       "p": 0.2616
       },
       {
        "n": "Josh Cameron",
        "s": "home",
        "pos": "WR",
        "sh": 8.0,
-       "p": 0.2031
-      },
-      {
-       "n": "Trevor Lawrence",
-       "s": "home",
-       "pos": "QB",
-       "sh": 6.3,
-       "p": 0.1637
-      },
-      {
-       "n": "Jakobi Meyers",
-       "s": "home",
-       "pos": "WR",
-       "sh": 5.2,
-       "p": 0.1372
+       "p": 0.2029
       }
      ],
      "awayRec": "8-4",
