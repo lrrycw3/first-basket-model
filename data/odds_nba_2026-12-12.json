@@ -1,0 +1,98 @@
+{
+ "ATL@POR": {
+  "Aaron Wiggins": "+1100",
+  "Deni Avdija": "+500",
+  "Donovan Clingan": "+700",
+  "Dyson Daniels": "+1100",
+  "Ja Morant": "+650",
+  "Jalen Johnson": "+650",
+  "Nickeil Alexander-Walker": "+750",
+  "Onyeka Okongwu": "+1000",
+  "Sidy Cissoko": "+750",
+  "Toumani Camara": "+850"
+ },
+ "CHA@WAS": {
+  "AJ Dybantsa": "+650",
+  "Alex Sarr": "+750",
+  "Anthony Davis": "+550",
+  "Brandon Miller": "+700",
+  "Coby White": "+900",
+  "Grayson Allen": "+900",
+  "Kyshawn George": "+850",
+  "Moussa Diabate": "+1000",
+  "Naz Reid": "+700",
+  "Trae Young": "+900"
+ },
+ "DEN@UTA": {
+  "Aaron Gordon": "+1100",
+  "Ace Bailey": "+850",
+  "Cameron Johnson": "+1300",
+  "Christian Braun": "+1100",
+  "Darryn Peterson": "+750",
+  "Jamal Murray": "+600",
+  "Jusuf Nurkic": "+850",
+  "Keyonte George": "+550",
+  "Lauri Markkanen": "+600",
+  "Nikola Jokic": "+550"
+ },
+ "GSW@CLE": {
+  "Brandin Podziemski": "+950",
+  "Donovan Mitchell": "+500",
+  "Draymond Green": "+1300",
+  "Evan Mobley": "+600",
+  "Gui Santos": "+1400",
+  "James Harden": "+700",
+  "Jarrett Allen": "+500",
+  "Peyton Watson": "+1000",
+  "Stephen Curry": "+600",
+  "Yaxel Lendeborg": "+850"
+ },
+ "MIL@MEM": {
+  "Cam Spencer": "+500",
+  "Cedric Coward": "+600",
+  "Jaime Jaquez Jr": "+850",
+  "Jaylen Wells": "+800",
+  "Kel'el Ware": "+1000",
+  "Kris Murray": "+900",
+  "Nate Ament": "+1200",
+  "Ryan Rollins": "+950",
+  "Tyler Herro": "+750",
+  "Zach Edey": "+600"
+ },
+ "MIN@PHX": {
+  "Ayo Dosunmu": "+700",
+  "Collin Gillespie": "+850",
+  "Devin Booker": "+550",
+  "Dillon Brooks": "+750",
+  "Jaden McDaniels": "+750",
+  "Jonathan Kuminga": "+700",
+  "Khaman Maluach": "+1000",
+  "Miles Bridges": "+800",
+  "Rudy Gobert": "+900",
+  "Terrence Shannon Jr.": "+750"
+ },
+ "NYK@MIA": {
+  "Andrew Wiggins": "+1000",
+  "Bam Adebayo": "+550",
+  "Davion Mitchell": "+900",
+  "Giannis Antetokounmpo": "+460",
+  "Jalen Brunson": "+600",
+  "Josh Hart": "+1400",
+  "Karl-Anthony Towns": "+800",
+  "Klay Thompson": "+800",
+  "Mikal Bridges": "+900",
+  "OG Anunoby": "+1000"
+ },
+ "ORL@PHI": {
+  "Desmond Bane": "+750",
+  "Dominick Barlow": "+950",
+  "Franz Wagner": "+550",
+  "Goga Bitadze": "+1100",
+  "Jalen Suggs": "+1100",
+  "Joel Embiid": "+550",
+  "LeBron James": "+650",
+  "Tyrese Maxey": "+650",
+  "VJ Edgecombe": "+900",
+  "Wendell Carter Jr": "+850"
+ }
+}
